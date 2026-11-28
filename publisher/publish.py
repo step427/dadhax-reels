@@ -614,12 +614,17 @@ def main():
     _REDACT.extend([c["META_ACCESS_TOKEN"], c.get("META_PAGE_TOKEN", "")])
 
     failed = False
+    empty = False
     for n in range(owed):
         # `done + n` is this post's index in the DAY, not in the run, so a
         # catch-up run that fires all three still lands fresh / repost / fresh.
         item = claim_next(q, wants_old(done + n, olds_today))
         if not item:
             log("QUEUE EMPTY - nothing left to post. Refill via the reel loop.")
+            # 11/28: this used to `break` and exit 0, so 11/25-11/28 went dark
+            # behind a row of green checks. An owed slot with nothing to post
+            # is a missed post -- the run goes red so GitHub emails Nick.
+            empty = True
             break
         if is_old(item):
             olds_today += 1
@@ -637,6 +642,10 @@ def main():
 
     prune(q)
     if failed:
+        sys.exit(1)
+    if empty:
+        print("::error title=Queue empty::Owed a post and the queue has "
+              "nothing pending. No reel went out this slot.")
         sys.exit(1)
 
 
