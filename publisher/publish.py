@@ -28,13 +28,23 @@ its own -- see claim_next.
 import argparse
 import json
 import os
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alert      # noqa: E402  phone push (ntfy), log-only without the secret
+import fallback   # noqa: E402  empty queue -> repost a rested winner
+
+RUN_URL = (f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/"
+           f"{os.environ.get('GITHUB_REPOSITORY', 'step427/dadhax-reels')}/actions/runs/"
+           f"{os.environ.get('GITHUB_RUN_ID', '')}")
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -474,7 +484,8 @@ def publish_one(item, q, c, dry_run):
     """
     log(f"staging {item['file']}")
     try:
-        link = publish_ig(item, RAW_BASE + item["file"],
+        # a repost points at the commit that still holds the pruned mp4
+        link = publish_ig(item, item.get("video_url") or RAW_BASE + item["file"],
                           c["META_ACCESS_TOKEN"], c["IG_USER_ID"], dry_run)
     except (RuntimeError, urllib.error.URLError) as e:
         # leave it pending so the next slot retries it, and say why out loud
@@ -487,13 +498,23 @@ def publish_one(item, q, c, dry_run):
     item["status"] = "posted"
     item["permalink"] = link
     item["posted_at"] = datetime.now(TZ).isoformat(timespec="seconds")
+    if not item.get("video_url"):
+        # where this mp4 lives once prune deletes it: fallback.py reposts from here
+        item["src_commit"] = os.environ.get("GITHUB_SHA") or subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=REPO, capture_output=True,
+            text=True).stdout.strip()
     save_queue(q)
     log(f"PUBLISHED {item['file']} -> {link}")
 
     # The Facebook page is a bonus surface. A failure here must never wedge IG.
     if c.get("META_PAGE_TOKEN"):
         try:
-            vid = publish_fb(REPO / item["file"], item["caption"], c["META_PAGE_TOKEN"])
+            src = REPO / item["file"]
+            if item.get("video_url") and not src.exists():
+                # a repost's mp4 was pruned: fetch it outside the repo for FB's upload
+                src = Path(tempfile.gettempdir()) / item["file"]
+                urllib.request.urlretrieve(item["video_url"], src)
+            vid = publish_fb(src, item["caption"], c["META_PAGE_TOKEN"])
             item["fb_page_video_id"] = vid
             save_queue(q)
             log(f"FB PAGE PUBLISHED {item['file']} -> video_id={vid}")
@@ -615,12 +636,21 @@ def main():
 
     failed = False
     empty = False
+    reposted = []
     for n in range(owed):
         # `done + n` is this post's index in the DAY, not in the run, so a
         # catch-up run that fires all three still lands fresh / repost / fresh.
         item = claim_next(q, wants_old(done + n, olds_today))
         if not item:
-            log("QUEUE EMPTY - nothing left to post. Refill via the reel loop.")
+            # Nick 11/28: an empty queue reposts a proven winner, it never goes dark
+            item = fallback.pick(q, now)
+            if item:
+                q["items"].append(item)
+                reposted.append(item["repost_of"])
+                log(f"QUEUE EMPTY - reposting proven winner {item['repost_of']}")
+        if not item:
+            log("QUEUE EMPTY - nothing left to post, and no rested winner to "
+                "repost. Refill via the reel loop.")
             # 11/28: this used to `break` and exit 0, so 11/25-11/28 went dark
             # behind a row of green checks. An owed slot with nothing to post
             # is a missed post -- the run goes red so GitHub emails Nick.
@@ -641,9 +671,24 @@ def main():
             break
 
     prune(q)
+    fallback.write_recut(q, now)
+    if a.dry_run:
+        q["items"] = [i for i in q["items"] if not (i.get("repost_of") and i["status"] == "pending")]
+        save_queue(q)
+    elif reposted:
+        alert.notify("DadHax: queue empty, reposted a winner",
+                     f"Posted again: {', '.join(reposted)}. The queue has nothing new. "
+                     f"Re-cut list: stats/RECUT-NEXT.md", urgent=False,
+                     link="https://github.com/step427/dadhax-reels/blob/main/stats/RECUT-NEXT.md")
     if failed:
+        alert.notify("DadHax: post FAILED",
+                     "Instagram refused the post. Open the run log.",
+                     link=RUN_URL)
         sys.exit(1)
     if empty:
+        alert.notify("DadHax: NOTHING posted",
+                     "Queue empty and no rested winner left to repost. Cut something.",
+                     link=RUN_URL)
         print("::error title=Queue empty::Owed a post and the queue has "
               "nothing pending. No reel went out this slot.")
         sys.exit(1)
