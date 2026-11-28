@@ -1,0 +1,34 @@
+name: Verify posts are live
+
+# Independent of publish.yml on purpose: it asks Instagram what is actually up,
+# so it catches a publish run that GitHub dropped, which nothing else can see.
+# Times are 1:37pm / 6:37pm / 11:37pm Central in winter (CST); verify.py reads
+# the Central clock itself, so the summer shift (one hour later) still grades
+# the right day. About 3h of grace after each slot, because the schedule has
+# been running 2-3h late. Odd minutes: GitHub drops on-the-hour runs under load.
+on:
+  schedule:
+    - cron: "37 19 * * *"
+    - cron: "37 0 * * *"
+    - cron: "37 5 * * *"
+  workflow_dispatch:
+
+# NEVER add pull_request_target here. This repo is public.
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Count what is live
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python publisher/verify.py
