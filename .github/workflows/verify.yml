@@ -31,4 +31,5 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GV_HOOK_KEY: ${{ secrets.GV_HOOK_KEY }}
         run: python publisher/verify.py
