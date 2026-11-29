@@ -19,7 +19,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | 03:00 | 31 | 1.0 | 1.6 | 18 |
 | 04:00 | 12 | 1.5 | 2.2 | 10 |
 | 05:00 | 23 | 1.0 | 1.7 | 15 |
-| 06:00 | 5 | 0.0 | 2.0 | 10 |
+| 06:00 | 5 | 0.0 | 2.2 | 10 |
 | 09:00 | 16 | 2.0 | 5.1 | 26 |
 | 11:00 | 2 | 1.0 | 1.0 | 2 |
 | 12:00 | 29 | 1.0 | 3.7 | 44 |
@@ -44,7 +44,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Thu | 40 | 1.0 | 2.5 | 26 |
 | Fri | 49 | 1.0 | 3.8 | 44 |
 | Sat | 47 | 1.0 | 4.5 | 73 |
-| Sun | 45 | 1.0 | 2.9 | 23 |
+| Sun | 45 | 1.0 | 3.0 | 23 |
 
 ### Fresh vs back-catalog
 
@@ -77,7 +77,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | fresh @ 03:00 | 28 | 1.0 | 1.8 | 18 |
 | fresh @ 04:00 | 7 | 1.0 | 1.3 | 4 |
 | fresh @ 05:00 | 17 | 1.0 | 1.8 | 15 |
-| fresh @ 06:00 | 3 | 0.0 | 0.0 | 0 |
+| fresh @ 06:00 | 3 | 0.0 | 0.3 | 1 |
 | fresh @ 09:00 | 14 | 2.0 | 5.0 | 26 |
 | fresh @ 11:00 | 2 | 1.0 | 1.0 | 2 |
 | fresh @ 12:00 | 17 | 1.0 | 2.0 | 9 |
