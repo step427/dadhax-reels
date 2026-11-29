@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Tool 19. Built 2026-11-29 by the dadhax-weekly-tool routine off Nick's 11/27 take (two AIs said they
+     couldn't talk to each other; he found the bridge); council pick 2026-11-29. The stop-and-flag rail stays above the output. -->
+<title>Ask Again — @nicksdadhax</title>
+<meta name="description" content="Your AI said it can't. Tap what's on your side and get a four-question check plus a second ask to paste back in. Free, no gate, nothing leaves your device.">
+
+<style>
+  /* @nicksdadhax — dark field-instrument identity. Same tokens as tools 01-18.
+     SIGNAL YELLOW = your input / the action. WARN RED = the honest rail —
+     here that's "stop before a password or money." */
+  :root {
+    --carbon:   #0F0E0B;
+    --panel:    #17150F;
+    --panel-up: #1E1B14;
+    --hair:     #302B21;
+    --bone:     #F4F0E6;
+    --graphite: #8F887A;
+    --signal:   #FFC629;
+    --signal-d: #C8930F;
+    --warn:     #E8502C;
+    --ply:      #B8935A;
+
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono",
+            "Roboto Mono", Menlo, Consolas, "Courier New", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+
+    --gutter: clamp(18px, 5vw, 40px);
+    --maxw: 660px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--carbon);
+    color: var(--bone);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+    background-image:
+      repeating-linear-gradient(to right,  rgba(242,237,231,.035) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(to bottom, rgba(242,237,231,.035) 0 1px, transparent 1px 28px);
+  }
+
+  .sheet { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter) 96px; }
+
+  header { padding: 34px 0 8px; }
+  .protocol {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: .17em;
+    text-transform: uppercase; color: var(--graphite);
+  }
+  .protocol b { color: var(--signal); font-weight: 700; }
+  h1 {
+    font-family: var(--mono); font-weight: 700;
+    font-size: clamp(28px, 8vw, 48px); line-height: 1.04;
+    letter-spacing: -.03em; text-transform: uppercase;
+    margin: 12px 0 0; text-wrap: balance;
+  }
+  h1 .of { color: var(--signal); }
+  .dek { margin: 14px 0 0; max-width: 46ch; color: #CFC9BB; font-size: 17px; }
+  .dek em { color: var(--bone); font-style: normal; border-bottom: 1.5px solid var(--signal-d); }
+  .dek b { color: var(--bone); }
+
+  .privacy {
+    margin: 18px 0 0; padding: 13px 15px; font-size: 14.5px; line-height: 1.5;
+    color: #CFC9BB; background: var(--panel); border-left: 3px solid var(--signal);
+  }
+  .privacy b { color: var(--bone); }
+
+  .story { margin-top: 24px; padding: 15px 16px; background: var(--panel);
+    border: 1px solid var(--hair); }
+  .story p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.55; color: #CFC9BB; }
+  .story p:last-child { margin-bottom: 0; }
+  .story p b { color: var(--bone); }
+  .story a { color: var(--signal); font-weight: 700; text-decoration: none; }
+  .story a:hover { text-decoration: underline; }
+
+  .whys { margin-top: 26px; border: 1px solid var(--hair); }
+  .why { padding: 14px 15px; border-bottom: 1px solid var(--hair); }
+  .why:last-child { border-bottom: 0; }
+  .why .tag { display: block; font-family: var(--mono); font-size: 12.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-bottom: 5px; color: var(--signal); }
+  .why p { margin: 0; font-size: 15px; line-height: 1.5; color: #CFC9BB; }
+  .why p b { color: var(--bone); }
+
+  .redline-note {
+    margin: 14px 0 0; padding: 9px 12px;
+    border-left: 2.5px solid var(--warn);
+    background: #20130E; /* rgba(232,80,44,.08) on --carbon, solid so contrast is measurable */
+    font-size: 14.5px; line-height: 1.45; color: #E7DCD6;
+  }
+  .redline-note b { color: var(--warn); font-family: var(--mono);
+    font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase;
+    display: block; margin-bottom: 3px; }
+
+  .block { margin-top: 30px; }
+  .lbl {
+    display: block; font-family: var(--mono); font-size: 11.5px;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--graphite);
+    margin-bottom: 8px;
+  }
+  h2.part {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--signal); margin: 34px 0 4px; font-weight: 700;
+    padding-top: 20px; border-top: 1px solid var(--hair);
+  }
+  .partdek { margin: 0 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .partdek b { color: var(--bone); }
+
+  .seed {
+    border: 1.5px solid var(--signal); background: var(--panel);
+    padding: 16px 16px 14px;
+  }
+  .seed .lbl { color: var(--signal); margin-top: 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  @media (max-width: 380px) { .grid2 { grid-template-columns: 1fr; } }
+  input[type=text], input[type=number], input[type=date] {
+    display: block; width: 100%;
+    background: transparent; border: 0; border-bottom: 1.5px solid #453E2C;
+    color: var(--bone); font-family: var(--mono); font-size: 18px;
+    line-height: 1.5; padding: 4px 0 8px; border-radius: 0;
+    font-variant-numeric: tabular-nums; -moz-appearance: textfield;
+  }
+  input[type=date] { color-scheme: dark; min-height: 44px; }
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input::placeholder { color: #6B6455; font-family: var(--sans); font-size: 15px; }
+  input:focus { outline: 0; border-bottom-color: var(--signal); }
+  .seed .lbl + input { margin-bottom: 14px; }
+  .unit { font-family: var(--mono); font-size: 11px; color: var(--graphite); letter-spacing: .08em; }
+  .hint { margin: 6px 0 0; font-size: 13.5px; color: var(--graphite); line-height: 1.45; }
+  .seed .hint { margin: 0 0 16px; }
+
+  .zone { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .zone button { flex: 1 1 0; min-width: 86px; min-height: 48px; padding: 10px 6px; border-radius: 0; cursor: pointer;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+    font-weight: 700; background: transparent; color: var(--bone); border: 1.5px solid #453E2C; }
+  .zone button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .zone button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  /* the schedule */
+  .spec { margin-top: 22px; padding: 18px 16px; background: var(--panel-up);
+    border: 2px solid var(--signal); }
+  .spec[hidden] { display: none; }
+  .spec .lbl { color: var(--signal); }
+  .spec p { margin: 0 0 8px; font-size: 16.5px; line-height: 1.5; color: var(--bone); }
+  .spec p b { color: var(--signal); font-family: var(--mono); }
+  .spec p.fine { margin-top: 10px; font-size: 14px; color: #CFC9BB; }
+  .spec p.no { color: #E7DCD6; border-left: 2.5px solid var(--warn); padding-left: 10px; }
+  .spec p.no b { color: var(--warn); }
+  .steps { margin: 12px 0 0; }
+  .step { padding: 10px 0 8px; border-top: 1px solid var(--hair); }
+  .step .head { display: flex; gap: 12px; align-items: center; margin: 0 0 6px; }
+  .step .pic { flex: 0 0 72px; }
+  .step .pic svg { display: block; width: 72px; height: auto; }
+  .step .pic text { font-family: var(--mono); font-weight: 700; font-size: 10px; fill: var(--signal); }
+  .step h3 { margin: 0; font-family: var(--mono); font-size: 14px; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--signal); }
+  .step h3 i { font-style: normal; color: var(--bone); display: block; letter-spacing: 0; }
+  .step ul { margin: 0; padding: 0 0 0 18px; }
+  .step ul li { font-family: var(--sans); font-size: 14.5px; line-height: 1.4; color: var(--bone); }
+  .step ul li.w { color: #E7DCD6; list-style: "! "; }
+  .step ul li.w::marker { color: var(--warn); font-family: var(--mono); font-weight: 700; }
+
+  .callbox { margin-top: 28px; padding: 18px 16px 16px; background: var(--panel-up);
+    border: 2px dashed var(--signal-d); }
+  .callbox .lbl { color: var(--signal); }
+  .callbox .means { margin: 10px 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .callbox .means b { color: var(--bone); }
+  .callbox input[type=text] { font-family: var(--sans); font-size: 17px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .actions button {
+    font-family: var(--mono); font-size: 12.5px; letter-spacing: .1em;
+    text-transform: uppercase; font-weight: 700; min-height: 48px;
+    padding: 13px 18px; border-radius: 0; cursor: pointer;
+    background: var(--signal); color: #14100F; border: 1.5px solid var(--signal);
+  }
+  .actions button.ghost { background: transparent; color: var(--bone); border-color: #453E2C; }
+  .actions button:hover { filter: brightness(1.1); }
+  .actions button.ghost:hover { border-color: var(--signal); color: var(--signal); filter: none; }
+  .actions button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  .said {
+    margin-top: 14px; font-family: var(--mono); font-size: 12px;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--signal);
+    min-height: 1em;
+  }
+
+  .titleblock {
+    margin-top: 44px; border: 1px solid var(--hair);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  }
+  .tb { padding: 11px 13px; border-right: 1px solid var(--hair); }
+  .tb:last-child { border-right: 0; }
+  .tb dt {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--graphite); margin: 0 0 4px;
+  }
+  .tb dd {
+    margin: 0; font-family: var(--mono); font-size: 13px; font-weight: 700;
+    color: var(--bone); font-variant-numeric: tabular-nums;
+  }
+  .tb dd.red { color: var(--signal); }
+
+  .cta { margin-top: 18px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .cta b { color: var(--bone); }
+  .cta a { color: var(--signal); font-weight: 700; text-decoration: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media print {
+    @page { size: letter; margin: .5in .55in; }
+    :root {
+      --carbon: #fff; --panel: #fff; --panel-up: #FFF8E2;
+      --hair: #C9C2BC; --bone: #14100F; --graphite: #5E5651;
+      --signal: #7A5B00; --signal-d: #7A5B00; --warn: #B93A18; --ply: #E4D2A8;
+    }
+    body { background-image: none; font-size: 10.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .actions, .said, .nav, .tail, .cta, .privacy { display: none; }
+    .spec[hidden] { display: block !important; }
+    input { border-bottom-color: #9AA0A8; min-height: .42in; }
+    .redline-note { background: none; }
+    h1 { font-size: 26pt; }
+  }
+</style>
+<style>
+  /* Tool 19 additions: "what's on your side" taps, the four-question check, the copyable second ask. */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .chips button { min-height: 48px; padding: 10px 12px; border-radius: 0; cursor: pointer; text-align: left;
+    font-family: var(--sans); font-size: 15.5px; line-height: 1.25; background: transparent;
+    color: var(--bone); border: 1.5px solid #453E2C; flex: 1 1 140px; }
+  .chips button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .chips button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+  .seed input[type=text] { font-family: var(--sans); font-size: 17px; }
+  .check { margin: 10px 0 0; padding: 0; list-style: none; }
+  .check li { padding: 9px 0 8px; border-top: 1px solid var(--hair); font-size: 15.5px; line-height: 1.45; }
+  .check li b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--signal); }
+  .check li ul { margin: 4px 0 0; padding: 0 0 0 18px; }
+  .check li ul li { border: 0; padding: 2px 0; font-size: 14.5px; }
+  .ask { margin: 14px 0 0; padding: 12px 13px; background: var(--carbon); border: 1px solid var(--hair);
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.5; color: var(--bone); white-space: pre-wrap; }
+  .story p a, .fine a { color: var(--signal); }
+  @media print {
+    .chips, h2.part, .partdek, .story, .callbox, header .dek, .seed { display: none; }
+  }
+</style>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <nav class="nav">
+    <div class="navtop">
+      <a class="brand" href="index.html">@nicksdadhax</a>
+      <span class="meta">Tool 19 · free · no gate</span>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="toolbox.html" aria-current="true"><svg class="tbx" width="15" height="13" viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g class="lid"><path d="M5.5 4.5v-.75a2.5 2.5 0 0 1 5 0v.75"/><rect x="1" y="4.5" width="14" height="2.5" rx=".5"/></g><rect x="1" y="7" width="14" height="6" rx=".5"/></svg>The Toolbox</a>
+      <a href="log.html">The Flip</a>
+      <a href="houses.html">I have a house</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="protocol">AI <b>·</b> the first no isn't the last word <b>·</b> ask again</div>
+    <h1>Ask <span class="of">again</span></h1>
+    <p class="dek">You ask your AI for something and it says, politely, <em>I can't do that.</em>
+      So you drop it. Most of us do. That first no is the thing standing between you and the job.</p>
+    <p class="dek">An AI is often wrong about its own reach. It doesn't always know what's plugged
+      in, installed, or open on your side. Tap what you actually have, and you walk out with
+      <b>a 4-question check and a second ask</b> to paste right back in. Mine from last week is
+      loaded below.</p>
+    <p class="privacy"><b>Nothing you tap or type here leaves your device.</b> No account, no
+      server, no analytics. It's erased when you close the tab, so copy your second ask.</p>
+  </header>
+
+  <div class="redline-note">
+    <b>stop before a password or money</b>
+    Ask again, but not past this line. Never hand an AI your passwords, your bank or card login,
+    or anyone else's account. Some sites ban automated tools in their terms, so read them before
+    you let an agent drive. Your own devices, your own accounts. The second ask below tells the AI
+    to stop and flag all of this instead of doing it.
+  </div>
+
+  <div class="story">
+    <span class="lbl">Why this one exists</span>
+    <p>I never coded. I <a href="https://www.instagram.com/reel/Db5wMXXjJBz/">built a website from
+      my pocket</a> anyway, and an AI <a href="https://www.instagram.com/reel/Ddh78Y-AHMa/">drew my
+      mudroom plan</a>.</p>
+    <p>Last week <b>both Claude and Grok Bot told me they couldn't talk to each other.</b> But I was
+      on my laptop with my phone plugged in. Claude can drive my laptop, and the Grok Bot app was on
+      that laptop too. When an AI tells me it can't do something, a lot of the time I'm like,
+      <b>actually, you already did.</b> That's cool. Let's see what happens with
+      it. This page is the second ask.</p>
+  </div>
+
+  <h2 class="part">Part 1 &mdash; What it said</h2>
+  <p class="partdek">One line each. Plain words are fine.</p>
+  <div class="seed">
+    <span class="lbl">What you asked it to do</span>
+    <input type="text" id="askText" placeholder="e.g. rename every photo in my trip folder">
+    <span class="lbl">What it said it can't do (optional)</span>
+    <input type="text" id="saidText" placeholder="e.g. I can't see your files">
+  </div>
+
+  <h2 class="part">Part 2 &mdash; What's on your side</h2>
+  <p class="partdek">Tap <b>everything you actually have</b> right now. The bridge is usually in this list.</p>
+  <div class="chips" id="have" role="group" aria-label="What's on your side"></div>
+
+  <h2 class="part">Part 3 &mdash; Your second ask</h2>
+  <div class="spec" id="spec">
+    <span class="lbl" id="oLabel">Your second ask</span>
+    <ul class="check" id="oCheck"></ul>
+    <div class="ask" id="oAsk"></div>
+    <p class="fine">If it still says no after this, believe the second no. It should name the one
+      missing piece, and that piece is your next search.</p>
+  </div>
+
+  <div class="callbox">
+    <span class="lbl">The boulder question</span>
+    <p class="means">Name one person who gave up on an AI this month because it said it couldn't.
+      <b>Now make the call.</b> Ask: &ldquo;What did it say it couldn't do? Let's ask it again
+      together.&rdquo;</p>
+  </div>
+
+  <div class="actions">
+    <button id="copyBtn" type="button">Copy my second ask</button>
+    <button id="printBtn" class="ghost" type="button">Print it</button>
+    <button id="resetBtn" class="ghost" type="button">Start over</button>
+  </div>
+  <div class="said" id="said" role="status" aria-live="polite"></div>
+
+  <p class="cta">The four questions and the bridge list are my own synthesis from asking again
+    a lot. They don't promise a bridge exists. They make sure you looked before you quit.</p>
+
+  <dl class="titleblock">
+    <div class="tb"><dt>Protocol</dt><dd>BRIDGE</dd></div>
+    <div class="tb"><dt>Tool</dt><dd>19 of 19</dd></div>
+    <div class="tb"><dt>Bridges</dt><dd class="red" id="nBridges">&mdash;</dd></div>
+    <div class="tb"><dt>By</dt><dd class="red">@nicksdadhax</dd></div>
+  </dl>
+
+  <!--TAIL-->
+  <div class="tail">
+  <a class="tail-next" href="7-layers-of-why.html">
+    <span class="k">Read next</span>
+    <b>Tool 01 &mdash; 7 Layers of Why</b>
+    <span class="s">You found a way past the first no. This one finds out why the job matters
+      to you, seven layers down.</span>
+  </a>
+  <section class="optin" id="next">
+    <h2>What I ask</h2>
+    <p class="plain">That was free and nothing here sits behind an email. If it was
+      useful, here's the whole exchange: <b>send it to one or two people who'd use it
+      too.</b> That's it. I'm trusting you with it, you pass it on.</p>
+    <p class="plain">Want the next one before anyone else? I'm building an interest
+      list &mdash; no selling, no sequence, your address goes nowhere.
+      <a href="index.html#next">Exactly what that means, in plain words.</a></p>
+    <p class="fine">The list itself isn't open yet &mdash; I'm still setting it up, and
+      I'd rather say that than put up a box that doesn't work. The ask above stands
+      either way, and it's the one that matters. If you want to tell me what to build
+      next, my DMs are open.</p>
+    <div class="ctas">
+      <a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a>
+    </div>
+  </section>
+  </div>
+  <!--/TAIL-->
+
+  <p class="cta">Free. This tool asks you for nothing: no gate, no email, no
+    analytics. After you ask again, <b>DM me what came back</b>.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  // each item: what you tap, and the bridge it can be
+  var HAVE = [
+    { d: "My laptop", b: "an AI desktop app or agent that can work in the folders and apps on that computer, once you allow it" },
+    { d: "My phone", b: "the AI app on your phone, with whatever you've allowed it in the phone's settings" },
+    { d: "Phone plugged into the laptop", b: "the cable: some laptop agents can work the phone's screen once you turn that on" },
+    { d: "The other app is on the same computer", b: "one agent that drives the computer can carry messages between two apps" },
+    { d: "A shared folder (Drive, Dropbox)", b: "one side writes a file, the other side reads it" },
+    { d: "A browser it can open", b: "a browser extension or agent can read and click the page you have open" },
+    { d: "The files themselves", b: "upload or attach them, so it works on the real thing, not a description" },
+    { d: "Just me and copy-paste", b: "you are the bridge: copy one answer into the other, by hand" }];
+  var KEY = "ndh-ask-again-v1";
+  var EX = { ask: "Get you and my Grok Bot app passing messages", said: "I can't talk to other AI apps", have: [0, 2, 3] };
+  var $ = function (id) { return document.getElementById(id); };
+  var said = $("said");
+  var st = { have: EX.have.slice(), touched: false };
+  HAVE.forEach(function (t, i) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = t.d;
+    b.addEventListener("click", function () {
+      var at = st.have.indexOf(i);
+      if (at >= 0) st.have.splice(at, 1); else st.have.push(i);
+      st.have.sort(function (a, z) { return a - z; });
+      st.touched = true; refresh();
+    });
+    $("have").appendChild(b);
+  });
+  function val(id, ex) { var v = $(id).value.trim(); return v || (st.touched ? "" : ex); }
+  function ask() { return val("askText", EX.ask) || "the thing I asked for"; }
+  function no() { return val("saidText", EX.said) || "that you can't"; }
+  function mine() { return st.have.length ? st.have : [7]; }   // copy-paste is always on the table
+  function askText() {
+    var have = mine().map(function (i) { return "- " + HAVE[i].d; }).join("\n");
+    return [
+      "Earlier I asked you to: " + ask() + ".",
+      "You said: " + no() + ". Before we accept that, let's ask again.",
+      "",
+      "1. List every tool, connector, permission and app you can reach in this chat right now.",
+      "   Mark any you've already used in this conversation.",
+      "2. Here's what's on my side:",
+      have,
+      "3. Give me up to three ways to get this done using only what's on that list, least setup",
+      "   first. For each: what I'd have to switch on, and one sentence on what could go wrong.",
+      "4. If a way needs a password, a payment, a bank or card login, someone else's account, or a",
+      "   site whose terms ban automated tools: stop and flag it. Don't do it.",
+      "5. If it truly can't be done with what we have, name the one missing piece.",
+      "",
+      "Keep it short. Walk me through one way at a time when I pick it."
+    ].join("\n");
+  }
+  function li(host, head, text, sub) {
+    var l = document.createElement("li"), b = document.createElement("b");
+    b.textContent = head; l.appendChild(b); l.appendChild(document.createTextNode(text));
+    if (sub) { var u = document.createElement("ul"); sub.forEach(function (s) { var x = document.createElement("li"); x.textContent = s; u.appendChild(x); }); l.appendChild(u); }
+    host.appendChild(l);
+  }
+  function draw() {
+    var c = $("oCheck"); c.textContent = "";
+    li(c, "1 · Can't, or not set up yet?", "It said “" + no() + ".” Make it list what it can reach before you believe that.");
+    li(c, "2 · What's on your side", "You tapped " + mine().length + ":", mine().map(function (i) { return HAVE[i].d; }));
+    li(c, "3 · The bridge", "Something both sides can touch. From your list:", mine().map(function (i) { return HAVE[i].b; }));
+    li(c, "4 · Is the bridge yours to use?", "Your devices, your accounts, a site that allows it. No passwords, no money, nobody else's login.");
+    $("oAsk").textContent = askText();
+    $("nBridges").textContent = String(mine().length);
+    $("oLabel").textContent = st.touched ? "Your second ask" : "The example: mine from last week. Tap yours above.";
+  }
+  function refresh() {
+    Array.prototype.forEach.call($("have").children, function (b, n) { b.setAttribute("aria-pressed", st.have.indexOf(n) >= 0 ? "true" : "false"); });
+    draw(); save();
+  }
+  function save() {
+    try {
+      // sessionStorage, NOT localStorage: same promise as every tool on the site.
+      sessionStorage.setItem(KEY, JSON.stringify({ st: st, a: $("askText").value, s: $("saidText").value }));
+    } catch (e) {}
+  }
+  function load() {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (!d || !d.st || !Array.isArray(d.st.have)) return;
+    st.have = d.st.have.filter(function (i) { return i >= 0 && i < HAVE.length; });
+    st.touched = !!d.st.touched;
+    $("askText").value = d.a || ""; $("saidText").value = d.s || "";
+  }
+  ["askText", "saidText"].forEach(function (id) {
+    $(id).addEventListener("input", function () { st.touched = true; draw(); save(); });
+  });
+  $("printBtn").addEventListener("click", function () { window.print(); });
+  function copyText(text, okMsg) {
+    function fallback() {
+      var t = document.createElement("textarea"); t.value = text;
+      t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { said.textContent = okMsg; },
+        function () { fallback(); said.textContent = okMsg; });
+    } else { fallback(); said.textContent = okMsg; }
+  }
+  $("copyBtn").addEventListener("click", function () { copyText(askText(), "Copied. Paste it into the same chat that said no."); });
+  $("resetBtn").addEventListener("click", function () {
+    st = { have: EX.have.slice(), touched: false }; $("askText").value = ""; $("saidText").value = "";
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    refresh(); said.textContent = "Cleared. Back to the example."; window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  load(); refresh();
+  window.__askAgain = { askText: askText, HAVE: HAVE };   // for the engine check
+})();
+</script>
+</body>
+</html>
