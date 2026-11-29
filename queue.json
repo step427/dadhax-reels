@@ -5806,7 +5806,7 @@
     {
       "file": "ig-20q-q13.mp4",
       "title": "20Q: What I'm afraid people will find out",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-11-28",
       "caption": "Hey Dad,\n\nAn AI asked me what I'm most afraid people will find out.\n\nFifth grade, last day of school. A kid who thought we were friends kept talking to me at lunch. I carved \"I hate you\" into my styrofoam tray with a fork and showed it to him. I could feel his heart drop.\n\nWe were getting picked on by the same kids. The closer we were, the more I figured I'd get picked on.\n\nI'm nearly 40. The answer is still that I was unkind.\n\nThis is one of 20 hard questions an AI asked me, unrehearsed. The exercise came from @askvinh: answer 20 hard questions on camera with no rehearsal, then listen back, watch it on mute, and read the transcript.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
       "arc_slot": "20Q series 6 of 20 (off-arc; Nick release 2026-11-07)",
@@ -5819,7 +5819,11 @@
       "topic_class": "talk",
       "kind": "new",
       "source_raw": "20q-long-v2-white.mp4 (Drive 07_Content/20 Questions - Long Form/Shorts - white background)",
-      "_note": "Cut 10/31 on the laptop (Sam FIX r1 applied). Verdict = Nick's release 11/07 ('chop it up'), re-confirmed 11/28 in a cloud session. Caption from Drive cap-q13.txt; tail changed: YouTube claim removed (long form not uploaded), @askvinh credit added (Nick 11/15 rule). q13 audio was boosted 12 dB; Nick's listen-check still owed, so it posts last."
+      "_note": "Cut 10/31 on the laptop (Sam FIX r1 applied). Verdict = Nick's release 11/07 ('chop it up'), re-confirmed 11/28 in a cloud session. Caption from Drive cap-q13.txt; tail changed: YouTube claim removed (long form not uploaded), @askvinh credit added (Nick 11/15 rule). q13 audio was boosted 12 dB; Nick's listen-check still owed, so it posts last.",
+      "permalink": "https://www.instagram.com/reel/DgU1o95hdhI/",
+      "posted_at": "2026-11-29T06:33:37-06:00",
+      "src_commit": "313be22d7e2a1ee8edc14b711ed453a0520d4531",
+      "fb_page_video_id": "972064449061084"
     }
   ]
 }
