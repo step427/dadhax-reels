@@ -5828,7 +5828,7 @@
     {
       "file": "ig-1129-pencil.mp4",
       "title": "Pencil first, then the square (re-cut)",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-11-30",
       "caption": "Hey Dad,\n\nYou'll be off like a sixteenth of an inch if you don't have a sharp pencil.\n\nBefore you buy a new tape, ask again.\n\n1. Put your pencil on the mark first.\n2. Bring your square to the pencil.\n3. Keep that pencil sharp. The sharper, the better.\n\nFollow for the shop fix I wish I'd known sooner.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
       "arc_slot": "Mon 11/30 6p",
@@ -5843,7 +5843,11 @@
       "hypothesis": "If the hands-on trick opens and a lens-contact frame-one hold leads, then retention beats ig-0817-pencil, because the viewer sees the method before the rule",
       "cover_ms": 200,
       "recut_of": "ig-0817-pencil.mp4",
-      "kind": "old"
+      "kind": "old",
+      "permalink": "https://www.instagram.com/reel/DgV0bZwBCyH/",
+      "posted_at": "2026-11-29T15:42:03-06:00",
+      "src_commit": "5967f62200e21683bdf744f91234bde196d1ccf1",
+      "fb_page_video_id": "1226635936562156"
     }
   ]
 }
