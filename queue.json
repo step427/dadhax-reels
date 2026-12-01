@@ -5947,6 +5947,25 @@
       "sam_verdict": "POST 2026-12-01",
       "topic_class": "meta",
       "source_raw": "PXL_20261127_020814641.mp4"
+    },
+    {
+      "file": "ig-1201-bitnoodle.mp4",
+      "title": "Router bits, in a pool noodle.",
+      "status": "pending",
+      "earliest": "2026-12-01",
+      "caption": "Hey Dad,\n\nAsk again: bit holder / pool noodle hack.\n\nQuick bit holder build: 5-10 minutes. Customizable, and it mounts easy to the wall.\n\nPush the bits in shank first. They come out with one pull.\n\nPro tip: use a bread knife to cut the foam.\n\nFollow for more shop fixes like this.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
+      "arc_slot": "Tue 12/1 6p",
+      "pix": "P",
+      "value_forms": [
+        "implementation",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-01",
+      "topic_class": "utility",
+      "source_raw": "yt:SXW39spNV08",
+      "hypothesis": "If the re-cut opens on the one-pull proof and runs 8.6s instead of 12.6s, then 3s hold and % watched beat ig-yt-bitnoodle AND average watch stays >= the parent's seconds x 0.69, because the payoff is in frame one. NOTE: parent has no retention.json row yet; pull its insights before scoring.",
+      "recut_of": "ig-yt-bitnoodle.mp4",
+      "kind": "old"
     }
   ]
 }
