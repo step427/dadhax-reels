@@ -20,11 +20,11 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | 04:00 | 12 | 1.5 | 2.2 | 10 |
 | 05:00 | 23 | 1.0 | 1.7 | 15 |
 | 06:00 | 5 | 1.0 | 2.6 | 10 |
-| 08:00 | 1 | 1.0 | 1.0 | 1 |
+| 08:00 | 1 | 2.0 | 2.0 | 2 |
 | 09:00 | 16 | 2.0 | 5.1 | 26 |
 | 11:00 | 2 | 1.0 | 1.0 | 2 |
 | 12:00 | 29 | 1.0 | 3.7 | 44 |
-| 13:00 | 32 | 3.0 | 7.3 | 73 |
+| 13:00 | 32 | 3.0 | 7.4 | 74 |
 | 14:00 | 37 | 1.0 | 8.7 | 173 |
 | 15:00 | 16 | 0.0 | 1.8 | 11 |
 | 16:00 | 7 | 0.0 | 2.0 | 7 |
@@ -44,14 +44,14 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Wed | 44 | 1.0 | 3.4 | 31 |
 | Thu | 40 | 1.0 | 2.5 | 26 |
 | Fri | 49 | 1.0 | 3.8 | 44 |
-| Sat | 47 | 1.0 | 4.5 | 73 |
+| Sat | 47 | 1.0 | 4.5 | 74 |
 | Sun | 47 | 2.0 | 3.4 | 23 |
 
 ### Fresh vs back-catalog
 
 | Kind | Posts | Median | Mean | Best |
 |---|---|---|---|---|
-| back-catalog | 120 | 2.0 | 6.3 | 173 |
+| back-catalog | 120 | 2.0 | 6.4 | 173 |
 | fresh | 200 | 1.0 | 2.2 | 26 |
 
 ### Hour x kind — which one is actually driving it
@@ -62,15 +62,15 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | back-catalog @ 04:00 | 5 | 2.0 | 3.6 | 10 |
 | back-catalog @ 05:00 | 6 | 0.5 | 1.3 | 4 |
 | back-catalog @ 06:00 | 2 | 5.5 | 5.5 | 10 |
-| back-catalog @ 08:00 | 1 | 1.0 | 1.0 | 1 |
+| back-catalog @ 08:00 | 1 | 2.0 | 2.0 | 2 |
 | back-catalog @ 09:00 | 2 | 6.0 | 6.0 | 10 |
 | back-catalog @ 12:00 | 12 | 2.0 | 6.2 | 44 |
-| back-catalog @ 13:00 | 25 | 3.0 | 8.7 | 73 |
+| back-catalog @ 13:00 | 25 | 3.0 | 8.8 | 74 |
 | back-catalog @ 14:00 | 29 | 1.0 | 10.7 | 173 |
 | back-catalog @ 15:00 | 9 | 1.0 | 2.2 | 11 |
 | back-catalog @ 16:00 | 3 | 0.0 | 2.3 | 7 |
 | back-catalog @ 17:00 | 9 | 2.0 | 2.7 | 9 |
-| back-catalog @ 18:00 | 6 | 2.0 | 5.0 | 20 |
+| back-catalog @ 18:00 | 6 | 2.0 | 5.3 | 22 |
 | back-catalog @ 19:00 | 2 | 5.0 | 5.0 | 10 |
 | back-catalog @ 20:00 | 5 | 1.0 | 2.8 | 11 |
 | back-catalog @ 21:00 | 1 | 0.0 | 0.0 | 0 |
@@ -110,12 +110,12 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 05:00 | 34 | 1.0 | 2.7 | 50 |
 | 06:00 | 21 | 0.0 | 1.0 | 10 |
 | 07:00 | 17 | 1.0 | 0.6 | 3 |
-| 08:00 | 32 | 1.0 | 2.1 | 30 |
+| 08:00 | 32 | 1.0 | 2.2 | 30 |
 | 09:00 | 39 | 2.0 | 3.8 | 33 |
 | 10:00 | 34 | 0.0 | 0.7 | 5 |
 | 11:00 | 22 | 0.0 | 0.9 | 5 |
 | 12:00 | 52 | 1.0 | 3.9 | 72 |
-| 13:00 | 54 | 1.0 | 4.6 | 73 |
+| 13:00 | 54 | 1.0 | 4.6 | 74 |
 | 14:00 | 68 | 1.0 | 5.3 | 173 |
 | 15:00 | 59 | 0.0 | 1.1 | 12 |
 | 16:00 | 42 | 0.5 | 1.5 | 20 |
@@ -134,7 +134,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | Wed | 111 | 1.0 | 2.7 | 50 |
 | Thu | 105 | 1.0 | 2.0 | 35 |
 | Fri | 119 | 1.0 | 2.2 | 44 |
-| Sat | 138 | 0.0 | 2.8 | 73 |
+| Sat | 138 | 0.0 | 2.8 | 74 |
 | Sun | 159 | 0.0 | 1.8 | 42 |
 
 ## Top 10 by likes
@@ -142,7 +142,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | Posted (CT) | Likes | Comments | Kind | Link |
 |---|---|---|---|---|
 | 2026-09-29 14:22 | 173 | 6 | back-catalog | https://www.instagram.com/reel/Dd4f9HOlWhe/ |
-| 2026-11-14 13:06 | 73 | 1 | back-catalog | https://www.instagram.com/reel/Dfu6uHBDxuO/ |
+| 2026-11-14 13:06 | 74 | 1 | back-catalog | https://www.instagram.com/reel/Dfu6uHBDxuO/ |
 | 2025-11-22 12:47 | 72 | 0 | hand-posted | https://www.instagram.com/reel/DRXot5Bjzbn/ |
 | 2025-08-06 05:28 | 50 | 0 | hand-posted | https://www.instagram.com/reel/DNAppmhgQfr/ |
 | 2026-08-28 12:29 | 44 | 0 | back-catalog | https://www.instagram.com/reel/Dcl5mWqksgL/ |
