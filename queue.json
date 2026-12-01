@@ -5931,6 +5931,22 @@
       "permalink": "https://www.instagram.com/reel/DgZj8csq-zj/",
       "posted_at": "2026-12-01T02:34:58-06:00",
       "fb_page_video_id": "2221861265421633"
+    },
+    {
+      "file": "ig-1127-grk.mp4",
+      "title": "Two AIs said they couldn't talk. Ask again.",
+      "status": "pending",
+      "earliest": "2026-12-01",
+      "caption": "Hey Dad,\n\nWhen I'm talking to my AI and it tells me I can't do something, I think of Doc Brown talking to Marty: \"You're not thinking fourth-dimensionally, Marty.\"\n\nBoth Claude and Grok Bot told me they couldn't talk to each other. But I was on my laptop with my phone plugged in. Claude can drive my laptop, and if the Grok Bot app is installed on the laptop, Claude can drive that app too.\n\nSo I was like, actually, that's not right. Now Grok Bot and my Claude are talking to each other. Let's see what happens with it.\n\nThat first \"I can't\" is often about what it thinks it can reach, not what's actually on your desk. So the next time it says it can't, ask again. I built a free page that writes the re-ask for you: say what you asked, tap what's on your side, copy it. Type this into your browser:\n\nhttps://step427.github.io/dadhax-reels/ask-again.html\n\nI post the one I wish somebody had told me. Follow for more like this.\n\nThanks, Dad. I love you, Dad.",
+      "arc_slot": "Tue 12/1 first open",
+      "pix": "I",
+      "value_forms": [
+        "entertainment",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-01",
+      "topic_class": "meta",
+      "source_raw": "PXL_20261127_020814641.mp4"
     }
   ]
 }
