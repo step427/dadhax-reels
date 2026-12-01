@@ -1,0 +1,21 @@
+{
+ "page": "diy.html",
+ "sha": "9be3b2598633",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LINE LENGTH: 33 chars/line on mobile (aim 35-45).",
+  "LONG: 5.8 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 33,
+  "words": 575,
+  "pageHeightPx": 4746,
+  "screens": 5.8,
+  "longestBlockWords": 26,
+  "links": 18
+ },
+ "fills": {},
+ "audited": "2026-11-29T13:48:22+00:00"
+}
