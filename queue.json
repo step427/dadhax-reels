@@ -5978,7 +5978,7 @@
     {
       "file": "ig-1202-woodfiller.mp4",
       "title": "A baker's sifter for wood filler",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-02",
       "caption": "Hey Dad,\n\nAsk again: DIY wood filler technique: glue + saw dust + kitchen tools.\n\n1. Blender for extra fine saw dust.\n2. Squeeze wood glue into the gap.\n3. Baker's sifter to get only the finest dust. Allows filling the smallest gaps.\n4. Pat, push, rub into gaps.\n5. Sanded to perfection.\n\nNo better color match than the saw dust from the exact project.\n\nSave this for your next gap.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
       "arc_slot": "Wed 12/2 9a",
@@ -5992,7 +5992,11 @@
       "source_raw": "yt:DvXrCUUn-JA",
       "hypothesis": "If the odd tool (baker's sifter) opens the reel and the cut runs 12.9s, then avg % watched beats ig-1006's 57.6% and saves per view beat its 32/5,404, because a shorter odd-tool open holds a larger share of the reel.",
       "recut_of": "ig-diy-woodfiller.mp4",
-      "kind": "old"
+      "kind": "old",
+      "permalink": "https://www.instagram.com/reel/DgdK8kFp4ku/",
+      "posted_at": "2026-12-02T12:13:28-06:00",
+      "src_commit": "a205d731a82967d68d70903ddbc91db4c8ff4a67",
+      "fb_page_video_id": "2890634051322757"
     }
   ]
 }

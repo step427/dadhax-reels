@@ -10,10 +10,10 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 
 | # | Likes | Reel | Posted | Raw to re-cut from | What it says |
 |---|---|---|---|---|---|
-| 1 | 44 | `ig-diy-woodfiller.mp4` | 2026-08-28 | `n/a` | Wood filler you can't buy in a store: glue plus the sawdust off the board you're filling. |
-| 2 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
-| 3 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
-| 4 | 23 | `ig-diy-miterfence.mp4` | 2026-08-23 | `n/a` | The fence was bent. So I broke it. |
-| 5 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
+| 1 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
+| 2 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
+| 3 | 23 | `ig-diy-miterfence.mp4` | 2026-08-23 | `n/a` | The fence was bent. So I broke it. |
+| 4 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
+| 5 | 21 | `ig-diy-knives.mp4` | 2026-08-18 | `n/a` | Ten years of kitchen knives, coming back one pass at a time. |
 
-_Updated 2026-12-02 06:24 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-02 12:12 Central. Bar: 5+ likes; recent = last 14 days._
