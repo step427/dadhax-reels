@@ -94,7 +94,7 @@ h3 { font-size:21px; line-height:1.2; margin:0; }
 .join { background:var(--panel); border:1px solid var(--hair); border-radius:22px; padding:24px 20px; margin:52px 0 0; }
 .join h2 { margin-top:0; }
 .join label { display:block; font:600 13px var(--sans); color:var(--graphite); margin:12px 0 5px; }
-.join input[type=text], .join input[type=email] { width:100%; min-height:48px; padding:10px 14px; font:16px var(--sans);
+.join input[type=text], .join input[type=email], .join textarea { width:100%; min-height:48px; padding:10px 14px; font:16px var(--sans);
   background:var(--carbon); color:var(--bone); border:1px solid var(--hair); border-radius:12px; }
 .join input:focus-visible { outline:2px solid var(--bone); outline-offset:1px; }
 .join .two { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
