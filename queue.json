@@ -6012,6 +6012,24 @@
       "permalink": "https://www.instagram.com/reel/DgeH5e8qXjk/",
       "posted_at": "2026-12-02T21:06:02-06:00",
       "fb_page_video_id": "1879521699711720"
+    },
+    {
+      "file": "ig-1203-bridge.mp4",
+      "title": "AI said it can't. Find the bridge.",
+      "status": "pending",
+      "earliest": "2026-12-04",
+      "caption": "Hey Dad,\n\n\"Both Claude and Grok Bot told me that they couldn't talk to each other.\"\n\n\"Actually, that's not right.\"\n\n\"Claude is able to drive my laptop, and if I have the Grok Bot application installed on my laptop, it can drive the Grok Bot app.\"\n\nAsk again: build your second ask, free: nicksdadhax.com/ask-again\n\nThanks, Dad. I love you, Dad.",
+      "arc_slot": "Fri 12/4 1p",
+      "pix": "X",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-03",
+      "topic_class": "meta",
+      "source_raw": "PXL_20261127_020814641.mp4",
+      "hypothesis": "If the hook names the bridge and the closer points at Tool 19, then ask-again clicks beat the 12/1 launch reel, because the ask is the reel's payoff",
+      "cover_ms": 1000
     }
   ]
 }
