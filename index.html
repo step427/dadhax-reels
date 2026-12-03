@@ -64,30 +64,38 @@
   <p class="muted" style="margin-top:12px;font-size:15px">Want the build plans to print and take to the garage? <a href="kits.html">The kits shelf →</a></p>
 
   <section class="join" id="next">
-    <h2>Get what I build next</h2>
-    <p>One email when something new is worth your time: a tool, a kit, a lesson I paid for so you don't have to.
-      The tools stay free and ungated either way. This list is the only thing on the site that asks for anything.</p>
+    <h2>Feel a little adrift?</h2>
+    <p>Two or three years ago that was me: good job, a stack of books read, a feeling there was more,
+      and no idea where to point it. AI is what finally got me moving. I'm building a small class on how,
+      for people standing where I stood. The list hears first.</p>
+    <p class="fine">Three questions, all optional, then your email. Your answers go to a private database only I read.
+      No selling it, no sharing it, no ads. Unsubscribe anytime.</p>
 
-    <div id="pending">
-      <p class="fine">The list opens soon, and I'd rather say so than put up a box that doesn't work.
-        Until then, DM me and I'll send you the next one myself.</p>
-      <div class="ctas"><a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a></div>
-    </div>
-
-    <form id="joinForm" novalidate hidden>
+    <form id="joinForm" novalidate>
+      <label>Which one sounds most like you right now?</label>
+      <div class="lanes">
+        <label class="chk"><input type="radio" name="stuck" value="job-not-life"> I'm good at my job, and it's not the life I pictured</label>
+        <label class="chk"><input type="radio" name="stuck" value="read-not-moved"> I've read the books. Nothing has actually moved.</label>
+        <label class="chk"><input type="radio" name="stuck" value="ideas-no-time"> I've got ideas and no hours to build them</label>
+        <label class="chk"><input type="radio" name="stuck" value="ai-behind"> AI feels like it's leaving me behind</label>
+        <label class="chk"><input type="radio" name="stuck" value="other"> Something else</label>
+      </div>
+      <label for="cost">If nothing changes in the next year, what does that cost you?</label>
+      <textarea id="cost" name="cost" rows="2" maxlength="600" placeholder="Be honest. Only I read this."></textarea>
+      <label for="gain">If AI handed you back five hours a week, what would you do with them?</label>
+      <textarea id="gain" name="gain" rows="2" maxlength="600" placeholder="The real answer, not the polite one."></textarea>
       <div class="two">
         <div><label for="fn">First name</label><input id="fn" name="fname" type="text" autocomplete="given-name" required></div>
         <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
       </div>
-      <label>What you're building (pick any)</label>
+      <label>Also interested in (pick any)</label>
       <div class="lanes">
         <label class="chk"><input type="checkbox" name="lane" value="diy"> DIY and garage builds</label>
-        <label class="chk"><input type="checkbox" name="lane" value="ai"> AI for life and business</label>
         <label class="chk"><input type="checkbox" name="lane" value="realestate"> Real estate and financial freedom</label>
       </div>
       <div class="hp" aria-hidden="true"><label for="hw_check">Leave empty</label><input id="hw_check" name="hw_check" type="text" tabindex="-1" autocomplete="off"></div>
-      <label class="chk" style="margin-top:12px"><input type="checkbox" id="ok" required> Yes, email me when something new is up. Unsubscribe anytime.</label>
-      <button type="submit">Send me the next one</button>
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="ok" required> Yes, email me about the class and new tools. Unsubscribe anytime.</label>
+      <button type="submit">Save my spot</button>
       <p class="msg" id="msg" aria-live="polite"></p>
     </form>
   </section>
@@ -105,15 +113,11 @@
   if (location.hash === '#houses') location.replace('houses.html');
 })();
 if (/[?&]slots\b/.test(location.search)) document.body.classList.add('slots');
-/* The list. LIST_LIVE flips to true once the 'dadhax' form exists in Nick's form script
-   (one entry + a sheet; see the hand-over memo). Until then the honest DM block shows.
-   ?list in the URL shows the form for testing. */
+/* The list (opened 2026-12-02). Posts to the nicksdadhax-demos worker, which saves to D1 (client-demos src/list.js). */
 (function(){
-  var LIST_LIVE = false;
-  var WEBHOOK = 'https://script.google.com/macros/s/AKfycbzzI0CNMYQmPlhqw5fIgYgqzxS4rWI1-4dvrXQWmDCaM8tA_AkHS3MkGex3VSRAmX6h/exec';
+  var ENDPOINT = 'https://nicksdadhax-demos.client-demos.workers.dev/api/list';
   var f = document.getElementById('joinForm'), m = document.getElementById('msg');
-  if (!(LIST_LIVE || /[?&]list\b/.test(location.search))) return;
-  document.getElementById('pending').hidden = true; f.hidden = false;
+  var src = (new URLSearchParams(location.search).get('from') || document.referrer.replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0] || 'hub').slice(0, 60);
   f.addEventListener('submit', function(e){
     e.preventDefault();
     if (f.hw_check.value) { m.textContent = "You're on the list."; return; }
@@ -121,12 +125,13 @@ if (/[?&]slots\b/.test(location.search)) document.body.classList.add('slots');
     if (!name) { m.textContent = 'Add your first name.'; f.fname.focus(); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { m.textContent = 'That email looks off. Check it?'; f.email.focus(); return; }
     if (!document.getElementById('ok').checked) { m.textContent = 'Tick the box so I know it is okay to email you.'; return; }
-    var lanes = [].map.call(f.querySelectorAll('input[name=lane]:checked'), function(x){ return x.value; }).join(', ');
+    var lanes = ['ai'].concat([].map.call(f.querySelectorAll('input[name=lane]:checked'), function(x){ return x.value; })).join(', ');
+    var stuck = (f.querySelector('input[name=stuck]:checked') || {}).value || '';
     var btn = f.querySelector('button'); btn.disabled = true; m.textContent = 'Sending...';
-    fetch(WEBHOOK, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' },
-      body: JSON.stringify({ form:'dadhax', name:name, email:email, lanes:lanes, consent:true, joined:new Date().toISOString(), source:'hub' }) })
+    fetch(ENDPOINT, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' },
+      body: JSON.stringify({ name:name, email:email, stuck:stuck, cost:f.cost.value, gain:f.gain.value, lanes:lanes, consent:true, source:src }) })
       .then(function(r){ return r.json(); })
-      .then(function(j){ if (!j.ok) throw 0; f.reset(); m.textContent = "You're on the list. The next one comes to you first."; })
+      .then(function(j){ if (!j.ok) throw 0; f.reset(); m.textContent = "You're in, " + name + ". I read every answer myself."; })
       .catch(function(){ m.textContent = "That didn't go through. DM me @nicksdadhax and I'll add you."; })
       .finally(function(){ btn.disabled = false; });
   });
