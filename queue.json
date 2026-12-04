@@ -6049,6 +6049,52 @@
       "permalink": "https://www.instagram.com/reel/Dgf5nTtgeVd/",
       "posted_at": "2026-12-03T13:40:07-06:00",
       "fb_page_video_id": "4605575553047790"
+    },
+    {
+      "status": "pending",
+      "topic_class": "utility",
+      "kind": "old",
+      "recut_of": "ig-0908-blade.mp4",
+      "source_raw": "20260907_112354.mp4",
+      "arc_slot": "A/B recut 12/04 (Nick's notes)",
+      "pix": "P",
+      "value_forms": [
+        "implementation",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-04",
+      "nav_safe": true,
+      "cover_ms": 500,
+      "_note": "2026-12-04 Nick on the 12/3 auto-repost (171 views, 1 like): show the blade spinning while it's cleaned, tame the screech but keep the tool sound, the in-between is the meat. No smoking-wood footage exists in any 9/07 raw in Reels drop.",
+      "file": "ig-1204-bladea.mp4",
+      "title": "Your blade isn't dull. It's dirty. (A: voice over the action)",
+      "ab_test": "blade-1204",
+      "ab_arm": "A",
+      "hypothesis": "If every second is the brush spinning the blade (his voice laid over the action, no talking head, screech EQ'd down), then avg watch % beats the 12/3 repost, because the parent spent its first 48s on his face.",
+      "caption": "Hey Dad,\n\nI was cutting red oak and it started smoking. Nine times out of ten that's not a dull blade. It's buildup on the teeth.\n\nUnplug the saw or pull the battery. Safety glasses on, a wire wheel throws bristles. Drill and a wire brush: reverse on one side, hitting the teeth at an angle so the brush spins the blade. Forward on the other side. Keep your free hand off the blade.\n\nAbout two minutes, about 90% clean.\n\nFollow before you buy a blade you don't need.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels"
+    },
+    {
+      "status": "pending",
+      "topic_class": "utility",
+      "kind": "old",
+      "recut_of": "ig-0908-blade.mp4",
+      "source_raw": "20260907_112354.mp4",
+      "arc_slot": "A/B recut 12/04 (Nick's notes)",
+      "pix": "P",
+      "value_forms": [
+        "implementation",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-04",
+      "nav_safe": true,
+      "cover_ms": 500,
+      "_note": "2026-12-04 Nick on the 12/3 auto-repost (171 views, 1 like): show the blade spinning while it's cleaned, tame the screech but keep the tool sound, the in-between is the meat. No smoking-wood footage exists in any 9/07 raw in Reels drop.",
+      "file": "ig-1204-bladeb.mp4",
+      "title": "Your blade isn't dull. It's dirty. (B: 17s, tool sound + cards)",
+      "ab_test": "blade-1204",
+      "ab_arm": "B",
+      "hypothesis": "If the cut drops to 17s of pure brush-on-blade action with text cards and almost no talking, then avg watch % beats arm A, because the account's hold ceiling is ~19s.",
+      "caption": "Hey Dad,\n\nSmoking cut? Check the teeth before you buy a new blade.\n\nSaw unplugged, glasses on. Drill + wire brush. Reverse on one side so the brush spins the blade, forward on the other. Free hand off the blade.\n\nTwo minutes.\n\nSave this for the next smoking cut.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels"
     }
   ]
 }
