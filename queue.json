@@ -6103,6 +6103,25 @@
       "posted_at": "2026-12-04T05:31:55-06:00",
       "src_commit": "793252a07bcb141c8eec5007672f2949d48c557d",
       "fb_page_video_id": "1023850514121638"
+    },
+    {
+      "file": "ig-1204-miterfence.mp4",
+      "title": "Bowed miter fence? Cut it in two",
+      "status": "pending",
+      "earliest": "2026-12-04",
+      "caption": "Hey Dad,\n\n\"This fence is one single unit, and for a long time, I was not able to get it square.\"\n\nBefore you buy a new saw, ask again: can the fence you already own be fixed?\n\n\"This bend was bent in. So I ended up trying to straighten it out using heat, and then it cracked, but that was the solution.\" Two halves, each squared on its own.\n\nSafety: don't copy the heat part. Cast aluminum cracks with no warning.\n\nTry the easy fix first: loosen the fence bolts, clean under them, and shim. If it still won't square, cut it on purpose (it likely ends your warranty, and you can't undo it).\n\nUnplug the saw and take the fence off. Make sure each half still has two bolts holding it. Clamp it in a vise and cut through the arch behind the blade with an angle grinder and a cutoff wheel made for aluminum, at a slight angle. Wear a face shield and file the edges smooth.\n\nBolt it back on and square each half to the blade. Then lay a straightedge across both halves so they line up with each other.\n\nSave this for before you buy a new saw.\n\nThanks, Dad. I love you, Dad.\n\nFree DIY tools: nicksdadhax.com/diy",
+      "arc_slot": "Fri 12/4 6p",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-04",
+      "topic_class": "utility",
+      "source_raw": "ig-diy-miterfence.mp4",
+      "hypothesis": "If the payoff line opens and the cut runs 15.3s, then % watched beats ig-1007-miterfence's 75.9% (avg watch >= 11.6s) at >= 9,151 reach, because the result is in frame one.",
+      "recut_of": "ig-diy-miterfence.mp4",
+      "kind": "old"
     }
   ]
 }
