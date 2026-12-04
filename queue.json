@@ -6122,6 +6122,22 @@
       "hypothesis": "If the payoff line opens and the cut runs 15.3s, then % watched beats ig-1007-miterfence's 75.9% (avg watch >= 11.6s) at >= 9,151 reach, because the result is in frame one.",
       "recut_of": "ig-diy-miterfence.mp4",
       "kind": "old"
+    },
+    {
+      "file": "ig-yt-snowblower.mp4",
+      "title": "Whole driveway, one small DeWalt",
+      "status": "pending",
+      "earliest": "2026-12-05",
+      "caption": "Hey Dad,\n\nAsk again: DeWalt 60V MAX FLEXVOLT, 21 in. single stage (March 2025).\n\n\"Got the whole driveway today with that little guy. Went through two 12 amp hour batteries and then had to switch to a 9 amp hour battery set. Two bars left.\"\n\n\"Did the banks with that little DeWalt snow blower too. Up to my hip. Yeah, not bad.\"\n\nSave this for before you buy a snow blower.\n\nThanks, Dad. I love you, Dad.\n\nFree DIY tools: nicksdadhax.com/diy",
+      "arc_slot": "Sat 12/5 9a",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-04",
+      "topic_class": "utility",
+      "source_raw": "yt:M86Ic00E3gw"
     }
   ]
 }
