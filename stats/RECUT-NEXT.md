@@ -12,8 +12,8 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 |---|---|---|---|---|---|
 | 1 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
 | 2 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
-| 3 | 23 | `ig-diy-miterfence.mp4` | 2026-08-23 | `n/a` | The fence was bent. So I broke it. |
-| 4 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
-| 5 | 21 | `ig-diy-knives.mp4` | 2026-08-18 | `n/a` | Ten years of kitchen knives, coming back one pass at a time. |
+| 3 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
+| 4 | 21 | `ig-diy-knives.mp4` | 2026-08-18 | `n/a` | Ten years of kitchen knives, coming back one pass at a time. |
+| 5 | 19 | `ig-diy-zipties.mp4` | 2026-08-19 | `n/a` | Zip ties, straight out of the bag, no digging. |
 
-_Updated 2026-12-02 12:12 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-04 15:57 Central. Bar: 5+ likes; recent = last 14 days._
