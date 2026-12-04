@@ -6078,7 +6078,7 @@
       "fb_page_video_id": "1186003063883816"
     },
     {
-      "status": "pending",
+      "status": "posted",
       "topic_class": "utility",
       "kind": "old",
       "recut_of": "ig-0908-blade.mp4",
@@ -6098,7 +6098,11 @@
       "ab_test": "blade-1204",
       "ab_arm": "B",
       "hypothesis": "If the cut drops to 17s of pure brush-on-blade action with text cards and almost no talking, then avg watch % beats arm A, because the account's hold ceiling is ~19s.",
-      "caption": "Hey Dad,\n\nSmoking cut? Check the teeth before you buy a new blade.\n\nSaw unplugged, glasses on. Drill + wire brush. Reverse on one side so the brush spins the blade, forward on the other. Free hand off the blade.\n\nTwo minutes.\n\nSave this for the next smoking cut.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels"
+      "caption": "Hey Dad,\n\nSmoking cut? Check the teeth before you buy a new blade.\n\nSaw unplugged, glasses on. Drill + wire brush. Reverse on one side so the brush spins the blade, forward on the other. Free hand off the blade.\n\nTwo minutes.\n\nSave this for the next smoking cut.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
+      "permalink": "https://www.instagram.com/reel/DghmlHoAak2/",
+      "posted_at": "2026-12-04T05:31:55-06:00",
+      "src_commit": "793252a07bcb141c8eec5007672f2949d48c557d",
+      "fb_page_video_id": "1023850514121638"
     }
   ]
 }
