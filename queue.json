@@ -6146,6 +6146,21 @@
       "posted_at": "2026-12-04T19:04:16-06:00",
       "src_commit": "e8007d9dfc8500f56e4ad671016d23f69d41e995",
       "fb_page_video_id": "1024499920079382"
+    },
+    {
+      "file": "ig-yt-remote.mp4",
+      "title": "REPOST: Your computer, from your phone",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nThe computer's at home, you're not, and the thing you need is on it.\n\nChrome Remote Desktop is Google's free tool for that. Set it up once:\n\n1. On the computer (Windows 10+ or macOS 10.13+), go to g.co/crd/setup in Chrome or Firefox.\n2. Install Chrome Remote Desktop, follow the setup, and pick a PIN.\n3. Get the Chrome Remote Desktop app on your phone, same Google account. The computer shows up in the list. Tap it and enter your PIN.\n\nLeave the computer on, since it can't connect while it's off.\n\nI post the one I wish somebody had told me. Every day. Free.\n\nThanks, Dad. I love you, Dad.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-yt-remote.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/9a0463ca6fc861c49c7c882eceb377c80353905e/ig-yt-remote.mp4",
+      "cover_ms": 300,
+      "_note": "Auto-repost: queue was empty. Parent had 14 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DgkSvOWsuDl/",
+      "posted_at": "2026-12-05T06:36:18-06:00",
+      "fb_page_video_id": "1887927655554931"
     }
   ]
 }
