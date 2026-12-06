@@ -1,0 +1,21 @@
+{
+ "page": "five-to-one.html",
+ "sha": "b5b1a5c7236f",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7.3 phone screens of scroll.",
+  "DENSE: 904 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 904,
+  "pageHeightPx": 5899,
+  "screens": 7.3,
+  "longestBlockWords": 18,
+  "links": 11
+ },
+ "fills": {},
+ "audited": "2026-12-06T13:49:05+00:00"
+}

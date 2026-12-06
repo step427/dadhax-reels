@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Tool 20. Built 2026-12-06 by the dadhax-weekly-tool routine off Nick's posted shop reels (blade, miter fence,
+     knives, soft-close drawer, wood filler, pencil, laser); council pick 2026-12-06. Every fix is one he did on camera.
+     Safety lines stay inside every step that touches a blade. -->
+<title>Fix It First — @nicksdadhax</title>
+<meta name="description" content="About to buy a new blade, knife or drawer slide? Tap it and get the fix to try first, the line where it's really time to buy, and what you keep. Free, no gate, nothing leaves your device.">
+
+<style>
+  /* @nicksdadhax — dark field-instrument identity. Same tokens as tools 01-18.
+     SIGNAL YELLOW = your input / the action. WARN RED = the honest rail —
+     here that's "stop before a password or money." */
+  :root {
+    --carbon:   #0F0E0B;
+    --panel:    #17150F;
+    --panel-up: #1E1B14;
+    --hair:     #302B21;
+    --bone:     #F4F0E6;
+    --graphite: #8F887A;
+    --signal:   #FFC629;
+    --signal-d: #C8930F;
+    --warn:     #E8502C;
+    --ply:      #B8935A;
+
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono",
+            "Roboto Mono", Menlo, Consolas, "Courier New", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+
+    --gutter: clamp(18px, 5vw, 40px);
+    --maxw: 660px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--carbon);
+    color: var(--bone);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+    background-image:
+      repeating-linear-gradient(to right,  rgba(242,237,231,.035) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(to bottom, rgba(242,237,231,.035) 0 1px, transparent 1px 28px);
+  }
+
+  .sheet { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter) 96px; }
+
+  header { padding: 34px 0 8px; }
+  .protocol {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: .17em;
+    text-transform: uppercase; color: var(--graphite);
+  }
+  .protocol b { color: var(--signal); font-weight: 700; }
+  h1 {
+    font-family: var(--mono); font-weight: 700;
+    font-size: clamp(28px, 8vw, 48px); line-height: 1.04;
+    letter-spacing: -.03em; text-transform: uppercase;
+    margin: 12px 0 0; text-wrap: balance;
+  }
+  h1 .of { color: var(--signal); }
+  .dek { margin: 14px 0 0; max-width: 46ch; color: #CFC9BB; font-size: 17px; }
+  .dek em { color: var(--bone); font-style: normal; border-bottom: 1.5px solid var(--signal-d); }
+  .dek b { color: var(--bone); }
+
+  .privacy {
+    margin: 18px 0 0; padding: 13px 15px; font-size: 14.5px; line-height: 1.5;
+    color: #CFC9BB; background: var(--panel); border-left: 3px solid var(--signal);
+  }
+  .privacy b { color: var(--bone); }
+
+  .story { margin-top: 24px; padding: 15px 16px; background: var(--panel);
+    border: 1px solid var(--hair); }
+  .story p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.55; color: #CFC9BB; }
+  .story p:last-child { margin-bottom: 0; }
+  .story p b { color: var(--bone); }
+  .story a { color: var(--signal); font-weight: 700; text-decoration: none; }
+  .story a:hover { text-decoration: underline; }
+
+  .whys { margin-top: 26px; border: 1px solid var(--hair); }
+  .why { padding: 14px 15px; border-bottom: 1px solid var(--hair); }
+  .why:last-child { border-bottom: 0; }
+  .why .tag { display: block; font-family: var(--mono); font-size: 12.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-bottom: 5px; color: var(--signal); }
+  .why p { margin: 0; font-size: 15px; line-height: 1.5; color: #CFC9BB; }
+  .why p b { color: var(--bone); }
+
+  .redline-note {
+    margin: 14px 0 0; padding: 9px 12px;
+    border-left: 2.5px solid var(--warn);
+    background: #20130E; /* rgba(232,80,44,.08) on --carbon, solid so contrast is measurable */
+    font-size: 14.5px; line-height: 1.45; color: #E7DCD6;
+  }
+  .redline-note b { color: var(--warn); font-family: var(--mono);
+    font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase;
+    display: block; margin-bottom: 3px; }
+
+  .block { margin-top: 30px; }
+  .lbl {
+    display: block; font-family: var(--mono); font-size: 11.5px;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--graphite);
+    margin-bottom: 8px;
+  }
+  h2.part {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--signal); margin: 34px 0 4px; font-weight: 700;
+    padding-top: 20px; border-top: 1px solid var(--hair);
+  }
+  .partdek { margin: 0 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .partdek b { color: var(--bone); }
+
+  .seed {
+    border: 1.5px solid var(--signal); background: var(--panel);
+    padding: 16px 16px 14px;
+  }
+  .seed .lbl { color: var(--signal); margin-top: 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  @media (max-width: 380px) { .grid2 { grid-template-columns: 1fr; } }
+  input[type=text], input[type=number], input[type=date] {
+    display: block; width: 100%;
+    background: transparent; border: 0; border-bottom: 1.5px solid #453E2C;
+    color: var(--bone); font-family: var(--mono); font-size: 18px;
+    line-height: 1.5; padding: 4px 0 8px; border-radius: 0;
+    font-variant-numeric: tabular-nums; -moz-appearance: textfield;
+  }
+  input[type=date] { color-scheme: dark; min-height: 44px; }
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input::placeholder { color: #6B6455; font-family: var(--sans); font-size: 15px; }
+  input:focus { outline: 0; border-bottom-color: var(--signal); }
+  .seed .lbl + input { margin-bottom: 14px; }
+  .unit { font-family: var(--mono); font-size: 11px; color: var(--graphite); letter-spacing: .08em; }
+  .hint { margin: 6px 0 0; font-size: 13.5px; color: var(--graphite); line-height: 1.45; }
+  .seed .hint { margin: 0 0 16px; }
+
+  .zone { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .zone button { flex: 1 1 0; min-width: 86px; min-height: 48px; padding: 10px 6px; border-radius: 0; cursor: pointer;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+    font-weight: 700; background: transparent; color: var(--bone); border: 1.5px solid #453E2C; }
+  .zone button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .zone button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  /* the schedule */
+  .spec { margin-top: 22px; padding: 18px 16px; background: var(--panel-up);
+    border: 2px solid var(--signal); }
+  .spec[hidden] { display: none; }
+  .spec .lbl { color: var(--signal); }
+  .spec p { margin: 0 0 8px; font-size: 16.5px; line-height: 1.5; color: var(--bone); }
+  .spec p b { color: var(--signal); font-family: var(--mono); }
+  .spec p.fine { margin-top: 10px; font-size: 14px; color: #CFC9BB; }
+  .spec p.no { color: #E7DCD6; border-left: 2.5px solid var(--warn); padding-left: 10px; }
+  .spec p.no b { color: var(--warn); }
+  .steps { margin: 12px 0 0; }
+  .step { padding: 10px 0 8px; border-top: 1px solid var(--hair); }
+  .step .head { display: flex; gap: 12px; align-items: center; margin: 0 0 6px; }
+  .step .pic { flex: 0 0 72px; }
+  .step .pic svg { display: block; width: 72px; height: auto; }
+  .step .pic text { font-family: var(--mono); font-weight: 700; font-size: 10px; fill: var(--signal); }
+  .step h3 { margin: 0; font-family: var(--mono); font-size: 14px; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--signal); }
+  .step h3 i { font-style: normal; color: var(--bone); display: block; letter-spacing: 0; }
+  .step ul { margin: 0; padding: 0 0 0 18px; }
+  .step ul li { font-family: var(--sans); font-size: 14.5px; line-height: 1.4; color: var(--bone); }
+  .step ul li.w { color: #E7DCD6; list-style: "! "; }
+  .step ul li.w::marker { color: var(--warn); font-family: var(--mono); font-weight: 700; }
+
+  .callbox { margin-top: 28px; padding: 18px 16px 16px; background: var(--panel-up);
+    border: 2px dashed var(--signal-d); }
+  .callbox .lbl { color: var(--signal); }
+  .callbox .means { margin: 10px 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .callbox .means b { color: var(--bone); }
+  .callbox input[type=text] { font-family: var(--sans); font-size: 17px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .actions button {
+    font-family: var(--mono); font-size: 12.5px; letter-spacing: .1em;
+    text-transform: uppercase; font-weight: 700; min-height: 48px;
+    padding: 13px 18px; border-radius: 0; cursor: pointer;
+    background: var(--signal); color: #14100F; border: 1.5px solid var(--signal);
+  }
+  .actions button.ghost { background: transparent; color: var(--bone); border-color: #453E2C; }
+  .actions button:hover { filter: brightness(1.1); }
+  .actions button.ghost:hover { border-color: var(--signal); color: var(--signal); filter: none; }
+  .actions button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  .said {
+    margin-top: 14px; font-family: var(--mono); font-size: 12px;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--signal);
+    min-height: 1em;
+  }
+
+  .titleblock {
+    margin-top: 44px; border: 1px solid var(--hair);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  }
+  .tb { padding: 11px 13px; border-right: 1px solid var(--hair); }
+  .tb:last-child { border-right: 0; }
+  .tb dt {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--graphite); margin: 0 0 4px;
+  }
+  .tb dd {
+    margin: 0; font-family: var(--mono); font-size: 13px; font-weight: 700;
+    color: var(--bone); font-variant-numeric: tabular-nums;
+  }
+  .tb dd.red { color: var(--signal); }
+
+  .cta { margin-top: 18px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .cta b { color: var(--bone); }
+  .cta a { color: var(--signal); font-weight: 700; text-decoration: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media print {
+    @page { size: letter; margin: .5in .55in; }
+    :root {
+      --carbon: #fff; --panel: #fff; --panel-up: #FFF8E2;
+      --hair: #C9C2BC; --bone: #14100F; --graphite: #5E5651;
+      --signal: #7A5B00; --signal-d: #7A5B00; --warn: #B93A18; --ply: #E4D2A8;
+    }
+    body { background-image: none; font-size: 10.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .actions, .said, .nav, .tail, .cta, .privacy { display: none; }
+    .spec[hidden] { display: block !important; }
+    input { border-bottom-color: #9AA0A8; min-height: .42in; }
+    .redline-note { background: none; }
+    h1 { font-size: 26pt; }
+  }
+</style>
+<style>
+  /* Tool 20 additions: the thing-picker, the fix steps, the keep box, the four-question check. */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .chips button { min-height: 48px; padding: 10px 12px; border-radius: 0; cursor: pointer; text-align: left;
+    font-family: var(--sans); font-size: 15.5px; line-height: 1.25; background: transparent;
+    color: var(--bone); border: 1.5px solid #453E2C; flex: 1 1 140px; }
+  .chips button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .chips button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+  .seed input[type=text] { font-family: var(--sans); font-size: 17px; }
+  .fix { margin: 10px 0 0; padding: 0 0 0 22px; }
+  .fix li { padding: 4px 0; font-size: 15.5px; line-height: 1.45; }
+  .fix li.w { color: #E7DCD6; list-style: "! "; }
+  .fix li.w::marker { color: var(--warn); font-family: var(--mono); font-weight: 700; }
+  .keep { margin: 14px 0 0; padding: 12px 13px; border: 1px solid var(--hair); background: var(--carbon); }
+  .keep b { font-family: var(--mono); font-size: 22px; color: var(--signal); }
+  .check { margin: 10px 0 0; padding: 0; list-style: none; }
+  .check li { padding: 9px 0 8px; border-top: 1px solid var(--hair); font-size: 15.5px; line-height: 1.45; }
+  .check li b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--signal); }
+  .ask { margin: 14px 0 0; padding: 12px 13px; background: var(--carbon); border: 1px solid var(--hair);
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.5; color: var(--bone); white-space: pre-wrap; }
+  .story p a, .fine a, .spec a { color: var(--signal); }
+  @media print {
+    .chips, h2.part, .partdek, .story, .callbox, header .dek, .seed { display: none; }
+  }
+</style>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <nav class="nav">
+    <div class="navtop">
+      <a class="brand" href="index.html">@nicksdadhax</a>
+      <span class="meta">Tool 20 · free · no gate</span>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="toolbox.html" aria-current="true"><svg class="tbx" width="15" height="13" viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g class="lid"><path d="M5.5 4.5v-.75a2.5 2.5 0 0 1 5 0v.75"/><rect x="1" y="4.5" width="14" height="2.5" rx=".5"/></g><rect x="1" y="7" width="14" height="6" rx=".5"/></svg>The Toolbox</a>
+      <a href="log.html">The Flip</a>
+      <a href="houses.html">I have a house</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="protocol">Shop <b>·</b> before you buy it new <b>·</b> fix it first</div>
+    <h1>Fix it <span class="of">first</span></h1>
+    <p class="dek">Something quits on you. The saw starts burning, the drawer slams, the knife won't
+      cut a tomato. And your cart is open before you've even looked at it.</p>
+    <p class="dek">That reflex costs you full price for a part that often only needed cleaning, and the
+      old one goes in the trash. Tap the thing you're about to replace. You walk out with
+      <b>the fix to try first, the line where it's really time to buy, and what you keep</b>. My
+      smoking saw blade is loaded below: a drill, a wire brush, 2 minutes.</p>
+    <p class="privacy"><b>Nothing you tap or type here leaves your device.</b> No account, no
+      server, no analytics. It's erased when you close the tab.</p>
+  </header>
+
+  <div class="redline-note">
+    <b>power off before your hands go near it</b>
+    Unplug the tool or pull the battery before you touch a blade. Glasses on for anything that
+    spins. If a step below says it can't be undone or ends your warranty, believe it.
+  </div>
+
+  <div class="story">
+    <span class="lbl">Why this one exists</span>
+    <p>I was cutting red oak and the board started smoking. My first thought was the obvious one:
+      dull blade, time for a new one. <a href="https://www.instagram.com/reel/DdDDpuWj-pP/">It
+      usually isn't.</a> It was buildup baked onto the teeth.</p>
+    <p>I've also <b>chipped my own knife set with the wrong sharpener</b>, and cracked my miter saw
+      fence trying to straighten it with heat. Every time, the fix was cheaper than the cart.
+      <b>The fix is usually already in the room.</b></p>
+  </div>
+
+  <h2 class="part">Part 1 &mdash; What you're about to replace</h2>
+  <p class="partdek">Tap one. Each fix below is one I did on camera, with the reel linked.</p>
+  <div class="chips" id="things" role="group" aria-label="What you're about to replace"></div>
+
+  <h2 class="part">Part 2 &mdash; What it's doing, and what new costs</h2>
+  <div class="seed">
+    <span class="lbl">What it's doing (optional)</span>
+    <input type="text" id="symptomText" placeholder="e.g. smoking in red oak">
+    <span class="lbl">What a new one costs <span class="unit">$</span></span>
+    <input type="number" id="newPrice" inputmode="decimal" min="0" step="1" placeholder="look it up, type it here">
+    <p class="hint">Rough is fine. It's only here so you can see what the fix is worth.</p>
+  </div>
+
+  <h2 class="part">Part 3 &mdash; Try this first</h2>
+  <div class="spec" id="spec">
+    <span class="lbl" id="oLabel">Try this first</span>
+    <ol class="fix" id="oFix"></ol>
+    <p class="fine" id="oBuy"></p>
+    <div class="keep" id="oKeep"></div>
+    <p class="fine" id="oSrc"></p>
+  </div>
+
+  <h2 class="part">For anything else &mdash; the four-question check</h2>
+  <p class="partdek">Not on the list? Ask these in order before you open the cart.</p>
+  <ul class="check">
+    <li><b>1 · Is it dirty?</b>Pitch on a blade, gunk under a fence bolt, dust in a rail.</li>
+    <li><b>2 · Is it out of adjustment?</b>A bolt to loosen, a shim, a rail that popped over its catch, a setting on the tool.</li>
+    <li><b>3 · Is it dull, or is the tool fine?</b>An edge can come back. The rest of the tool usually wasn't the problem.</li>
+    <li><b>4 · Is the fix already in the room?</b>A drill, sawdust and glue, a pool noodle, a sheet of foil. Look before you buy.</li>
+  </ul>
+
+  <div class="callbox">
+    <span class="lbl">Before I buy: the AI prompt</span>
+    <p class="means">For anything this page doesn't cover, paste this into your AI. It asks for the
+      fixes first and makes it say plainly when it's time to replace.</p>
+    <div class="ask" id="oAsk"></div>
+  </div>
+
+  <div class="callbox">
+    <span class="lbl">The boulder question</span>
+    <p class="means">Name one person who's about to replace something that might only need a
+      cleaning. <b>Now make the call.</b> Ask: &ldquo;Before you buy it, want to look at it
+      together?&rdquo;</p>
+  </div>
+
+  <div class="actions">
+    <button id="copyBtn" type="button">Copy the AI prompt</button>
+    <button id="printBtn" class="ghost" type="button">Print it</button>
+    <button id="resetBtn" class="ghost" type="button">Start over</button>
+  </div>
+  <div class="said" id="said" role="status" aria-live="polite"></div>
+
+  <p class="cta">The four questions are my own synthesis from my reels. A fix doesn't always work,
+    and some things really are done. This just makes sure you looked first.</p>
+
+  <dl class="titleblock">
+    <div class="tb"><dt>Protocol</dt><dd>FIX FIRST</dd></div>
+    <div class="tb"><dt>Tool</dt><dd>20 of 20</dd></div>
+    <div class="tb"><dt>You keep</dt><dd class="red" id="nKeep">&mdash;</dd></div>
+    <div class="tb"><dt>By</dt><dd class="red">@nicksdadhax</dd></div>
+  </dl>
+
+  <!--TAIL-->
+  <div class="tail">
+  <a class="tail-next" href="7-layers-of-why.html">
+    <span class="k">Read next</span>
+    <b>Tool 01 &mdash; 7 Layers of Why</b>
+    <span class="s">You looked before you bought. This one looks under the job itself: why it
+      matters to you, seven layers down.</span>
+  </a>
+  <section class="optin" id="next">
+    <h2>What I ask</h2>
+    <p class="plain">That was free and nothing here sits behind an email. If it was
+      useful, here's the whole exchange: <b>send it to one or two people who'd use it
+      too.</b> That's it. I'm trusting you with it, you pass it on.</p>
+    <p class="plain">Want the next one before anyone else? I'm building an interest
+      list &mdash; no selling, no sequence, your address goes nowhere.
+      <a href="index.html#next">Exactly what that means, in plain words.</a></p>
+    <p class="fine">The list itself isn't open yet &mdash; I'm still setting it up, and
+      I'd rather say that than put up a box that doesn't work. The ask above stands
+      either way, and it's the one that matters. If you want to tell me what to build
+      next, my DMs are open.</p>
+    <div class="ctas">
+      <a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a>
+    </div>
+  </section>
+  </div>
+  <!--/TAIL-->
+
+  <p class="cta">Free. This tool asks you for nothing: no gate, no email, no
+    analytics. After you fix it, <b>DM me what you kept</b>.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  // Every fix is from one of Nick's posted reels (caption words); w = a safety line, shown in red.
+  var THINGS = [
+    { d: "Saw blade cutting rough or smoking", r: "https://www.instagram.com/reel/DdDDpuWj-pP/", rt: "Your blade isn't dull. It's dirty.",
+      fix: [{ w: 1, t: "Unplug the saw or pull the battery. Safety glasses on: a wire wheel throws bristles." },
+        { t: "Nine times out of ten it's buildup on the teeth, not a dull blade." },
+        { t: "Drill and a wire brush: run it in reverse on one side, hitting the teeth at an angle so the brush spins the blade. Forward on the other side." },
+        { w: 1, t: "Keep your free hand off the blade." },
+        { t: "About two minutes gets it about 90% clean. The full job is a soak in a blade-cleaning tub, then a scrub." }],
+      buy: "Still burning once the teeth are clean? Now it's worth pricing a new blade." },
+    { d: "Miter saw won't cut square", r: "https://www.instagram.com/reel/DePuzv5jZtf/", rt: "Bent miter fence? Cut it in two.",
+      fix: [{ t: "Try the easy fix first: loosen the fence bolts, clean under them, and shim." },
+        { t: "Still won't square and the fence is one bowed piece? Cut it into two halves on purpose, so each half squares on its own." },
+        { w: 1, t: "That likely ends your warranty and you can't undo it. Unplug the saw and take the fence off first. Each half still needs two bolts holding it." },
+        { w: 1, t: "Don't copy the heat part: I tried straightening mine with heat and cast aluminum cracks with no warning." }],
+      buy: "Shim didn't do it and you'd rather not cut? Then it's a new fence or a new saw." },
+    { d: "Kitchen knife dull or chipped", r: "https://www.instagram.com/reel/DeXVvmfDwCM/", rt: "Wrong sharpener chipped my knives",
+      fix: [{ t: "A whetstone doesn't need talent. It needs a consistent angle and a little patience." },
+        { t: "Soak the stone first. Start on the coarse side and work up in grit." },
+        { t: "Keep the surface wet. Hold one angle and go section by section." },
+        { w: 1, t: "The wrong sharpener is how I chipped mine. Go slow before you go fast." }],
+      buy: "A whetstone is slowly bringing back a 10-year-old set of mine. Price a new knife once the stone can't bring the edge back." },
+    { d: "Soft-close drawer slams or sounds wrong", r: "https://www.instagram.com/reel/DeMJ82PD_d1/", rt: "Slammed it testing the soft-close.",
+      fix: [{ t: "Don't force it. Pull the drawer out and look at the rail." },
+        { t: "Mine had popped over the little catch the soft-close rides on. A little wiggling popped it back over, and the soft-close worked again." },
+        { t: "Testing a soft-close? A gentle push is all it needs." }],
+      buy: "Rail sits right and it still slams? Then order new slides." },
+    { d: "A gap that needs wood filler", r: "https://www.instagram.com/reel/DeNKWBEk5kB/", rt: "Wood filler you can't buy",
+      fix: [{ t: "Save the sawdust off the board you're filling. It matches because it IS the board." },
+        { t: "Blender for extra fine dust, then a baker's sifter so only the finest gets through." },
+        { t: "Glue in the gap, dust on top. Pat, push, rub it in. Cardboard underneath so you can pour the extra back." },
+        { t: "Let it dry, then sand it flush." }],
+      buy: "Big gaps or anything structural are a different fix. This one is for the small ones." },
+    { d: "Drill pencil-sharpener attachment died", r: "https://www.instagram.com/reel/DexznPokc1c/", rt: "Drill sharpener died? Put the pencil in the chuck",
+      fix: [{ t: "Flip it around: chuck the pencil in the drill." },
+        { t: "Hold a small hand sharpener still and give it short spins. More control, and quicker." },
+        { w: 1, t: "Go easy. The tip can still snap (mine did)." },
+        { t: "Finish the last couple of turns by hand for a super sharp point." }],
+      buy: "You may never need the attachment again." },
+    { d: "Laser or tape gives different numbers", r: "https://www.instagram.com/reel/DeqDc7HEvb_/", rt: "Same wall, four numbers",
+      fix: [{ t: "Same wall, same laser, I still got 591, then 583, then 587." },
+        { t: "Check the laser's setting. Put its back flat against the wall." },
+        { t: "Shoot it again until it repeats. Mine settled at 584 and change, three times running." },
+        { t: "When it won't repeat, average it." }],
+      buy: "It was never broken. Don't buy a second laser to settle the first one." },
+    { d: "Something else", other: 1 }];
+  var KEY = "ndh-fix-first-v1";
+  var EX = { pick: 0, symptom: "smoking in red oak" };
+  var $ = function (id) { return document.getElementById(id); };
+  var said = $("said");
+  var st = { pick: EX.pick, touched: false };
+  THINGS.forEach(function (t, i) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = t.d;
+    b.addEventListener("click", function () { st.pick = i; st.touched = true; refresh(); });
+    $("things").appendChild(b);
+  });
+  function thing() { return THINGS[st.pick] || THINGS[0]; }
+  function symptom() { var v = $("symptomText").value.trim(); return v || (st.touched ? "" : EX.symptom); }
+  function price() { var n = parseFloat($("newPrice").value); return isFinite(n) && n > 0 ? Math.round(n) : 0; }
+  function money(n) { return "$" + n.toLocaleString("en-US"); }
+  function promptText() {
+    var t = thing(), name = t.other ? "[the thing]" : t.d.toLowerCase(), s = symptom();
+    return [
+      "I'm about to buy a replacement. The problem: " + name + ".",
+      "What it's doing: " + (s || "[what it's doing]") + ".",
+      "",
+      "1. Give me up to three fixes to try first, using only tools and stuff most people already",
+      "   have at home. Cheapest and safest first.",
+      "2. For each: the steps, and the safety setup (power off, guards, glasses) before anything else.",
+      "3. Tell me which fixes can't be undone or would void a warranty.",
+      "4. Tell me plainly when it's actually time to replace it, and what to look for when buying.",
+      "",
+      "Don't recommend a product until I've tried the fixes."
+    ].join("\n");
+  }
+  function draw() {
+    var t = thing(), f = $("oFix"), p = price();
+    f.textContent = "";
+    if (t.other) {
+      var l = document.createElement("li"); l.textContent = "Run the four-question check below, then paste the AI prompt. It asks for the fixes before the purchase.";
+      f.appendChild(l);
+      $("oBuy").textContent = ""; $("oSrc").textContent = "";
+    } else {
+      t.fix.forEach(function (x) { var l = document.createElement("li"); l.textContent = x.t; if (x.w) l.className = "w"; f.appendChild(l); });
+      $("oBuy").textContent = "When to buy: " + t.buy;
+      $("oSrc").textContent = "From my reel: ";
+      var a = document.createElement("a"); a.href = t.r; a.textContent = t.rt; $("oSrc").appendChild(a);
+    }
+    var k = $("oKeep"); k.textContent = "";
+    if (p) { k.appendChild(document.createTextNode("If the fix works, you keep ")); var b = document.createElement("b"); b.textContent = money(p); k.appendChild(b); k.appendChild(document.createTextNode(" and the one you already own.")); }
+    else k.textContent = "Type what a new one costs above to see what the fix is worth.";
+    $("nKeep").textContent = p ? money(p) : "\u2014";
+    var s = symptom();
+    $("oLabel").textContent = (st.touched ? "Try this first" : "The example: my blade. Tap yours above.") + (s ? " · " + s : "");
+    $("oAsk").textContent = promptText();
+  }
+  function refresh() {
+    Array.prototype.forEach.call($("things").children, function (b, n) { b.setAttribute("aria-pressed", n === st.pick ? "true" : "false"); });
+    draw(); save();
+  }
+  function save() {
+    try {
+      // sessionStorage, NOT localStorage: same promise as every tool on the site.
+      sessionStorage.setItem(KEY, JSON.stringify({ st: st, s: $("symptomText").value, p: $("newPrice").value }));
+    } catch (e) {}
+  }
+  function load() {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (!d || !d.st || typeof d.st.pick !== "number" || d.st.pick < 0 || d.st.pick >= THINGS.length) return;
+    st.pick = d.st.pick; st.touched = !!d.st.touched;
+    $("symptomText").value = d.s || ""; $("newPrice").value = d.p || "";
+  }
+  ["symptomText", "newPrice"].forEach(function (id) {
+    $(id).addEventListener("input", function () { if (id === "symptomText") st.touched = true; draw(); save(); });
+  });
+  $("printBtn").addEventListener("click", function () { window.print(); });
+  function copyText(text, okMsg) {
+    function fallback() {
+      var t = document.createElement("textarea"); t.value = text;
+      t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { said.textContent = okMsg; },
+        function () { fallback(); said.textContent = okMsg; });
+    } else { fallback(); said.textContent = okMsg; }
+  }
+  $("copyBtn").addEventListener("click", function () { copyText(promptText(), "Copied. Paste it into your AI before you open the cart."); });
+  $("resetBtn").addEventListener("click", function () {
+    st = { pick: EX.pick, touched: false }; $("symptomText").value = ""; $("newPrice").value = "";
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    refresh(); said.textContent = "Cleared. Back to the example."; window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  load(); refresh();
+  window.__fixFirst = { promptText: promptText, THINGS: THINGS };   // for the engine check
+})();
+</script>
+</body>
+</html>
