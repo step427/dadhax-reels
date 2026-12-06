@@ -6216,7 +6216,7 @@
     {
       "file": "ig-1206-knives.mp4",
       "title": "Before you buy new knives",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-09",
       "caption": "Hey Dad,\n\nKnife sharpening @ home.\n\nI chipped my own knife set with the wrong sharpener. The hilt and the tip took the worst of it. Don't make my mistake: start out using the right tools.\n\nAlready in the room: the 10-year-old set. I'm able to slowly recover it with consistent use of the whetstone.\n\n1. Soak the stone first.\n2. Work up in grit.\n3. Keep the stone surface moist during use.\n4. Maintain angle, work in sections.\n\nWhetstones work great for chisels as well.\n\nSave this for sharpening day.\n\nThanks, Dad. I love you, Dad.\n\nFree DIY tools: nicksdadhax.com/diy",
       "arc_slot": "Wed 12/9 1p",
@@ -6231,7 +6231,11 @@
       "hypothesis": "If the cut opens on the wrong sharpeners in use under a BEFORE YOU BUY NEW KNIVES slab (instead of the chipped blade), then avg watch % beats the parent's 43.7% (8.1s of 18.5s), because naming the buy decision up front gives a replacement-minded viewer a reason to stay to the fix.",
       "cover_ms": 1000,
       "recut_of": "ig-1009-knives.mp4",
-      "kind": "old"
+      "kind": "old",
+      "permalink": "https://www.instagram.com/reel/Dgn2sThufNK/",
+      "posted_at": "2026-12-06T15:48:04-06:00",
+      "src_commit": "ee0471f69e1d08b2c38be244bae7e12099dc0ee6",
+      "fb_page_video_id": "2026265584721111"
     }
   ]
 }
