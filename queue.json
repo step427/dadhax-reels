@@ -6266,6 +6266,26 @@
       "permalink": "https://www.instagram.com/reel/DgpnT17s8Ds/",
       "posted_at": "2026-12-07T08:12:26-06:00",
       "fb_page_video_id": "1533569405312344"
+    },
+    {
+      "file": "ig-1207-bitnoodle.mp4",
+      "title": "Need a bit rack? Grab a pool noodle.",
+      "status": "hold",
+      "earliest": "2026-12-10",
+      "caption": "Hey Dad,\n\nYou don't need a router-bit rack. You need a pool noodle.\n\nBefore you buy one, look around the garage. The fix is usually already in the room.\n\nPush the bits in shank first. They come out with one pull.\n\nPro tip: cut the foam with a bread knife.\n\nFollow for one shop fix every day.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "Sat 12/12 1p",
+      "pix": "I",
+      "value_forms": [
+        "entertainment",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-07",
+      "topic_class": "utility",
+      "source_raw": "yt:SXW39spNV08",
+      "hypothesis": "If the re-cut opens on the finished, loaded rack (no hands) with a fix-first hook instead of opening on the pull, then 3s hold and % watched beat ig-1201-bitnoodle, because the payoff is the thumbnail and the last shot loops into the first.",
+      "recut_of": "ig-1201-bitnoodle.mp4",
+      "kind": "old",
+      "_note": "2026-12-07 reel loop: Sam POST r1, gate-inserted, then parked on HOLD because publish.py ignores `earliest` and the arc's 7-day window keeps the bit holder off until after 12/9 (ig-1201-bitnoodle posted 12/02). RELEASE 2026-12-10: the 12/10 reel-loop run flips status to pending (arc slot Sat 12/12 1p)."
     }
   ]
 }
