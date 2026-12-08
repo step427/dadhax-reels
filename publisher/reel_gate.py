@@ -13,6 +13,10 @@ and the publisher is that point -- it runs on GitHub with no session.
                   SAM-PLAYBOOK "story layer" section)
     value_forms   exactly 2 of entertainment / idea / implementation
     sam_verdict   "POST YYYY-MM-DD" -- a recorded director verdict
+                  (a `repost_of` row may carry "REPOST YYYY-MM-DD" instead: the
+                  date its parent first posted. A repost is the same frames that
+                  already went out, so the honest record is "already shipped",
+                  never a Sam POST nobody gave. BUILD-QUEUE #170, 2026-12-08)
 
 ROLLOUT: ENFORCED since 2026-10-16 (warn-only 9/16-10/15). claim_next skips a
 failing row and logs REEL GATE skip; if no pending row passes it posts anyway.
@@ -38,6 +42,7 @@ ARC_MAX_AGE_DAYS = 8
 PIX = {"P", "I", "X"}
 VALUE_FORMS = {"entertainment", "idea", "implementation"}
 VERDICT = re.compile(r"^POST (\d{4}-\d{2}-\d{2})$")
+REPOST_VERDICT = re.compile(r"^REPOST (\d{4}-\d{2}-\d{2})$")   # repost_of rows only
 REQUIRED = ("arc_slot", "pix", "value_forms", "sam_verdict")
 QUEUE = Path(__file__).resolve().parent.parent / "queue.json"
 ARC = Path.home() / "Rook" / "_tools" / "reels" / "arcs" / "ARC-current.md"
@@ -62,6 +67,8 @@ def check_row(row):
         fails.append("sam_verdict missing")
     else:
         m = VERDICT.match(str(verdict).strip())
+        if not m and row.get("repost_of"):
+            m = REPOST_VERDICT.match(str(verdict).strip())
         if not m:
             fails.append(f"sam_verdict {verdict!r} not 'POST YYYY-MM-DD'")
         else:

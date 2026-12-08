@@ -136,6 +136,32 @@ def bank(q, now):
     return out
 
 
+def gate_fields(src, by_file=None):
+    """The four reel-gate fields for a repost of `src`, honestly stamped.
+
+    Before 12/08 the repost row carried none of them, so every auto-repost
+    counted as an ungated post (gate count 1 went 8 -> 17 -> 22 in a week,
+    BUILD-QUEUE #170). A repost is frames that already went out, so:
+      arc_slot     "repost (empty-queue fallback)" -- it fills no arc slot
+      pix          "P" -- the bank only holds 5+ like winners: proven by definition
+      value_forms  the parent's, if it has a valid pair; else by topic class
+      sam_verdict  the parent's own POST verdict if it had one; else
+                   "REPOST <parent's first post date>" -- never an invented Sam POST
+    """
+    import reel_gate
+    root = (by_file or {}).get(src["file"], src)     # the original row, not a repost
+    vf = root.get("value_forms")
+    if not (isinstance(vf, list) and len(set(vf)) == len(vf) == 2
+            and set(vf) <= reel_gate.VALUE_FORMS):
+        vf = (["idea", "implementation"] if root.get("topic_class") == "utility"
+              else ["entertainment", "idea"])
+    verdict = root.get("sam_verdict")
+    if not (isinstance(verdict, str) and reel_gate.VERDICT.match(verdict.strip())):
+        verdict = f"REPOST {str(root.get('posted_at', ''))[:10]}"
+    return {"arc_slot": "repost (empty-queue fallback)", "pix": "P",
+            "value_forms": list(vf), "sam_verdict": verdict}
+
+
 def pick(q, now):
     """A new queue row that reposts the best rested winner, or None."""
     if OFF_SWITCH.exists():
@@ -154,6 +180,7 @@ def pick(q, now):
         "repost_of": src["file"],
         "video_url": RAW.format(sha=src["src_commit"], file=src["file"]),
         "cover_ms": src.get("cover_ms"),
+        **gate_fields(src),
         "_note": (f"Auto-repost: queue was empty. Parent had {likes} likes and its "
                   f"family had rested {REST_DAYS}+ days. Lane: Nick 2026-11-28 "
                   "('if the queue is empty, you start posting old shit ... or re-cuts')."),

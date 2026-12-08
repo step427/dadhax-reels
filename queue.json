@@ -5862,7 +5862,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 44 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgWHUUchspV/",
       "posted_at": "2026-11-29T18:27:04-06:00",
-      "fb_page_video_id": "1854619525778324"
+      "fb_page_video_id": "1854619525778324",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-28",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-0817-fingers.mp4",
@@ -5877,7 +5885,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 26 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgXnIfQBY99/",
       "posted_at": "2026-11-30T08:24:59-06:00",
-      "fb_page_video_id": "1871989610650560"
+      "fb_page_video_id": "1871989610650560",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-20",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-1130-cleatlift.mp4",
@@ -5915,7 +5931,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 23 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgZJOyexS8W/",
       "posted_at": "2026-11-30T22:41:48-06:00",
-      "fb_page_video_id": "1632993328017702"
+      "fb_page_video_id": "1632993328017702",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-23",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-diy-noodles.mp4",
@@ -5930,7 +5954,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 21 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgZj8csq-zj/",
       "posted_at": "2026-12-01T02:34:58-06:00",
-      "fb_page_video_id": "2221861265421633"
+      "fb_page_video_id": "2221861265421633",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-16",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-1127-grk.mp4",
@@ -6011,7 +6043,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 21 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgeH5e8qXjk/",
       "posted_at": "2026-12-02T21:06:02-06:00",
-      "fb_page_video_id": "1879521699711720"
+      "fb_page_video_id": "1879521699711720",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-18",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-1203-bridge.mp4",
@@ -6048,7 +6088,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 16 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/Dgf5nTtgeVd/",
       "posted_at": "2026-12-03T13:40:07-06:00",
-      "fb_page_video_id": "4605575553047790"
+      "fb_page_video_id": "4605575553047790",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-09-08",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "status": "posted",
@@ -6160,7 +6208,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 14 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgkSvOWsuDl/",
       "posted_at": "2026-12-05T06:36:18-06:00",
-      "fb_page_video_id": "1887927655554931"
+      "fb_page_video_id": "1887927655554931",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-09-14",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-yt-bacon.mp4",
@@ -6196,7 +6252,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 11 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgliudWOZ-Q/",
       "posted_at": "2026-12-05T18:15:11-06:00",
-      "fb_page_video_id": "1689326129496505"
+      "fb_page_video_id": "1689326129496505",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-11",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-0817-thirdhand.mp4",
@@ -6211,7 +6275,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 11 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/Dgm3e3XBCZ1/",
       "posted_at": "2026-12-06T06:36:06-06:00",
-      "fb_page_video_id": "1162305523210909"
+      "fb_page_video_id": "1162305523210909",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-20",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-1206-knives.mp4",
@@ -6250,7 +6322,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 11 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgoIe0shQJ9/",
       "posted_at": "2026-12-06T18:23:38-06:00",
-      "fb_page_video_id": "1152404594250799"
+      "fb_page_video_id": "1152404594250799",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-09-16",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-diy-floormats.mp4",
@@ -6265,7 +6345,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 10 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgpnT17s8Ds/",
       "posted_at": "2026-12-07T08:12:26-06:00",
-      "fb_page_video_id": "1533569405312344"
+      "fb_page_video_id": "1533569405312344",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-15",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-1207-bitnoodle.mp4",
@@ -6300,7 +6388,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 10 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgrCh2ti4U8/",
       "posted_at": "2026-12-07T21:29:22-06:00",
-      "fb_page_video_id": "1811216837096631"
+      "fb_page_video_id": "1811216837096631",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-11-06",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-diy-straps.mp4",
@@ -6315,7 +6411,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 9 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgrC3heuv_n/",
       "posted_at": "2026-12-07T21:32:15-06:00",
-      "fb_page_video_id": "1449900580184305"
+      "fb_page_video_id": "1449900580184305",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-29",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-0911-melon.mp4",
@@ -6330,7 +6434,15 @@
       "_note": "Auto-repost: queue was empty. Parent had 9 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
       "permalink": "https://www.instagram.com/reel/DgrUv9uR1ST/",
       "posted_at": "2026-12-08T00:08:32-06:00",
-      "fb_page_video_id": "1467225531639626"
+      "fb_page_video_id": "1467225531639626",
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-09-11",
+      "_gate_backfill": "2026-12-08 BUILD-QUEUE #170: stamped after posting from the parent row"
     },
     {
       "file": "ig-diy-drillpencil.mp4",
