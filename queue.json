@@ -6286,6 +6286,36 @@
       "recut_of": "ig-1201-bitnoodle.mp4",
       "kind": "old",
       "_note": "2026-12-07 reel loop: Sam POST r1, gate-inserted, then parked on HOLD because publish.py ignores `earliest` and the arc's 7-day window keeps the bit holder off until after 12/9 (ig-1201-bitnoodle posted 12/02). RELEASE 2026-12-10: the 12/10 reel-loop run flips status to pending (arc slot Sat 12/12 1p)."
+    },
+    {
+      "file": "ig-yt-chargerbox.mp4",
+      "title": "REPOST: Fix the charger on your bench: box it, hang it",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nYou can fix the charger taking up room on your bench.\n\nBuild a small box out of 3/4\" plywood and hang it on a 3/4\" French cleat. A power strip goes inside, behind a removable back plate. The chargers plug into that strip, so nothing sits loose on the bench. Leave the back open so the strip isn't sealed in. Plug the strip straight into a wall outlet, and keep it to chargers.\n\nMine's sized to my DeWalt charger. Measure yours first. My sketch and cut list are on screen for a second if you want to pause it.\n\nFollow so you've got the next one when you need it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-yt-chargerbox.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/e3f3c8c204cc003360fa2203f964eb6bbab12f4e/ig-yt-chargerbox.mp4",
+      "cover_ms": 500,
+      "_note": "Auto-repost: queue was empty. Parent had 10 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DgrCh2ti4U8/",
+      "posted_at": "2026-12-07T21:29:22-06:00",
+      "fb_page_video_id": "1811216837096631"
+    },
+    {
+      "file": "ig-diy-straps.mp4",
+      "title": "REPOST: Ratchet strap storage",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nRatchet straps: coiled, tucked, done.\n\nOne wrap, tuck the tail, and they rack like magazines instead of living as one big knot in a bin.\n\nThe five minutes you spend untangling is the tax on the ten seconds you saved throwing it in loose.\n\nOne a day. Follow so the five-minute tax stops showing up on your Saturday.\n\nFree tools: step427.github.io/dadhax-reels\n\nThanks, Dad. I love you, Dad.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-straps.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/08434271aad693b0d77e2de6d086723f5ab103e2/ig-diy-straps.mp4",
+      "cover_ms": null,
+      "_note": "Auto-repost: queue was empty. Parent had 9 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DgrC3heuv_n/",
+      "posted_at": "2026-12-07T21:32:15-06:00",
+      "fb_page_video_id": "1449900580184305"
     }
   ]
 }
