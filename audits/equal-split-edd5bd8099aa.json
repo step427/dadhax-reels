@@ -1,0 +1,20 @@
+{
+ "page": "equal-split.html",
+ "sha": "edd5bd8099aa",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 5.9 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 872,
+  "pageHeightPx": 4823,
+  "screens": 5.9,
+  "longestBlockWords": 0,
+  "links": 11
+ },
+ "fills": {},
+ "audited": "2026-12-06T13:48:53+00:00"
+}

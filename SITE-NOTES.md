@@ -870,6 +870,19 @@ Story beat is Nick's own words only: raw `PXL_20261127_020814641` (0:00 "when I'
 
 Chain: 18 → **19** → 01. Toolbox card 19 live, 20 "in the shop", diy "Nineteen free tools" + newest → Ask Again, index lane tile "19 free tools", titleblocks 07–18 read "of 19", sitemap entry added. `log.html` untouched (generated).
 
+## Tool 20 — Fix It First (built 2026-12-06 by `dadhax-weekly-tool`, ships Tue 12/8)
+
+`fix-first.html`. Council pick 12/06 (87.6; next Ask Again 84.3, already shipped and now off the shelf, then The 20 Questions 68.5; brief `_tools/council/briefs/BRIEF-2026-12-06.md`; gate still DISTRIBUTION with nothing built-unshipped, so the winner was built). The implementation layer of `ARC-2026-12-06` ("before you buy it new, fix it first", easter egg the phrase **already in the room**). Tap one of seven things you're about to replace (saw blade, miter saw out of square, kitchen knife, soft-close drawer, gap needing filler, drill pencil-sharpener attachment, laser/tape giving different numbers) or "Something else"; optional symptom line and the price of a new one. Output: the fix-first steps, a "when to buy" line, what you keep, and a link to the reel the fix came from. Below it the four-question check (dirty / out of adjustment / dull / already in the room?), a copyable "before I buy" AI prompt, and the boulder question. Loads with Nick's smoking blade so the steps are on screen before a tap; the price box starts empty because Nick never said what a blade costs and the page doesn't invent it.
+
+Every fix is Nick's own caption wording from a posted reel: `ig-0908-blade` (+ `ig-yt-blade` for the soak), `ig-1007-miterfence`, `ig-1009-knives`, `ig-1004-laundry3`, `ig-1006-woodfiller`, `ig-1019-pencil`, `ig-1018-measure`. Design-against from the council dissent: the power-off/glasses rail sits ABOVE the output and the red lines sit inside every blade, wire-wheel and fence step; the fence cut is labelled warranty-ending and irreversible, and the heat attempt is labelled "don't copy"; the page says a fix doesn't always work. The four questions are labelled as Nick's synthesis. **No "I buy houses" block**, same reason as Tools 15–19.
+
+**Launch reel (S7 plan, path 1):** repost of `ig-1004-laundry3` (soft-close "That doesn't sound good", 15.2s, posted 10/7, outside every 7-day read), recovered from git history and renamed with the `ig-diy-` catalog prefix; new caption with ONE link `https://step427.github.io/dadhax-reels/fix-first.html`. The higher-view ties (`ig-1007-miterfence` 12.5K, `ig-1006-woodfiller` 5.4K) are inside the 7-day read of their 12/2 and 12/4 re-cuts on ship day.
+
+**Audit fills (Tool 20):** `--fill newPrice=60 symptomText=smoking in red oak` — every input the page needs set before its real output exists on screen. Date inputs take `+Nd` (resolves to today+N, never rots). Never a real person's name or a sensitive number.
+(Pass the symptom as one quoted argument: `"symptomText=smoking in red oak"`.) The thing-picker is buttons, not fillable; the worked example renders the full fix on load. → PASS WITH WARNINGS (LONG/DENSE only), 1009 words / 5402px, 6.7 screens: Tool 19 parity (997 / 6.3). `intro_audit.py` PASS.
+
+Chain: 19 → **20** → 01. Toolbox card 20 live, 21 "in the shop", diy "Twenty free tools" + newest → Fix It First, index lane tile "20 free tools", titleblocks 07–19 read "of 20", sitemap entry added. `log.html` untouched (generated). (`dadhax.html` does not exist in the repo, so `index.html` is still the DadHax home.)
+
 ## The hub revamp (shipped 2026-11-11, Nick: "Ship it")
 
 nicksdadhax.com now opens on **Nick's face** (`nick.jpg`, cropped from Drive `07_Content/DADHAX-PROFILE-PIC.jpg`), "Here's me. Here's what I'm working on.", and **three lane tiles**: DIY (`diy.html`), AI (`ai.html`), Real estate (`realestate.html`), plus the kits shelf (`kits.html`). Shared styles in `hub.css` (same tokens and yellow grammar; site.css still owns nav and CTA rows).

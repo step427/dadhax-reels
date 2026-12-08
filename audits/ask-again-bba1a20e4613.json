@@ -1,0 +1,24 @@
+{
+ "page": "ask-again.html",
+ "sha": "bba1a20e4613",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.3 phone screens of scroll.",
+  "DENSE: 1000 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1000,
+  "pageHeightPx": 5148,
+  "screens": 6.3,
+  "longestBlockWords": 56,
+  "links": 10
+ },
+ "fills": {
+  "askText": "Rename every photo in my trip folder",
+  "saidText": "I can't see your files"
+ },
+ "audited": "2026-12-06T13:50:49+00:00"
+}

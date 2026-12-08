@@ -1,0 +1,24 @@
+{
+ "page": "fix-first.html",
+ "sha": "1f06dc5293e0",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.7 phone screens of scroll.",
+  "DENSE: 1009 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1009,
+  "pageHeightPx": 5402,
+  "screens": 6.7,
+  "longestBlockWords": 29,
+  "links": 10
+ },
+ "fills": {
+  "newPrice": "60",
+  "symptomText": "smoking in red oak"
+ },
+ "audited": "2026-12-06T13:50:20+00:00"
+}
