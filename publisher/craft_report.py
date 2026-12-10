@@ -195,7 +195,8 @@ def cut_rules(joined):
                  else "⚠️ views DISAGREE — check CRAFT.md before leaning on this")
         mono = (d == "len" and all(med[a] >= med[b] for a, b in zip(order, order[1:])))
         line = (f"**LEVER** — favour **{best}**, {spread:.0f} pts over {worst}; {agree}. {cells}"
-                + (". Retention falls at EVERY step longer: cut to the number, not the material." if mono else ""))
+                + (". % watched falls with length by construction, so this lever trims FILLER "
+                   "(dead air, repeats, false starts, asides), never a complete beat (Nick, 2026-12-10)." if mono else ""))
         levers.append((spread, lab, line))
     levers.sort(key=lambda x: -x[0])
     n = sum(1 for j in joined if "retention" in j)
@@ -213,6 +214,11 @@ def cut_rules(joined):
     L += ["", "**Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). "
           "The duration lever above is % watched; for utility, watch seconds grow with length. "
           "Rules: Rook `_Skills/reel-loop.md` §3a."]
+    # Nick 2026-12-10: a 69s talk reel (peer, ~700K acct) drew 272 comments; length alone never cuts a beat
+    L += ["", "**Beats before seconds** (Nick, 2026-12-10). Length is an OUTPUT. Cut filler first. "
+          "Then every beat left must be one of: hook, a step/point, proof, payoff, CTA. If it is, it stays, "
+          "even past the ceiling; Sam names each over-ceiling beat in the verdict. Still over 60s with "
+          "every beat earning its place = split into Part 1/Part 2 or long-form, never a silent trim."]
     L += ["", f"_LEVER = at least {FLAT} pts between two buckets that each have {THIN}+ posts. "
           "Thin buckets are shown so you can see them coming, never acted on._", ""]
     RULES.write_text(chr(10).join(L), encoding="utf-8")
