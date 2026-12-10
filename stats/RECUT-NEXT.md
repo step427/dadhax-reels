@@ -10,10 +10,10 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 
 | # | Likes | Reel | Posted | Raw to re-cut from | What it says |
 |---|---|---|---|---|---|
-| 1 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
-| 2 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
-| 3 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
-| 4 | 19 | `ig-diy-zipties.mp4` | 2026-08-19 | `n/a` | Zip ties, straight out of the bag, no digging. |
-| 5 | 18 | `ig-0916-palm.mp4` | 2026-09-18 | `20260914_115742.mp4` | A post from Cooper Simpson stuck with me: you can't hold water with a closed grip. You nee |
+| 1 | 9 | `ig-diy-drillpencil.mp4` | 2026-12-08 | `PXL_20261019_164618281.mp4` | You don't need the drill attachment to sharpen a pencil with a drill. Mine has failed me m |
+| 2 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
+| 3 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
+| 4 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
+| 5 | 19 | `ig-diy-zipties.mp4` | 2026-08-19 | `n/a` | Zip ties, straight out of the bag, no digging. |
 
-_Updated 2026-12-06 15:47 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-09 22:59 Central. Bar: 5+ likes; recent = last 14 days._
