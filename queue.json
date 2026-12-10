@@ -6551,6 +6551,28 @@
       "permalink": "https://www.instagram.com/reel/DgwW_6iITrx/",
       "posted_at": "2026-12-09T23:04:26-06:00",
       "fb_page_video_id": "1000548429386361"
+    },
+    {
+      "file": "ig-diy-butter.mp4",
+      "title": "REPOST: Your butter knife wastes peanut butter",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nTwo small kitchen fixes.\n\nPeanut butter: use a spatula, not a butter knife. It scrapes the jar edges clean so you use every ounce, spreads smooth with fewer crumbs, and the spatula comes out fairly clean too.\n\nButter: scrape across the top instead of cutting off chunks. Scrapings spread easier and more even.\n\nOne dad hack a day. Follow so you stop losing the next one.\n\nThanks, Dad. I love you, Dad.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-butter.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/82c5ceebaef98e12f330cdb3a0538d4aa186dbe6/ig-diy-butter.mp4",
+      "cover_ms": 300,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-09-15",
+      "_note": "Auto-repost: queue was empty. Parent had 8 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DgwpGF2gvXD/",
+      "posted_at": "2026-12-10T01:42:29-06:00",
+      "fb_page_video_id": "1055130837617210"
     }
   ]
 }
