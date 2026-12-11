@@ -25,7 +25,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | 09:00 | 16 | 2.0 | 5.1 | 26 |
 | 10:00 | 1 | 0.0 | 0.0 | 0 |
 | 11:00 | 2 | 1.0 | 1.0 | 2 |
-| 12:00 | 31 | 1.0 | 3.5 | 44 |
+| 12:00 | 31 | 1.0 | 3.6 | 44 |
 | 13:00 | 33 | 3.0 | 7.7 | 77 |
 | 14:00 | 37 | 1.0 | 8.7 | 173 |
 | 15:00 | 20 | 1.0 | 1.8 | 11 |
@@ -45,7 +45,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Mon | 53 | 1.0 | 2.4 | 16 |
 | Tue | 50 | 1.0 | 6.3 | 173 |
 | Wed | 50 | 1.0 | 3.5 | 31 |
-| Thu | 45 | 1.0 | 2.8 | 26 |
+| Thu | 45 | 1.0 | 2.9 | 26 |
 | Fri | 52 | 1.0 | 3.7 | 44 |
 | Sat | 50 | 1.0 | 4.5 | 77 |
 | Sun | 50 | 2.0 | 3.4 | 23 |
@@ -70,7 +70,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | back-catalog @ 06:00 | 5 | 3.0 | 5.0 | 10 |
 | back-catalog @ 08:00 | 2 | 1.0 | 1.0 | 2 |
 | back-catalog @ 09:00 | 2 | 6.0 | 6.0 | 10 |
-| back-catalog @ 12:00 | 14 | 1.5 | 5.3 | 44 |
+| back-catalog @ 12:00 | 14 | 2.0 | 5.6 | 44 |
 | back-catalog @ 13:00 | 26 | 3.0 | 9.2 | 77 |
 | back-catalog @ 14:00 | 29 | 1.0 | 10.7 | 173 |
 | back-catalog @ 15:00 | 12 | 1.5 | 2.2 | 11 |
@@ -123,7 +123,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 09:00 | 39 | 2.0 | 3.8 | 33 |
 | 10:00 | 35 | 0.0 | 0.7 | 5 |
 | 11:00 | 22 | 0.0 | 0.9 | 5 |
-| 12:00 | 54 | 1.0 | 3.7 | 72 |
+| 12:00 | 54 | 1.0 | 3.8 | 72 |
 | 13:00 | 55 | 1.0 | 4.8 | 77 |
 | 14:00 | 68 | 1.0 | 5.2 | 173 |
 | 15:00 | 63 | 0.0 | 1.2 | 12 |
