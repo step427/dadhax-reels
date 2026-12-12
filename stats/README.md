@@ -73,7 +73,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | back-catalog @ 12:00 | 14 | 2.0 | 5.6 | 44 |
 | back-catalog @ 13:00 | 26 | 3.0 | 9.2 | 77 |
 | back-catalog @ 14:00 | 30 | 1.0 | 10.3 | 173 |
-| back-catalog @ 15:00 | 12 | 1.5 | 2.2 | 11 |
+| back-catalog @ 15:00 | 12 | 1.0 | 2.1 | 11 |
 | back-catalog @ 16:00 | 3 | 0.0 | 2.3 | 7 |
 | back-catalog @ 17:00 | 9 | 2.0 | 2.7 | 9 |
 | back-catalog @ 18:00 | 10 | 5.0 | 5.9 | 22 |
