@@ -6665,7 +6665,7 @@
     {
       "file": "ig-1212-cmf.mp4",
       "title": "Guard your comfort and lose it",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-12",
       "caption": "Hey Dad,\n\nI'm listening to a book. The thing that stands out the most for me is the more we protect our world of comfort, the more uncomfortable we are.\n\nWhy? Because humans are made to explore. We're always exploring and trying to push our limits and be better.\n\nTry this: pick one small thing outside your comfort zone and do it on purpose.\n\nFollow for the one I wish somebody had told me.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC talk cover (no talk slot in ARC-2026-12-06; I-class, idea+implement, under-20s test); next arc to absorb",
@@ -6677,7 +6677,11 @@
       "sam_verdict": "POST 2026-12-12",
       "topic_class": "talk",
       "source_raw": "PXL_20261209_212623918.mp4",
-      "cover_ms": 500
+      "cover_ms": 500,
+      "permalink": "https://www.instagram.com/reel/Dg2_p40BRdG/",
+      "posted_at": "2026-12-12T12:54:55-06:00",
+      "src_commit": "aab13f564d283afbf15452069a2714cb785eb51d",
+      "fb_page_video_id": "4540033262881088"
     },
     {
       "file": "ig-1212-nth.mp4",
