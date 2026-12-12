@@ -6678,6 +6678,40 @@
       "topic_class": "talk",
       "source_raw": "PXL_20261209_212623918.mp4",
       "cover_ms": 500
+    },
+    {
+      "file": "ig-1212-nth.mp4",
+      "title": "The worst thing you could do is nothing",
+      "status": "pending",
+      "earliest": "2026-12-12",
+      "caption": "Hey Dad,\n\nThe worst thing you could do is nothing.\n\nTake risks, invest in yourself. Success has no guarantee. But you can do massive volume of inspired action. And if your time horizon for your goals is long enough, then it just becomes inevitable.\n\n(The opening idea is usually credited to Theodore Roosevelt.)\n\nTry this: name one risk you've been putting off and take the first small step today.\n\nFollow for more like this.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC talk cover (ARC-2026-12-06 has no talk slot; I-class, idea+implement); next arc to absorb",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-12",
+      "topic_class": "talk",
+      "source_raw": "PXL_20261209_153830480.mp4",
+      "cover_ms": 500
+    },
+    {
+      "file": "ig-1212-psp.mp4",
+      "title": "Pick your view or it picks you",
+      "status": "pending",
+      "earliest": "2026-12-14",
+      "caption": "Hey Dad,\n\nI'm listening to a book. One thing that book is definitely laying in: if you don't choose your perspective, your neurological system chooses your perspective for you, and it proves you right.\n\nAt some point in life, it's just only human to put blame on exterior circumstances instead of taking control and responsibility for your own circumstances.\n\nTry this: next time you catch yourself thinking \"everyone's out to get me,\" ask what part of this is yours.\n\nYou'll forget this by next week. Follow so you won't have to.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC talk cover (no talk slot in ARC-2026-12-06; X-class, entertain+idea, joke ending); next arc to absorb; never same day as cmf",
+      "pix": "X",
+      "value_forms": [
+        "entertainment",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-12",
+      "topic_class": "talk",
+      "source_raw": "PXL_20261209_212623918.mp4",
+      "cover_ms": 500
     }
   ]
 }
