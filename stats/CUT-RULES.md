@@ -1,16 +1,16 @@
 # CUT RULES — read before you cut. Generated; never hand-edit.
 
-_Written by `publisher/craft_report.py` on **2026-12-13** from **354** posted reels (median retention = share of the reel actually watched). Rewritten every run, so a hand edit dies at the next one — change the data or the code. Full tables: `CRAFT.md`. **Where this file and SAM-PLAYBOOK.md disagree, this file wins.**_
+_Written by `publisher/craft_report.py` on **2026-12-13** from **357** posted reels (median retention = share of the reel actually watched). Rewritten every run, so a hand edit dies at the next one — change the data or the code. Full tables: `CRAFT.md`. **Where this file and SAM-PLAYBOOK.md disagree, this file wins.**_
 
 **Stale check:** if that date is more than 8 days old, say so in the delivery, then run `python publisher/stats.py && python publisher/craft_report.py` and COMMIT both files — an uncommitted re-run is erased by the next checkout (the n=100 run was, 9/08).
 
 ## Levers, biggest first
 
-1. **duration** — **LEVER** — favour **under 20s**, 34 pts over over 70s; views agree. under 20s 48% (n=169) · 20-35s 33% (n=82) · 35-50s 27% (n=55) · 50-70s 25% (n=34) · over 70s 14% (n=14). % watched falls with length by construction, so this lever trims FILLER (dead air, repeats, false starts, asides), never a complete beat (Nick, 2026-12-10).
-2. **topic** — **LEVER** — favour **utility**, 15 pts over talk; views agree. utility 45% (n=212) · meta 35% (n=14) · talk 30% (n=128)
-3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 12 pts over fresh; views agree. back-catalog 46% (n=151) · fresh 35% (n=203)
-4. **cover** — **NO LEVER** — 1 pts is noise; spend no effort here. custom cover 40% (n=160) · default cover 39% (n=194)
-5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 40% (n=348) · collab 36% (n=6, thin)
+1. **duration** — **LEVER** — favour **under 20s**, 34 pts over over 70s; views agree. under 20s 48% (n=169) · 20-35s 33% (n=85) · 35-50s 27% (n=55) · 50-70s 25% (n=34) · over 70s 14% (n=14). % watched falls with length by construction, so this lever trims FILLER (dead air, repeats, false starts, asides), never a complete beat (Nick, 2026-12-10).
+2. **topic** — **LEVER** — favour **utility**, 15 pts over talk; views agree. utility 45% (n=213) · meta 35% (n=14) · talk 30% (n=130)
+3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 11 pts over fresh; views agree. back-catalog 46% (n=152) · fresh 35% (n=205)
+4. **cover** — **NO LEVER** — 1 pts is noise; spend no effort here. custom cover 40% (n=162) · default cover 39% (n=195)
+5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 40% (n=351) · collab 36% (n=6, thin)
 
 **Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). The duration lever above is % watched; for utility, watch seconds grow with length. Rules: Rook `_Skills/reel-loop.md` §3a.
 
