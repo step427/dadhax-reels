@@ -1,0 +1,25 @@
+{
+ "page": "pick-your-view.html",
+ "sha": "d92758ff1bba",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7 phone screens of scroll.",
+  "DENSE: 1021 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1021,
+  "pageHeightPx": 5647,
+  "screens": 7,
+  "longestBlockWords": 22,
+  "links": 9
+ },
+ "fills": {
+  "ownStory": "nobody ever listens to my ideas",
+  "proofText": "got talked over in the meeting again",
+  "viewText": "I get to pick who I share ideas with"
+ },
+ "audited": "2026-12-13T13:44:29+00:00"
+}

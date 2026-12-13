@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Tool 21. Built 2026-12-13 by the dadhax-weekly-tool routine off Nick's reels (ig-1212-psp "Pick your view or it
+     picks you", ig-1212-nth, ig-1212-cmf, ig-1108-ketchup, ig-0925-focus); council pick 2026-12-13.
+     The 988 / hotline rail sits above the output; hopeless stories get help, never a reframe. -->
+<title>Pick Your View — @nicksdadhax</title>
+<meta name="description" content="Stuck in a story that keeps proving itself? Tap it and get the view you pick instead, three things to spot this week and one move for today. Free, no gate, nothing leaves your device.">
+
+<style>
+  /* @nicksdadhax — dark field-instrument identity. Same tokens as tools 01-20.
+     SIGNAL YELLOW = your input / the action. WARN RED = the honest rail —
+     here that's "this is not therapy, and help is a call away." */
+  :root {
+    --carbon:   #0F0E0B;
+    --panel:    #17150F;
+    --panel-up: #1E1B14;
+    --hair:     #302B21;
+    --bone:     #F4F0E6;
+    --graphite: #8F887A;
+    --signal:   #FFC629;
+    --signal-d: #C8930F;
+    --warn:     #E8502C;
+    --ply:      #B8935A;
+
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono",
+            "Roboto Mono", Menlo, Consolas, "Courier New", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+
+    --gutter: clamp(18px, 5vw, 40px);
+    --maxw: 660px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--carbon);
+    color: var(--bone);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+    background-image:
+      repeating-linear-gradient(to right,  rgba(242,237,231,.035) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(to bottom, rgba(242,237,231,.035) 0 1px, transparent 1px 28px);
+  }
+
+  .sheet { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter) 96px; }
+
+  header { padding: 34px 0 8px; }
+  .protocol {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: .17em;
+    text-transform: uppercase; color: var(--graphite);
+  }
+  .protocol b { color: var(--signal); font-weight: 700; }
+  h1 {
+    font-family: var(--mono); font-weight: 700;
+    font-size: clamp(28px, 8vw, 48px); line-height: 1.04;
+    letter-spacing: -.03em; text-transform: uppercase;
+    margin: 12px 0 0; text-wrap: balance;
+  }
+  h1 .of { color: var(--signal); }
+  .dek { margin: 14px 0 0; max-width: 46ch; color: #CFC9BB; font-size: 17px; }
+  .dek em { color: var(--bone); font-style: normal; border-bottom: 1.5px solid var(--signal-d); }
+  .dek b { color: var(--bone); }
+
+  .privacy {
+    margin: 18px 0 0; padding: 13px 15px; font-size: 14.5px; line-height: 1.5;
+    color: #CFC9BB; background: var(--panel); border-left: 3px solid var(--signal);
+  }
+  .privacy b { color: var(--bone); }
+
+  .story { margin-top: 24px; padding: 15px 16px; background: var(--panel);
+    border: 1px solid var(--hair); }
+  .story p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.55; color: #CFC9BB; }
+  .story p:last-child { margin-bottom: 0; }
+  .story p b { color: var(--bone); }
+  .story a { color: var(--signal); font-weight: 700; text-decoration: none; }
+  .story a:hover { text-decoration: underline; }
+
+  .whys { margin-top: 26px; border: 1px solid var(--hair); }
+  .why { padding: 14px 15px; border-bottom: 1px solid var(--hair); }
+  .why:last-child { border-bottom: 0; }
+  .why .tag { display: block; font-family: var(--mono); font-size: 12.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-bottom: 5px; color: var(--signal); }
+  .why p { margin: 0; font-size: 15px; line-height: 1.5; color: #CFC9BB; }
+  .why p b { color: var(--bone); }
+
+  .redline-note {
+    margin: 14px 0 0; padding: 9px 12px;
+    border-left: 2.5px solid var(--warn);
+    background: #20130E; /* rgba(232,80,44,.08) on --carbon, solid so contrast is measurable */
+    font-size: 14.5px; line-height: 1.45; color: #E7DCD6;
+  }
+  .redline-note b { color: var(--warn); font-family: var(--mono);
+    font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase;
+    display: block; margin-bottom: 3px; }
+
+  .block { margin-top: 30px; }
+  .lbl {
+    display: block; font-family: var(--mono); font-size: 11.5px;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--graphite);
+    margin-bottom: 8px;
+  }
+  h2.part {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--signal); margin: 34px 0 4px; font-weight: 700;
+    padding-top: 20px; border-top: 1px solid var(--hair);
+  }
+  .partdek { margin: 0 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .partdek b { color: var(--bone); }
+
+  .seed {
+    border: 1.5px solid var(--signal); background: var(--panel);
+    padding: 16px 16px 14px;
+  }
+  .seed .lbl { color: var(--signal); margin-top: 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  @media (max-width: 380px) { .grid2 { grid-template-columns: 1fr; } }
+  input[type=text], input[type=number], input[type=date] {
+    display: block; width: 100%;
+    background: transparent; border: 0; border-bottom: 1.5px solid #453E2C;
+    color: var(--bone); font-family: var(--mono); font-size: 18px;
+    line-height: 1.5; padding: 4px 0 8px; border-radius: 0;
+    font-variant-numeric: tabular-nums; -moz-appearance: textfield;
+  }
+  input[type=date] { color-scheme: dark; min-height: 44px; }
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input::placeholder { color: #6B6455; font-family: var(--sans); font-size: 15px; }
+  input:focus { outline: 0; border-bottom-color: var(--signal); }
+  .seed .lbl + input { margin-bottom: 14px; }
+  .unit { font-family: var(--mono); font-size: 11px; color: var(--graphite); letter-spacing: .08em; }
+  .hint { margin: 6px 0 0; font-size: 13.5px; color: var(--graphite); line-height: 1.45; }
+  .seed .hint { margin: 0 0 16px; }
+
+  .zone { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .zone button { flex: 1 1 0; min-width: 86px; min-height: 48px; padding: 10px 6px; border-radius: 0; cursor: pointer;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+    font-weight: 700; background: transparent; color: var(--bone); border: 1.5px solid #453E2C; }
+  .zone button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .zone button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  /* the schedule */
+  .spec { margin-top: 22px; padding: 18px 16px; background: var(--panel-up);
+    border: 2px solid var(--signal); }
+  .spec[hidden] { display: none; }
+  .spec .lbl { color: var(--signal); }
+  .spec p { margin: 0 0 8px; font-size: 16.5px; line-height: 1.5; color: var(--bone); }
+  .spec p b { color: var(--signal); font-family: var(--mono); }
+  .spec p.fine { margin-top: 10px; font-size: 14px; color: #CFC9BB; }
+  .spec p.no { color: #E7DCD6; border-left: 2.5px solid var(--warn); padding-left: 10px; }
+  .spec p.no b { color: var(--warn); }
+  .steps { margin: 12px 0 0; }
+  .step { padding: 10px 0 8px; border-top: 1px solid var(--hair); }
+  .step .head { display: flex; gap: 12px; align-items: center; margin: 0 0 6px; }
+  .step .pic { flex: 0 0 72px; }
+  .step .pic svg { display: block; width: 72px; height: auto; }
+  .step .pic text { font-family: var(--mono); font-weight: 700; font-size: 10px; fill: var(--signal); }
+  .step h3 { margin: 0; font-family: var(--mono); font-size: 14px; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--signal); }
+  .step h3 i { font-style: normal; color: var(--bone); display: block; letter-spacing: 0; }
+  .step ul { margin: 0; padding: 0 0 0 18px; }
+  .step ul li { font-family: var(--sans); font-size: 14.5px; line-height: 1.4; color: var(--bone); }
+  .step ul li.w { color: #E7DCD6; list-style: "! "; }
+  .step ul li.w::marker { color: var(--warn); font-family: var(--mono); font-weight: 700; }
+
+  .callbox { margin-top: 28px; padding: 18px 16px 16px; background: var(--panel-up);
+    border: 2px dashed var(--signal-d); }
+  .callbox .lbl { color: var(--signal); }
+  .callbox .means { margin: 10px 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .callbox .means b { color: var(--bone); }
+  .callbox input[type=text] { font-family: var(--sans); font-size: 17px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .actions button {
+    font-family: var(--mono); font-size: 12.5px; letter-spacing: .1em;
+    text-transform: uppercase; font-weight: 700; min-height: 48px;
+    padding: 13px 18px; border-radius: 0; cursor: pointer;
+    background: var(--signal); color: #14100F; border: 1.5px solid var(--signal);
+  }
+  .actions button.ghost { background: transparent; color: var(--bone); border-color: #453E2C; }
+  .actions button:hover { filter: brightness(1.1); }
+  .actions button.ghost:hover { border-color: var(--signal); color: var(--signal); filter: none; }
+  .actions button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  .said {
+    margin-top: 14px; font-family: var(--mono); font-size: 12px;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--signal);
+    min-height: 1em;
+  }
+
+  .titleblock {
+    margin-top: 44px; border: 1px solid var(--hair);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  }
+  .tb { padding: 11px 13px; border-right: 1px solid var(--hair); }
+  .tb:last-child { border-right: 0; }
+  .tb dt {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--graphite); margin: 0 0 4px;
+  }
+  .tb dd {
+    margin: 0; font-family: var(--mono); font-size: 13px; font-weight: 700;
+    color: var(--bone); font-variant-numeric: tabular-nums;
+  }
+  .tb dd.red { color: var(--signal); }
+
+  .cta { margin-top: 18px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .cta b { color: var(--bone); }
+  .cta a { color: var(--signal); font-weight: 700; text-decoration: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media print {
+    @page { size: letter; margin: .5in .55in; }
+    :root {
+      --carbon: #fff; --panel: #fff; --panel-up: #FFF8E2;
+      --hair: #C9C2BC; --bone: #14100F; --graphite: #5E5651;
+      --signal: #7A5B00; --signal-d: #7A5B00; --warn: #B93A18; --ply: #E4D2A8;
+    }
+    body { background-image: none; font-size: 10.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .actions, .said, .nav, .tail, .cta, .privacy { display: none; }
+    .spec[hidden] { display: block !important; }
+    input { border-bottom-color: #9AA0A8; min-height: .42in; }
+    .redline-note { background: none; }
+    h1 { font-size: 26pt; }
+  }
+</style>
+<style>
+  /* Tool 21 additions: the story picker, the card, the spot tally, the help rail. */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .chips button { min-height: 48px; padding: 10px 12px; border-radius: 0; cursor: pointer; text-align: left;
+    font-family: var(--sans); font-size: 15.5px; line-height: 1.25; background: transparent;
+    color: var(--bone); border: 1.5px solid #453E2C; flex: 1 1 140px; }
+  .chips button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .chips button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+  .seed input[type=text] { font-family: var(--sans); font-size: 17px; }
+  .own { margin-top: 12px; }
+  .own input[type=text] { font-family: var(--sans); font-size: 17px; }
+  .row { padding: 10px 0 8px; border-top: 1px solid var(--hair); }
+  .row:first-of-type { border-top: 0; }
+  .row b.k { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--signal); margin-bottom: 3px; }
+  .row.old b.k { color: var(--graphite); }
+  .row.old p { color: #CFC9BB; text-decoration: line-through; text-decoration-color: var(--warn); }
+  .row p { margin: 0; font-size: 16.5px; line-height: 1.45; color: var(--bone); }
+  .row ol { margin: 4px 0 0; padding: 0 0 0 22px; }
+  .row ol li { padding: 3px 0; font-size: 15.5px; line-height: 1.4; }
+  .tally { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 8px; }
+  .tally button { min-height: 52px; min-width: 0; padding: 6px 0; border-radius: 0; cursor: pointer;
+    background: transparent; color: var(--bone); border: 1.5px solid #453E2C;
+    font-family: var(--mono); font-size: 12px; line-height: 1.2; }
+  .tally button b { display: block; font-size: 18px; color: var(--signal); }
+  .tally button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+  .help { margin-top: 14px; padding: 12px 13px; border: 2px solid var(--warn); background: #20130E;
+    font-size: 15.5px; line-height: 1.5; color: #E7DCD6; }
+  .help[hidden] { display: none; }
+  .help b { color: var(--bone); }
+  .check { margin: 10px 0 0; padding: 0; list-style: none; }
+  .check li { padding: 9px 0 8px; border-top: 1px solid var(--hair); font-size: 15.5px; line-height: 1.45; }
+  .check li b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--signal); }
+  .ask { margin: 14px 0 0; padding: 12px 13px; background: var(--carbon); border: 1px solid var(--hair);
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.5; color: var(--bone); white-space: pre-wrap; }
+  .story p a, .fine a, .spec a, .redline-note a { color: var(--signal); }
+  @media print {
+    .chips, .own, h2.part, .partdek, .story, .callbox, header .dek, .seed, .tally button { display: none; }
+  }
+</style>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <nav class="nav">
+    <div class="navtop">
+      <a class="brand" href="index.html">@nicksdadhax</a>
+      <span class="meta">Tool 21 · free · no gate</span>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="toolbox.html" aria-current="true"><svg class="tbx" width="15" height="13" viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g class="lid"><path d="M5.5 4.5v-.75a2.5 2.5 0 0 1 5 0v.75"/><rect x="1" y="4.5" width="14" height="2.5" rx=".5"/></g><rect x="1" y="7" width="14" height="6" rx=".5"/></svg>The Toolbox</a>
+      <a href="log.html">The Flip</a>
+      <a href="houses.html">I have a house</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="protocol">Know thyself <b>·</b> pick your view <b>·</b> or it picks you</div>
+    <h1>Pick your <span class="of">view</span></h1>
+    <p class="dek">Some weeks one story runs the show. Everyone's out to get you. Nothing works
+      out. There's no time. And every day seems to hand you more proof.</p>
+    <p class="dek">That's the cost of leaving it on autopilot: your brain shows you what fits the
+      story you're already running and hides the rest. Tap the story you've been running. You walk
+      out with <b>the view you pick instead, 3 things to spot this week, and 1 move for today</b>.
+      Mine is loaded below: &ldquo;everyone's out to get me.&rdquo;</p>
+    <p class="privacy"><b>Nothing you tap or type here leaves your device.</b> No account, no
+      server, no analytics. It's erased when you close the tab.</p>
+  </header>
+
+  <div class="redline-note">
+    <b>a mindset card, not therapy</b>
+    If the story is &ldquo;nothing will ever get better&rdquo; or you've thought about not being
+    here, call or text <b style="display:inline;font-size:inherit">988</b> (24/7, US). If someone
+    really is hurting you, that isn't a perspective problem: get safe first. The National Domestic
+    Violence Hotline is 1-800-799-7233.
+  </div>
+
+  <div class="story">
+    <span class="lbl">Why this one exists</span>
+    <p>&ldquo;Honey, where's the ketchup?&rdquo; <a href="https://www.instagram.com/reel/DdvpKZRj4V9/">It
+      was right in front of me.</a> My eyes saw it. My brain filtered it out, because I had a
+      thousand other things on my mind. <b>We don't experience life. We experience the life we
+      focus on.</b></p>
+    <p>This month a book put it plainly for me: if you don't choose your perspective, your brain
+      chooses it for you, and then it proves you right. I've caught myself putting the blame on
+      outside circumstances instead of owning mine. So I pick the view on purpose. And I do
+      something, because <b>the worst thing you could do is nothing.</b></p>
+  </div>
+
+  <h2 class="part">Part 1 &mdash; The story you've been running</h2>
+  <p class="partdek">Tap the one that sounds most like your head this week.</p>
+  <div class="chips" id="stories" role="group" aria-label="The story you've been running"></div>
+  <div class="own">
+    <span class="lbl">Or say it in your words</span>
+    <input type="text" id="ownStory" placeholder="e.g. my boss never notices anything I do">
+  </div>
+
+  <h2 class="part">Part 2 &mdash; The proof it keeps finding</h2>
+  <div class="seed">
+    <span class="lbl">What it keeps showing you (optional)</span>
+    <input type="text" id="proofText" placeholder="e.g. got cut off in traffic again">
+    <span class="lbl">The view you'd rather run (optional)</span>
+    <input type="text" id="viewText" placeholder="leave blank to use mine">
+    <p class="hint">Your words beat mine. Leave either one blank and the card fills it in.</p>
+  </div>
+
+  <h2 class="part">Part 3 &mdash; Your card</h2>
+  <div class="spec" id="spec">
+    <span class="lbl" id="oLabel">Your card</span>
+    <div class="row old"><b class="k">The default view</b><p id="oOld"></p></div>
+    <div class="row"><b class="k">It keeps finding</b><p id="oProof"></p></div>
+    <div class="row"><b class="k">The view I pick</b><p id="oView"></p></div>
+    <div class="row"><b class="k">This week I'll spot</b><ol id="oSpot"></ol></div>
+    <div class="row"><b class="k">One move today</b><p id="oMove"></p></div>
+    <div class="help" id="oHelp" hidden>
+      <b>This one isn't a perspective problem, and a card isn't the right tool for it.</b>
+      Please call or text <b>988</b> now (24/7, US), or tell someone you trust today. If you're in
+      danger right now, call 911.
+    </div>
+  </div>
+
+  <h2 class="part">The spot tally &mdash; 7 days</h2>
+  <p class="partdek">Each time you spot one of your three, tap that day. Your brain finds what you
+    send it looking for. This is the proof you asked for, counted.</p>
+  <div class="tally" id="tally" role="group" aria-label="Spots per day"></div>
+
+  <h2 class="part">When a story starts running &mdash; three questions</h2>
+  <ul class="check">
+    <li><b>1 · What view is running right now?</b>Name it in one line. A story you can name is one you can swap.</li>
+    <li><b>2 · What part of this is mine?</b>Not the blame. The part you control.</li>
+    <li><b>3 · What would I spot if I picked the other view?</b>Then go look for exactly that.</li>
+  </ul>
+
+  <div class="callbox">
+    <span class="lbl">Pick your view: the AI prompt</span>
+    <p class="means">Want help finding your own three? Paste this into your AI. It asks for the
+      part that's yours, not a pep talk, and it's told to stop if this sounds like more than a
+      rough week.</p>
+    <div class="ask" id="oAsk"></div>
+  </div>
+
+  <div class="callbox">
+    <span class="lbl">The boulder question</span>
+    <p class="means">Name one person who's been stuck in a hard story lately. <b>Now make the
+      call.</b> Ask: &ldquo;What's one thing that went right this week?&rdquo;</p>
+  </div>
+
+  <div class="actions">
+    <button id="copyBtn" type="button">Copy the AI prompt</button>
+    <button id="printBtn" class="ghost" type="button">Print the card</button>
+    <button id="resetBtn" class="ghost" type="button">Start over</button>
+  </div>
+  <div class="said" id="said" role="status" aria-live="polite"></div>
+
+  <p class="cta">The &ldquo;brain filter&rdquo; is my simple version, not neuroscience; the
+    textbook name for a story hunting its own proof is confirmation bias. The three questions and
+    the views are my own synthesis from my reels. None of it promises the week goes your way. It
+    just makes sure you picked the view.</p>
+
+  <dl class="titleblock">
+    <div class="tb"><dt>Protocol</dt><dd>PICK YOUR VIEW</dd></div>
+    <div class="tb"><dt>Tool</dt><dd>21 of 21</dd></div>
+    <div class="tb"><dt>Spotted</dt><dd class="red" id="nSpot">0</dd></div>
+    <div class="tb"><dt>By</dt><dd class="red">@nicksdadhax</dd></div>
+  </dl>
+
+  <!--TAIL-->
+  <div class="tail">
+  <a class="tail-next" href="7-layers-of-why.html">
+    <span class="k">Read next</span>
+    <b>Tool 01 &mdash; 7 Layers of Why</b>
+    <span class="s">You picked the view. This one goes under it: why the thing you're chasing
+      matters to you, seven layers down.</span>
+  </a>
+  <section class="optin" id="next">
+    <h2>What I ask</h2>
+    <p class="plain">That was free and nothing here sits behind an email. If it was
+      useful, here's the whole exchange: <b>send it to one or two people who'd use it
+      too.</b> That's it. I'm trusting you with it, you pass it on.</p>
+    <p class="plain">Want the next one before anyone else? I'm building an interest
+      list &mdash; no selling, no sequence, your address goes nowhere.
+      <a href="index.html#next">Exactly what that means, in plain words.</a></p>
+    <p class="fine">The list itself isn't open yet &mdash; I'm still setting it up, and
+      I'd rather say that than put up a box that doesn't work. The ask above stands
+      either way, and it's the one that matters. If you want to tell me what to build
+      next, my DMs are open.</p>
+    <div class="ctas">
+      <a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a>
+    </div>
+  </section>
+  </div>
+  <!--/TAIL-->
+
+  <p class="cta">Free. This tool asks you for nothing: no gate, no email, no
+    analytics. A week from now, <b>DM me what you spotted</b>.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  // Views and moves are Nick's synthesis from his reels (ketchup, focus, comfort, nothing, pick your view).
+  var STORIES = [
+    { d: "Everyone's out to get me", v: "What part of this is mine?",
+      s: ["Someone who helped me without being asked", "A time I got the benefit of the doubt", "One thing in this I actually control"],
+      m: "Name one part of this that's yours, and do that part today." },
+    { d: "Nothing ever works out for me", v: "Some things work out. I'm going to count them.",
+      s: ["One thing that went right today, however small", "A problem that got solved", "Something I did that moved it forward"],
+      m: "Write down one thing that worked this week. Then do one more rep of it." },
+    { d: "I don't have time", v: "I have time for what I pick first.",
+      s: ["Ten minutes I spent scrolling", "A task someone else could do", "A block of time I could protect"],
+      m: "Put 15 minutes for the thing on tomorrow's calendar, first thing." },
+    { d: "Criticism is all I hear", v: "Same thing, flipped: where's the growth in it?",
+      s: ["One useful piece inside a hard comment", "Who's actually in my corner", "Something I'm better at than last year"],
+      m: "Pick one comment and write the one thing you'll do with it." },
+    { d: "It's too late for me", v: "The horizon is long enough.",
+      s: ["Someone who started later than me", "A skill I already have that carries over", "One small step that's open to me this week"],
+      m: "Take the first small step today. Five minutes counts." },
+    { d: "I'm too comfortable to change", v: "Guarding comfort is what makes me uncomfortable.",
+      s: ["One small thing I keep avoiding", "A time I tried something new and it was fine", "Where I feel most alive"],
+      m: "Do one small thing outside your comfort zone on purpose today." },
+    { d: "Something else", other: 1, v: "What part of this is mine?",
+      s: ["Proof the other way, however small", "One thing in this I control", "Someone who'd see it differently"],
+      m: "Do the one part that's yours, today. The worst thing you could do is nothing." }];
+  // A story like these gets no reframe. It gets a route to help.
+  var DANGER = /(kill (my ?self|me)|suicid|end (it|my life)|better off (dead|without me)|no (point|reason) (in )?(living|to live)|hurt (my ?self)|want to die|not be here)/i;
+  var KEY = "ndh-pick-view-v1";
+  var EX = { pick: 0, proof: "got cut off in traffic, then the email nobody answered" };
+  var $ = function (id) { return document.getElementById(id); };
+  var said = $("said");
+  var st = { pick: EX.pick, touched: false, tally: [0, 0, 0, 0, 0, 0, 0] };
+  STORIES.forEach(function (t, i) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = t.d;
+    b.addEventListener("click", function () { st.pick = i; st.touched = true; if (!t.other) $("ownStory").value = ""; refresh(); });
+    $("stories").appendChild(b);
+  });
+  for (var i = 0; i < 7; i++) (function (n) {
+    var b = document.createElement("button"); b.type = "button";
+    b.setAttribute("aria-label", "Day " + (n + 1) + " spots");
+    b.addEventListener("click", function () { st.tally[n]++; refresh(); });
+    $("tally").appendChild(b);
+  })(i);
+  function story() { return STORIES[st.pick] || STORIES[0]; }
+  function oldView() { var own = $("ownStory").value.trim(); return own || (story().other ? "[the story you keep running]" : story().d); }
+  function proof() { var v = $("proofText").value.trim(); return v || (st.touched ? "" : EX.proof); }
+  function view() { return $("viewText").value.trim() || story().v; }
+  function danger() { return DANGER.test($("ownStory").value + " " + $("proofText").value); }
+  function promptText() {
+    var p = proof();
+    return [
+      "The story I keep running this week: \"" + oldView() + "\".",
+      "The proof it keeps finding: " + (p || "[what keeps happening]") + ".",
+      "",
+      "1. Ask me what part of this is mine to control. Not blame, just the part I can act on.",
+      "2. Help me pick a different view in one line, in my own words.",
+      "3. Give me three specific things to look for this week that would prove the new view.",
+      "4. Give me one small move I can make today.",
+      "",
+      "Don't tell me my feelings are wrong, and no pep talk. If what I describe sounds like",
+      "depression, abuse or danger, stop and tell me to talk to a professional or call 988."
+    ].join("\n");
+  }
+  function draw() {
+    var t = story(), d = danger(), p = proof();
+    $("oHelp").hidden = !d;
+    $("oOld").textContent = "“" + oldView() + "”";
+    $("oProof").textContent = p || "Type what it keeps showing you above, or leave it. You know the list.";
+    $("oView").textContent = d ? "—" : "“" + view() + "”";
+    var o = $("oSpot"); o.textContent = "";
+    if (!d) t.s.forEach(function (x) { var l = document.createElement("li"); l.textContent = x; o.appendChild(l); });
+    $("oMove").textContent = d ? "Call or text 988, or tell someone you trust today." : t.m;
+    $("oLabel").textContent = st.touched ? "Your card" : "The example: mine. Tap yours above.";
+    var total = 0;
+    Array.prototype.forEach.call($("tally").children, function (b, n) {
+      total += st.tally[n];
+      b.innerHTML = ""; var c = document.createElement("b"); c.textContent = st.tally[n];
+      b.appendChild(c); b.appendChild(document.createTextNode("Day " + (n + 1)));
+    });
+    $("nSpot").textContent = total;
+    $("oAsk").textContent = promptText();
+  }
+  function refresh() {
+    Array.prototype.forEach.call($("stories").children, function (b, n) { b.setAttribute("aria-pressed", n === st.pick ? "true" : "false"); });
+    draw(); save();
+  }
+  function save() {
+    try {
+      // sessionStorage, NOT localStorage: same promise as every tool on the site.
+      sessionStorage.setItem(KEY, JSON.stringify({ st: st, o: $("ownStory").value, p: $("proofText").value, v: $("viewText").value }));
+    } catch (e) {}
+  }
+  function load() {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (!d || !d.st || typeof d.st.pick !== "number" || d.st.pick < 0 || d.st.pick >= STORIES.length) return;
+    st.pick = d.st.pick; st.touched = !!d.st.touched;
+    if (Array.isArray(d.st.tally) && d.st.tally.length === 7) st.tally = d.st.tally.map(function (n) { n = parseInt(n, 10); return n > 0 ? n : 0; });
+    $("ownStory").value = d.o || ""; $("proofText").value = d.p || ""; $("viewText").value = d.v || "";
+  }
+  $("ownStory").addEventListener("input", function () {
+    st.touched = true; if ($("ownStory").value.trim()) st.pick = STORIES.length - 1; refresh();
+  });
+  ["proofText", "viewText"].forEach(function (id) {
+    $(id).addEventListener("input", function () { st.touched = true; draw(); save(); });
+  });
+  $("printBtn").addEventListener("click", function () { window.print(); });
+  function copyText(text, okMsg) {
+    function fallback() {
+      var t = document.createElement("textarea"); t.value = text;
+      t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { said.textContent = okMsg; },
+        function () { fallback(); said.textContent = okMsg; });
+    } else { fallback(); said.textContent = okMsg; }
+  }
+  $("copyBtn").addEventListener("click", function () { copyText(promptText(), "Copied. Paste it into your AI and pick your view."); });
+  $("resetBtn").addEventListener("click", function () {
+    st = { pick: EX.pick, touched: false, tally: [0, 0, 0, 0, 0, 0, 0] };
+    $("ownStory").value = ""; $("proofText").value = ""; $("viewText").value = "";
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    refresh(); said.textContent = "Cleared. Back to the example."; window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  load(); refresh();
+  window.__pickView = { promptText: promptText, STORIES: STORIES, DANGER: DANGER };   // for the engine check
+})();
+</script>
+</body>
+</html>

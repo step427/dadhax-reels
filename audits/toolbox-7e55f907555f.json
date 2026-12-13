@@ -1,0 +1,21 @@
+{
+ "page": "toolbox.html",
+ "sha": "7e55f907555f",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8.1 phone screens of scroll.",
+  "DENSE: 1074 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1074,
+  "pageHeightPx": 6617,
+  "screens": 8.1,
+  "longestBlockWords": 0,
+  "links": 30
+ },
+ "fills": {},
+ "audited": "2026-12-13T13:44:37+00:00"
+}

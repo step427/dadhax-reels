@@ -1,0 +1,21 @@
+{
+ "page": "if-then-card.html",
+ "sha": "475729c4a90a",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.6 phone screens of scroll.",
+  "DENSE: 976 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 976,
+  "pageHeightPx": 5362,
+  "screens": 6.6,
+  "longestBlockWords": 0,
+  "links": 13
+ },
+ "fills": {},
+ "audited": "2026-12-13T13:44:52+00:00"
+}
