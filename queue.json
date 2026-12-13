@@ -6724,6 +6724,22 @@
       "posted_at": "2026-12-13T01:37:21-06:00",
       "src_commit": "afcaa058ce9d2231bbff63422139a9dcdad82bba",
       "fb_page_video_id": "1609419971227692"
+    },
+    {
+      "file": "ig-yt-glueup.mp4",
+      "title": "12 pc glue up: the bench vise setup",
+      "status": "pending",
+      "earliest": "2026-12-13",
+      "caption": "Hey Dad,\n\n12 pc glue up. This is the setup, before the glue goes on.\n\n1. 2x4 used as a caul. Screwed to 2 scraps. Front and back ends.\n2. Sink a screw into some scrap to hold the caul down once snugged up with the bench vise.\n3. Clamps hold the scrap stop piece in place.\n4. Painters tape and paper keep my bench neat. Minimize glue clean up.\n5. Load the boards.\n\nPick your view: short on clamps, or long on scraps.\n\nFollow for more shop hacks that skip the store run.\n\nFree tools: nicksdadhax.com\n\nThanks, Dad. I love you, Dad.",
+      "arc_slot": "Mon 12/14 1p",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-13",
+      "topic_class": "utility",
+      "source_raw": "yt:zd9M0sJ6aY0"
     }
   ]
 }
