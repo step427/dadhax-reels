@@ -213,6 +213,9 @@ def cut_rules(joined):
     L += ["", "**Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). "
           "The duration lever above is % watched; for utility, watch seconds grow with length. "
           "Rules: Rook `_Skills/reel-loop.md` §3a."]
+    # 2026-12-10: length alone never cuts a complete beat
+    L += ["", "**Beats before seconds** (Nick, 2026-12-10). Length is an OUTPUT. Cut filler first. "
+          "Then every beat left must be one of: hook, a step/point, proof, payoff, CTA. If it is, it stays, even past the ceiling; Sam names each over-ceiling beat in the verdict. Still over 60s with every beat earning its place = split into Part 1/Part 2 or long-form, never a silent trim."]
     L += ["", f"_LEVER = at least {FLAT} pts between two buckets that each have {THIN}+ posts. "
           "Thin buckets are shown so you can see them coming, never acted on._", ""]
     RULES.write_text(chr(10).join(L), encoding="utf-8")

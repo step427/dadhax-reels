@@ -14,4 +14,6 @@ _Written by `publisher/craft_report.py` on **2026-10-29** from **251** posted re
 
 **Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). The duration lever above is % watched; for utility, watch seconds grow with length. Rules: Rook `_Skills/reel-loop.md` §3a.
 
+**Beats before seconds** (Nick, 2026-12-10). Length is an OUTPUT. Cut filler first. Then every beat left must be one of: hook, a step/point, proof, payoff, CTA. If it is, it stays, even past the ceiling; Sam names each over-ceiling beat in the verdict. Still over 60s with every beat earning its place = split into Part 1/Part 2 or long-form, never a silent trim.
+
 _LEVER = at least 5 pts between two buckets that each have 10+ posts. Thin buckets are shown so you can see them coming, never acted on._
