@@ -4,18 +4,21 @@
  "verdict": "PASS WITH WARNINGS",
  "fail": [],
  "warn": [
-  "LONG: 6.6 phone screens of scroll.",
-  "DENSE: 1016 words. A free sheet nobody finishes is the same as no sheet."
+  "LONG: 6.7 phone screens of scroll.",
+  "DENSE: 1011 words. A free sheet nobody finishes is the same as no sheet."
  ],
  "stats": {
   "viewport": "375x812",
   "charsPerLine": 35,
-  "words": 1016,
-  "pageHeightPx": 5394,
-  "screens": 6.6,
+  "words": 1011,
+  "pageHeightPx": 5402,
+  "screens": 6.7,
   "longestBlockWords": 29,
   "links": 10
  },
- "fills": {},
- "audited": "2026-12-13T13:44:41+00:00"
+ "fills": {
+  "newPrice": "60",
+  "symptomText": "smoking in red oak"
+ },
+ "audited": "2026-12-13T13:45:32+00:00"
 }
