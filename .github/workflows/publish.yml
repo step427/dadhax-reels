@@ -21,8 +21,20 @@ on:
   schedule:
     - cron: "7 14 * * *"
     - cron: "23 18 * * *"
+    # Hourly from mid-afternoon to late evening Central (Nick's go, 2026-12-14).
+    # Both short days since 11/27 (12/10, 12/11) had no run after 5pm Central:
+    # GitHub dropped the one 9:41pm safety net and nothing else was left to make
+    # the day up. On standard time the 23:11 run also lands at 5:11pm, BEFORE the
+    # 6pm slot opens, so the third reel waited for that single late run.
+    # Extra runs are free: the script only posts what the day is owed (3/day cap).
+    - cron: "19 21 * * *"
+    - cron: "27 22 * * *"
     - cron: "11 23 * * *"
+    - cron: "17 0 * * *"
+    - cron: "29 1 * * *"
+    - cron: "37 2 * * *"
     - cron: "41 3 * * *"
+    - cron: "47 4 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
