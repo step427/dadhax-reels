@@ -14,6 +14,6 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 | 2 | 10 | `ig-diy-drillpencil.mp4` | 2026-12-08 | `PXL_20261019_164618281.mp4` | You don't need the drill attachment to sharpen a pencil with a drill. Mine has failed me m |
 | 3 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
 | 4 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
-| 5 | 21 | `ig-diy-noodles.mp4` | 2026-08-16 | `n/a` | Thirty seconds with a bread knife and the canoe rides scratch-free. |
+| 5 | 26 | `ig-0817-pencil.mp4` | 2026-08-21 | `20260816_105629.mp4` | You can measure perfectly and still be off, and it isn't the tape's fault. |
 
-_Updated 2026-12-11 01:04 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-13 22:59 Central. Bar: 5+ likes; recent = last 14 days._
