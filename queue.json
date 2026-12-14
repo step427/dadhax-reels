@@ -6744,6 +6744,28 @@
       "posted_at": "2026-12-13T12:25:32-06:00",
       "src_commit": "0b781153510014442f3514ff860be291c9a23b33",
       "fb_page_video_id": "1724225235996198"
+    },
+    {
+      "file": "ig-yt-snowday.mp4",
+      "title": "REPOST: Can a little electric blower handle a real snow day?",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nYou're wondering if a little electric single-stage can keep up on a real snow day.\n\nThis is mine, the DeWalt DCSNP2142Y2. If you get about 4 inches, then two 12Ah batteries did 3 driveways for me.\n\nYes, I went down at the end of the drive. Ope.\n\nMy take: not too shabby for a little electric blower I can put on a shelf off-season, with no maintenance. Only complaint so far: I wish the chute angle wasn't manual.\n\nFollow so you've got the next one when you need it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: step427.github.io/dadhax-reels",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-yt-snowday.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/2364ec6da111dd54d574345bc05b61fb0b1ae88d/ig-yt-snowday.mp4",
+      "cover_ms": null,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "entertainment",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-11-10",
+      "_note": "Auto-repost: queue was empty. Parent had 11 likes and its family had rested 30+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/Dg6-hGKJDbk/",
+      "posted_at": "2026-12-14T02:02:13-06:00",
+      "fb_page_video_id": "1886671772531982"
     }
   ]
 }
