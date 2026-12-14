@@ -42,7 +42,8 @@ OFF_SWITCH = HERE / "NO_REPOSTS"
 RAW = "https://raw.githubusercontent.com/step427/dadhax-reels/{sha}/{file}"
 
 MIN_LIKES = 5        # "proven" = cleared 5 likes. 58 of 292 posts as of 11/28.
-REST_DAYS = 30       # a reel's whole family (original + recuts + reposts) rests this long
+REST_DAYS = 14       # a reel's whole family (original + recuts + reposts) rests this long.
+                     # 30 -> 14 on Nick's go, 2026-12-14: 26 eligible families instead of 17, no short day
 RECENT_DAYS = 14     # Nick: "the last week or two"
 MATCH_SECONDS = 300  # queue posted_at vs the API timestamp
 
@@ -116,10 +117,18 @@ def _rows(q):
 def bank(q, now):
     """Eligible reposts, best first. Each entry is (likes, original row)."""
     items, by_file, likes, last_post = _rows(q)
+    # A family with a recut waiting in the queue (pending or hold) sits out: the
+    # blade lesson posted 3x in 16 hours on 12/03-04 because the rest check only
+    # saw what had already posted. Nick's go 2026-12-14. A recut parked on hold
+    # forever blocks its family; drop the row to free it.
+    recut_waiting = {family(i, by_file) for i in items
+                     if i.get("status") != "posted" and i.get("recut_of")}
     out = []
     for i in items:
         if i.get("status") != "posted" or i.get("repost_of"):
             continue                       # originals only; a repost is never a source
+        if family(i, by_file) in recut_waiting:
+            continue
         if not i.get("src_commit"):
             continue                       # no recoverable video
         if i.get("no_repost") or i.get("collaborators"):
