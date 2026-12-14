@@ -124,8 +124,11 @@ def creds():
 # tops the day up, but it got there by posting two reels two minutes apart --
 # worse for reach than the slot it was covering for.
 _RETRY_STATUS = (500, 502, 503, 504)
-_RETRIES = 4
-_BACKOFF = 5  # seconds, doubling: 5, 10, 20
+# 12/13: Meta answered /media with 500 (code 2, is_transient) four times across
+# ~35 seconds, the budget ran out and the day's third reel was lost. Their outage
+# ran longer than a minute, so the budget now reaches ~5 minutes. Nick's go 12/14.
+_RETRIES = 7
+_BACKOFF = 5  # seconds, doubling: 5, 10, 20, 40, 80, 160
 
 
 def _scrub(body):

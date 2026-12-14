@@ -22,11 +22,15 @@ on:
     - cron: "7 14 * * *"
     - cron: "23 18 * * *"
     # Hourly from mid-afternoon to late evening Central (Nick's go, 2026-12-14).
-    # Both short days since 11/27 (12/10, 12/11) had no run after 5pm Central:
-    # GitHub dropped the one 9:41pm safety net and nothing else was left to make
-    # the day up. On standard time the 23:11 run also lands at 5:11pm, BEFORE the
-    # 6pm slot opens, so the third reel waited for that single late run.
+    # Why, from the run history (api.github.com .../publish.yml/runs, read 12/14):
+    # the scheduled runs DO fire, about four a day, but GitHub starts them 2-8
+    # hours late. On 12/10 and 12/11 the runs landed 1:41a / 5:15a / 12:53p and
+    # 1:04a / 3:16a / 6:00a / 2:03p Central: nothing between ~2pm and midnight,
+    # so the two evening crons ran after midnight and counted for the NEXT day.
+    # Both days posted 2 of 3. More crons across the afternoon and evening give
+    # a late-starting scheduler more chances to land one before midnight.
     # Extra runs are free: the script only posts what the day is owed (3/day cap).
+    # Wrong if: a day still shows no run between 2pm and midnight Central.
     - cron: "19 21 * * *"
     - cron: "27 22 * * *"
     - cron: "11 23 * * *"
