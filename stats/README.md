@@ -36,7 +36,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | 20:00 | 37 | 0.0 | 1.8 | 16 |
 | 21:00 | 7 | 2.0 | 3.0 | 14 |
 | 22:00 | 3 | 6.0 | 5.7 | 7 |
-| 23:00 | 4 | 3.5 | 4.5 | 11 |
+| 23:00 | 4 | 4.0 | 4.8 | 11 |
 
 ### By weekday
 
@@ -101,7 +101,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | fresh @ 19:00 | 6 | 1.0 | 2.7 | 9 |
 | fresh @ 20:00 | 32 | 0.0 | 1.7 | 16 |
 | fresh @ 21:00 | 3 | 2.0 | 5.3 | 14 |
-| fresh @ 23:00 | 2 | 0.0 | 0.0 | 0 |
+| fresh @ 23:00 | 2 | 0.5 | 0.5 | 1 |
 
 An empty cell is not a zero — it is an experiment nobody has run yet.
 
@@ -134,7 +134,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 20:00 | 67 | 0.0 | 1.3 | 16 |
 | 21:00 | 29 | 0.0 | 2.5 | 33 |
 | 22:00 | 22 | 1.0 | 3.3 | 42 |
-| 23:00 | 16 | 2.0 | 4.7 | 35 |
+| 23:00 | 16 | 2.0 | 4.8 | 35 |
 
 | Day | Posts | Median | Mean | Best |
 |---|---|---|---|---|
