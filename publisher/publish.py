@@ -384,6 +384,25 @@ def claim_next(q, prefer_old):
     return pending[0] if pending else None
 
 
+# BUILD-QUEUE #129, OFF until Nick says yes. A row on "hold" never came back by itself,
+# so finished reels sat parked while the repost bank carried the day. With this True, an
+# empty queue releases ONE held row whose own "release" date has arrived. Opt-in per row
+# on purpose: most holds mean "never post" (a takedown request, a superseded cut), so a
+# hold without a "release" date stays held forever, whatever `earliest` says.
+AUTO_RELEASE_HOLDS = False
+
+
+def release_hold(q, today):
+    """Flip the earliest due hold to pending and return it, or None. `today` is YYYY-MM-DD."""
+    due = [i for i in q["items"] if i.get("status") == "hold"
+           and str(i.get("release") or "9999") <= today]
+    if not due:
+        return None
+    item = min(due, key=lambda i: i["release"])
+    item["status"] = "pending"
+    return item
+
+
 def publish_ig(item, url, tok, ig, dry_run):
     params = {"media_type": "REELS", "video_url": url,
               "caption": item["caption"], "access_token": tok}
@@ -644,6 +663,10 @@ def main():
         # `done + n` is this post's index in the DAY, not in the run, so a
         # catch-up run that fires all three still lands fresh / repost / fresh.
         item = claim_next(q, wants_old(done + n, olds_today))
+        if not item and AUTO_RELEASE_HOLDS:
+            item = release_hold(q, today)
+            if item:
+                log(f"QUEUE EMPTY - released hold {item['file']} (release {item['release']})")
         if not item:
             # Nick 11/28: an empty queue reposts a proven winner, it never goes dark
             item = fallback.pick(q, now)

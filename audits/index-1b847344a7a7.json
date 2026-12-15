@@ -1,0 +1,13 @@
+{
+ "page": "index.html",
+ "sha": "1b847344a7a7",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "redirect": "https://higherwellhealth.com/",
+  "http": 200
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:40:59+00:00"
+}

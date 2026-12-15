@@ -1,0 +1,27 @@
+name: Retry a failed Pages build
+
+# BUILD-QUEUE #131 (2026-12-15). GitHub's own Pages deploy fails now and then
+# ("No artifacts named github-pages", 11/10 x3, 12/13 x1) with nothing wrong on our
+# side, and a merged page stays 404 until someone pushes again. This re-runs the
+# failed build, at most twice. "cancelled" is ignored: a newer push replaced it.
+on:
+  workflow_run:
+    workflows: ["pages build and deployment", "pages-build-deployment"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  retry:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-run the failed jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          REPO: ${{ github.repository }}
+        run: |
+          sleep 60
+          gh api -X POST "repos/$REPO/actions/runs/$RUN_ID/rerun-failed-jobs"

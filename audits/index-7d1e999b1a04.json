@@ -1,0 +1,17 @@
+{
+ "page": "index.html",
+ "sha": "7d1e999b1a04",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "words": 404,
+  "pageHeightPx": 3862,
+  "screens": 4.8,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:41:03+00:00"
+}

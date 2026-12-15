@@ -1,0 +1,17 @@
+{
+ "page": "404.html",
+ "sha": "1360970ddb47",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "words": 9,
+  "pageHeightPx": 149,
+  "screens": 0.2,
+  "longestBlockWords": 0,
+  "links": 1
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:40:10+00:00"
+}

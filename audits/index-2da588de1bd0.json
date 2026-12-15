@@ -1,0 +1,13 @@
+{
+ "page": "index.html",
+ "sha": "2da588de1bd0",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "redirect": "https://nicksdadhax-demos.client-demos.workers.dev/everwell/",
+  "http": 401
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:40:59+00:00"
+}

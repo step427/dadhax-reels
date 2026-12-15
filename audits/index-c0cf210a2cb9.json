@@ -1,0 +1,13 @@
+{
+ "page": "index.html",
+ "sha": "c0cf210a2cb9",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "redirect": "https://nicksdadhax-demos.client-demos.workers.dev/caring-pathways/",
+  "http": 401
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:40:58+00:00"
+}

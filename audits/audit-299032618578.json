@@ -1,0 +1,20 @@
+{
+ "page": "audit.html",
+ "sha": "299032618578",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 5.7 phone screens of scroll.",
+  "TAP TARGET: <a.> only 19px tall (want 44)."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "words": 432,
+  "pageHeightPx": 4647,
+  "screens": 5.7,
+  "longestBlockWords": 0,
+  "links": 8
+ },
+ "fills": {},
+ "audited": "2026-12-15T17:40:13+00:00"
+}
