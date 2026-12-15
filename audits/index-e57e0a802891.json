@@ -1,0 +1,19 @@
+{
+ "page": "index.html",
+ "sha": "e57e0a802891",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8.2 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "words": 550,
+  "pageHeightPx": 6692,
+  "screens": 8.2,
+  "longestBlockWords": 7,
+  "links": 6
+ },
+ "fills": {},
+ "audited": "2026-12-15T22:41:14+00:00"
+}

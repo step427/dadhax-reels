@@ -64,6 +64,7 @@
   summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
   summary::after { content: "+"; font-family: var(--mono); color: var(--graphite); }
   details[open] summary::after { content: "-"; }
+  details.more { margin-top: 1rem; border-top: 1px solid var(--hair); }
   details p { color: var(--soft); max-width: 44rem; }
   .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 2.2rem; max-width: 720px; }
   .door { text-align: left; background: var(--panel); border: 1px solid var(--hair); border-radius: 10px; padding: 1.2rem 1.2rem 1.3rem; color: var(--bone); font: inherit; cursor: pointer; transition: border-color .2s, background .2s; }
@@ -207,11 +208,13 @@
       <div>
         <p class="tag">Why me</p>
         <h2>I'm a home care physical therapist who invests in real estate. Time is the thing I never have.</h2>
-        <p class="lead">I was inconsistent with posting. Not lazy. Nobody wants to be glued to their phone, the guy who whips it out instead of being present.</p>
+        <details class="more"><summary>I was inconsistent with posting. Not lazy.</summary>
+        <p class="lead">Nobody wants to be glued to their phone, the guy who whips it out instead of being present.</p>
         <p class="lead">So I built a posting machine that does it for me, and it still grows.</p>
         <p class="quote">"Anytime I get an idea, one to two minutes, I drop it in a shared folder. My AI edits, posts and tags. It kept posting while I was completely off grid."</p>
         <p class="lead">Why me: 12 months in a founder coaching program built on the book <i>Buy Back Your Time</i>, learning these systems, then running them in my own businesses. I treat patients and I hire contractors, so I build what I'd want from both sides of the counter.</p>
         <p class="lead"><b>The point isn't more work.</b> It's the hours back for the roles nobody can hire out: the parent at the game, the spouse at dinner, the neighbor who shows up.</p>
+        </details>
         <div class="guard" style="margin-top:1.4rem">
           <p class="tag">No gatekeeping</p>
           <p style="margin-top:.5rem">Want my posting machine, prompt and all? DM me <b>MACHINE</b> on Instagram and I'll send it right over. You don't even need to talk to me.</p>
