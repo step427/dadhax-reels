@@ -6864,7 +6864,7 @@
         "entertainment",
         "idea"
       ],
-      "status": "pending",
+      "status": "hold",
       "earliest": "2026-12-15",
       "topic_class": "talk",
       "sam_verdict": "POST 2026-12-15",
@@ -6873,7 +6873,8 @@
       "recut_of": "ig-1212-psp.mp4",
       "variant_of_note": "2026-12-14 Nick: cite the book/quote on screen + in caption; question hook",
       "arc_slot": "v2 pair test (reel-loop 8b) vs ig-1212-psp.mp4; ARC-2026-12-13 talk; never same day as the other book v2",
-      "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14)."
+      "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14).",
+      "_note": "2026-12-15: held so it never posts the same day as cmf2 (same raw + book). Release to pending once fresh cuts sit ahead of it."
     }
   ]
 }
