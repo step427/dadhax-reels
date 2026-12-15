@@ -1,0 +1,43 @@
+name: Ship gate (after push)
+
+# BUILD-QUEUE #42 (2026-12-15). The local hooks only see merges, so a page edited
+# straight on main (web edit, PR merge, direct commit) reached the site with no
+# audit record: cabinet-run.html, e2949d2, 9/19. This runs the same gate on every
+# push to main that touches a page. It runs AFTER the push, so it cannot stop the
+# page going live; it fails loudly so the gap is seen the same day. Making it a
+# required check is a branch-protection setting (Nick's click).
+on:
+  push:
+    branches: [main]
+    paths: ["**.html"]
+
+# NEVER add pull_request_target here. This repo is public.
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none        # the repo carries GBs of mp4s; fetch page blobs only
+          sparse-checkout: |
+            /*.html
+            /*/*.html
+            /audits/
+            /.github/
+          sparse-checkout-cone-mode: false
+      - name: Gate the pages this push changed
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$BEFORE"
+          git cat-file -e "$base^{commit}" 2>/dev/null || base="HEAD~1"
+          # board refreshes rewrite queue-*.html and log.html daily; they are exempt by design
+          pages=$(git diff --name-only --diff-filter=d "$base" HEAD -- '*.html' \
+                  | grep -v -E '(^|/)(log|queue-[^/]*)\.html$' || true)
+          if [ -z "$pages" ]; then echo "no gated pages in this push"; exit 0; fi
+          echo "$pages"
+          python .github/ship_gate.py --repo . --audits audits $pages

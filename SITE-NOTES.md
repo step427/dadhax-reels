@@ -924,3 +924,9 @@ Checklist lives in `~/.claude/skills/service-site/LEGAL-SECURITY.md`. nicksdadha
 - **Gap 3, before kits sell:** terms + refund line at checkout. Cleat/build plans need a safety line (studs, rated loads, own risk).
 - Watch: houses.html "I buy houses". Fine as a principal buyer; get an attorney read before any assignment-model ads (Minn. Stat. 82.55).
 - Security: GitHub Pages can't set headers. Registrar/Cloudflare/GitHub need 2FA on (Nick to confirm).
+
+**Audit fills, back-filled 2026-12-15 (BUILD-QUEUE #45; radios/checkboxes take `id=1` since audit_headless learned `.checked` the same day):**
+- Tool 09 `cabinet-run.html`: `--fill wall=93.75 ceil=108 filler=1.875 wleft=34.1875 wwidth=25.3125 whead=83.5 wsill=59 callName=Sam` (expanded: PASS WITH WARNINGS, 8.1 screens).
+- `decision-forcer.html`: `--fill rev-yes=1 info-no=1 days=90 times=3` (expanded: PASS WITH WARNINGS, 7.4 screens).
+- `stop-block.html`: `--fill "cut=phone at the dinner table" "cost=twenty minutes and a short temper" "when=6:15pm, kitchen" t1=1 "blockdesc=the phone lives on the mudroom charger from 6 to 8" installday=Monday s1=1 s2=1 s3=1 s4=1 callName=Sam` (expanded: PASS WITH WARNINGS, 8 screens).
+None FAILs expanded, so no live defect; all three carry the LONG/DENSE warnings.

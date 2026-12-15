@@ -4,17 +4,27 @@
  "verdict": "PASS WITH WARNINGS",
  "fail": [],
  "warn": [
-  "LONG: 6.5 phone screens of scroll."
+  "LONG: 8.1 phone screens of scroll.",
+  "DENSE: 1170 words. A free sheet nobody finishes is the same as no sheet."
  ],
  "stats": {
   "viewport": "375x812",
   "charsPerLine": 35,
-  "words": 869,
-  "pageHeightPx": 5273,
-  "screens": 6.5,
-  "longestBlockWords": 0,
+  "words": 1170,
+  "pageHeightPx": 6557,
+  "screens": 8.1,
+  "longestBlockWords": 11,
   "links": 9
  },
- "fills": {},
- "audited": "2026-12-06T13:48:35+00:00"
+ "fills": {
+  "wall": "93.75",
+  "ceil": "108",
+  "filler": "1.875",
+  "wleft": "34.1875",
+  "wwidth": "25.3125",
+  "whead": "83.5",
+  "wsill": "59",
+  "callName": "Sam"
+ },
+ "audited": "2026-12-15T14:17:29+00:00"
 }
