@@ -649,7 +649,6 @@ def main():
             item = fallback.pick(q, now)
             if item:
                 q["items"].append(item)
-                reposted.append(item["repost_of"])
                 log(f"QUEUE EMPTY - reposting proven winner {item['repost_of']}")
         if not item:
             log("QUEUE EMPTY - nothing left to post, and no rested winner to "
@@ -672,6 +671,9 @@ def main():
             # way, so stop rather than burn the queue against a broken pipe.
             failed = True
             break
+        if item.get("repost_of"):
+            # 12/13 run said "Posted again" for a repost IG refused: count it only once it is live
+            reposted.append(item["repost_of"])
 
     prune(q)
     fallback.write_recut(q, now)
