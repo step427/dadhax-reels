@@ -29,6 +29,7 @@ Off switch: create an empty file `publisher/NO_REPOSTS` and push. The publisher
 then goes back to failing red on an empty queue.
 """
 import json
+import re
 import statistics
 import sys
 from datetime import datetime, timedelta
@@ -99,6 +100,22 @@ def family(item, by_file):
         item = by_file[parent]
 
 
+def title_family(item):
+    """Title key that groups separate source cuts of one lesson.
+
+    family() follows repost_of/recut_of chains, so two different cuts of the
+    same lesson (a 10/05 cut and a 10/06 "(10 numbered steps)" cut) were two
+    families and reposted 3 days apart (12/08, 12/11). Key = title, lowercased,
+    minus a "REPOST:" prefix and any "(...)" note. Same rule as the reel-find
+    cooldown. Never raises: an odd title just means no key.
+    """
+    try:
+        k = re.sub(r"\(.*?\)|^repost:\s*", "", str(item.get("title") or "").lower())
+        return k.strip(" .?!") or None
+    except Exception:
+        return None
+
+
 def _rows(q):
     items = q["items"]
     by_file = {}
@@ -140,9 +157,36 @@ def bank(q, now):
         if rested < timedelta(days=REST_DAYS):
             continue
         out.append((n, i))
+    out = _rest_by_title(out, items, now)
     # utility first (it medians 7x talk on this account), then likes
     out.sort(key=lambda x: (x[1].get("topic_class") != "utility", -x[0]))
     return out
+
+
+def _rest_by_title(out, items, now):
+    """Drop picks whose title family posted inside REST_DAYS (any chain).
+
+    Fails open: any error, or nothing left after the filter, returns `out`
+    unchanged (today's behaviour) so a slot that would have posted still posts.
+    """
+    try:
+        last = {}
+        for i in items:
+            k = title_family(i)
+            if k and i.get("status") == "posted" and i.get("posted_at"):
+                t = _ts(i["posted_at"])
+                last[k] = max(last.get(k, t), t)
+        kept = [(n, i) for n, i in out
+                if not (title_family(i) in last
+                        and now - last[title_family(i)] < timedelta(days=REST_DAYS))]
+    except Exception as e:
+        print(f"fallback: title-family rest skipped ({e!r})", file=sys.stderr)
+        return out
+    if out and not kept:
+        print("fallback: every rested winner repeats a title family posted inside "
+              f"{REST_DAYS}d; reposting anyway (old rule)", file=sys.stderr)
+        return out
+    return kept
 
 
 def gate_fields(src, by_file=None):
