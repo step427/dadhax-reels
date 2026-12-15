@@ -6786,6 +6786,28 @@
       "posted_at": "2026-12-14T13:59:58-06:00",
       "src_commit": "91cce89ad320bacc55bb1defbd5c98459131a636",
       "fb_page_video_id": "2713852839087537"
+    },
+    {
+      "file": "ig-diy-cleatwall.mp4",
+      "title": "REPOST: One 45° cut hangs 90% of my garage",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nA French cleat is one strip of wood ripped at 45 degrees. Half goes on the wall. The other half goes on the back of whatever you're hanging. They hook together, and you can pick it up and move it anywhere.\n\nAbout 90% of my garage hangs on one.\n\nThe cleat is the easy part. The cut list is where the Saturday goes: how many rails, how many 45s, how many sheets.\n\nThere's a free tool for that now. Before you buy a sheet, measure your wall once and type in the width. A 10-foot wall comes back as 9 rails, twelve 45° rips and 2 sheets, with every joint landing on a stud.\n\nIt's in my profile.\n\nThanks, Dad. I love you, Dad.\n\nhttps://step427.github.io/dadhax-reels/cleat-wall.html",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-cleatwall.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/e41ff2c62ba2ba3cdbb0e1565a50b27b76a8d1e6/ig-diy-cleatwall.mp4",
+      "cover_ms": 1000,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-09-29",
+      "_note": "Auto-repost: queue was empty. Parent had 173 likes and its family had rested 14+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/Dg96Pdivtrk/",
+      "posted_at": "2026-12-15T05:22:20-06:00",
+      "fb_page_video_id": "1480944430869874"
     }
   ]
 }
