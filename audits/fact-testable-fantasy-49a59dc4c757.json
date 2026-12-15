@@ -1,0 +1,27 @@
+{
+ "page": "fact-testable-fantasy.html",
+ "sha": "49a59dc4c757",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 676,
+  "pageHeightPx": 3845,
+  "screens": 4.7,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {
+  "seed": "I want my weekends back with the kids before they grow up",
+  "factChange": "move one shift to Friday",
+  "testAction": "call the manager tomorrow",
+  "testKill": "if no answer in two weeks",
+  "fant1": "fourteen thousand for the down payment",
+  "fant2": "a second rental by June",
+  "fant3": "coach the hockey team",
+  "callName": "Sam"
+ },
+ "audited": "2026-12-15T14:02:51+00:00"
+}

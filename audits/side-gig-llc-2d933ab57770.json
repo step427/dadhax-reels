@@ -1,0 +1,28 @@
+{
+ "page": "side-gig-llc.html",
+ "sha": "2d933ab57770",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7.1 phone screens of scroll.",
+  "DENSE: 972 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 972,
+  "pageHeightPx": 5800,
+  "screens": 7.1,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {
+  "asked": "fixing their decks",
+  "skill": "carpentry",
+  "people": "new homeowners in my town",
+  "hours": "3",
+  "fileday": "Monday",
+  "callName": "Sam"
+ },
+ "audited": "2026-12-15T14:02:57+00:00"
+}

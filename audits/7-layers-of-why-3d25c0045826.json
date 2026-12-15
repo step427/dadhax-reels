@@ -1,0 +1,21 @@
+{
+ "page": "7-layers-of-why.html",
+ "sha": "3d25c0045826",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 425,
+  "pageHeightPx": 2559,
+  "screens": 3.2,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {
+  "seed": "I want my weekends back with the kids before they grow up",
+  "floor": "I am tired of missing the small moments at home"
+ },
+ "audited": "2026-12-15T14:02:47+00:00"
+}

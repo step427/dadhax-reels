@@ -1,0 +1,22 @@
+{
+ "page": "start-with-ai.html",
+ "sha": "36a4f558aaba",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.3 phone screens of scroll.",
+  "DENSE: 987 words. A free sheet nobody finishes is the same as no sheet.",
+  "WALL OF TEXT: longest list item is 118 words. Cap around 45."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 987,
+  "pageHeightPx": 5123,
+  "screens": 6.3,
+  "longestBlockWords": 118,
+  "links": 10
+ },
+ "fills": {},
+ "audited": "2026-12-15T14:02:32+00:00"
+}

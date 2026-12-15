@@ -1,0 +1,23 @@
+{
+ "page": "outwit-the-devil.html",
+ "sha": "cbdf26c0b8c4",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 510,
+  "pageHeightPx": 2818,
+  "screens": 3.5,
+  "longestBlockWords": 35,
+  "links": 7
+ },
+ "fills": {
+  "ask": "why do I keep waiting for permission",
+  "myq": "what is the one call I keep putting off",
+  "myplan": "make the call by Friday noon",
+  "mycall": "Sam"
+ },
+ "audited": "2026-12-15T14:02:54+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "page": "houses.html",
+ "sha": "1bcb9c3680ff",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "words": 501,
+  "pageHeightPx": 2478,
+  "screens": 3.1,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-15T14:02:21+00:00"
+}
