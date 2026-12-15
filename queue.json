@@ -6846,7 +6846,7 @@
         "idea",
         "implementation"
       ],
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-15",
       "topic_class": "talk",
       "sam_verdict": "POST 2026-12-15",
@@ -6855,7 +6855,11 @@
       "recut_of": "ig-1212-cmf.mp4",
       "variant_of_note": "2026-12-14 Nick: cite the book/quote on screen + in caption; question hook",
       "arc_slot": "v2 pair test (reel-loop 8b) vs ig-1212-cmf.mp4; ARC-2026-12-13 talk; never same day as the other book v2",
-      "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14)."
+      "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14).",
+      "permalink": "https://www.instagram.com/reel/Dg_Pf8bShWX/",
+      "posted_at": "2026-12-15T17:47:27-06:00",
+      "src_commit": "6c586e28b2ca43574918d83e7a5b93f01af34183",
+      "fb_page_video_id": "1595364495972650"
     },
     {
       "file": "ig-1214-psp2.mp4",
