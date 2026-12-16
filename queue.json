@@ -6962,6 +6962,28 @@
       "arc_slot": "12/21 (arc for 12/21+ not written yet; Sam: give it a named slot when the arc is written)",
       "hypothesis": "Real usage-page proof card + a 14.7s cut (under-20s talk bucket) holds above the 30% talk median.",
       "_note": "Card = crop of his usage page from screen-20261215-160031 (no thread shown). Date chip on screen during \"tonight\". No AI imagery."
+    },
+    {
+      "file": "ig-1215-clt.mp4",
+      "title": "Why don't I need a shed?",
+      "caption": "Hey Dad,\n\n90% of my garage is hanging on a French cleat, and this helps me avoid the need for a shed.\n\nThis is a French cleat: a 45-degree angle that can hang on the wall, like so, and you can just pick it up and move it anywhere.\n\nTry this: rip one board at 45 degrees and hang one shelf on it.\n\nFollow if you'd rather hang it than buy a shed.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "source_raw": "20260907_120012.mp4",
+      "status": "pending",
+      "earliest": "2026-12-19",
+      "topic_class": "utility",
+      "sam_verdict": "POST 2026-12-15",
+      "cover_ms": 500,
+      "kind": "old",
+      "recut_of": "ig-1114-cleat.mp4",
+      "compare_with": "ig-1114-cleat.mp4",
+      "variant_of_note": "Winner re-cut (EDIT-PLAYBOOK): proof-first open, shed hook",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "arc_slot": "12/19 shop-catalog slot",
+      "hypothesis": "A proof-first open (shelf lifted off the cleat on frame one) + shed-pain hook beats the 11/14 talky open on hold rate."
     }
   ]
 }
