@@ -6922,6 +6922,26 @@
         "implementation"
       ],
       "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day"
+    },
+    {
+      "file": "ig-1215-fel.mp4",
+      "title": "How does the future feel?",
+      "caption": "Hey Dad,\n\nI was asked today how it feels when I think about the future.\n\nThe initial feeling for me is tension and worry. It feels like anxiety. I think that's how we're wired as humans, to prioritize the negative.\n\nWhen I feel present, I feel tingles down my spine. Having that presence is a good feeling.\n\nGive it a try for yourself. Notice the feeling in your body. How does it feel for (insert your name) to think about the future? Just notice what happens.\n\nPick your view, or it picks you.\n\nFollow if you'd rather feel it than dread it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "source_raw": "PXL_20261214_170355374.mp4",
+      "status": "pending",
+      "earliest": "2026-12-18",
+      "topic_class": "talk",
+      "sam_verdict": "POST 2026-12-15",
+      "cover_ms": 500,
+      "kind": "new",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "arc_slot": "ARC-2026-12-13 Fri 12/18 1p 'the story I caught myself running'",
+      "hypothesis": "A 10-second body check (insert your name) gives a talk reel an implementation beat, lifting saves over idea-only talk.",
+      "_note": "Sam r1 FIX (69s, two questions) re-cut to 47.9s future-only; r2 POST. Sam flag for Nick: hands off the wheel while driving at 2s/8s/28s."
     }
   ]
 }
