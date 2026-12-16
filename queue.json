@@ -6883,6 +6883,45 @@
       "arc_slot": "v2 pair test (reel-loop 8b) vs ig-1212-psp.mp4; ARC-2026-12-13 talk; never same day as the other book v2",
       "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14).",
       "_note": "2026-12-15: was held off cmf2 day; released 12/15 eve for 12/16 (cmf2 posted 12/15)."
+    },
+    {
+      "file": "ig-1215-stw.mp4",
+      "title": "What do you actually own?",
+      "caption": "Hey Dad,\n\nI am nothing but a steward in this life of the dollars that come to me, of the value that comes to me.\n\nThis life is temporary. We're only here at best somewhere between 80 and 90 years for most of us.\n\nAs value comes to you, just like water in the hands: observe it, appreciate it, let it move on.\n\nIf we can redirect it and put it to use in ways that are meaningful to us and the people around us, that's where it's really at.\n\nI believe wholeheartedly that empowering others is my life's purpose.\n\nTry this: pick one dollar, hour or skill that came to you lately and pass it to someone who needs it.\n\nPick your view, or it picks you.\n\nFollow if you'd rather pass it on than hold it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "source_raw": "PXL_20261214_144847194.mp4",
+      "earliest": "2026-12-16",
+      "sam_verdict": "POST 2026-12-15",
+      "hypothesis": "Stewardship framing + 80-90 years card on screen holds a talk reel near the 30% talk median.",
+      "status": "pending",
+      "topic_class": "talk",
+      "cover_ms": 500,
+      "kind": "new",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day"
+    },
+    {
+      "file": "ig-1215-mon.mp4",
+      "title": "What did I do for $150 more a month?",
+      "caption": "Hey Dad,\n\n\"Money will come to me in new and unexpected ways, and I am ready and willing to receive.\"\n\nAn affirmation I started saying a little bit ago. This is from a book that I read recently: Make Money Easy, Lewis Howes (@lewishowes).\n\nToday I got a check from my lender about a surplus of funds, and my mortgage payment went down on my real estate investment. So I'm getting an extra $150 a month right now.\n\nDid I do literally anything about that? Nothing other than: money will come to me in new and unexpected ways.\n\nTry this: say it out loud, then write down anything unexpected that shows up.\n\nPick your view, or it picks you.\n\nFollow if you'd rather notice the money than chase it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "source_raw": "PXL_20261214_144847194.mp4",
+      "earliest": "2026-12-17",
+      "sam_verdict": "POST 2026-12-15",
+      "hypothesis": "Book cover pop-in (Make Money Easy) + a concrete $150/mo result lifts saves over a plain affirmation talk reel.",
+      "_note": "Sam r2 FIX (closer card missing last 2s) applied 12/15 eve: card re-burned 39.5-end.",
+      "status": "pending",
+      "topic_class": "talk",
+      "cover_ms": 500,
+      "kind": "new",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day"
     }
   ]
 }
