@@ -6892,7 +6892,7 @@
       "earliest": "2026-12-16",
       "sam_verdict": "POST 2026-12-15",
       "hypothesis": "Stewardship framing + 80-90 years card on screen holds a talk reel near the 30% talk median.",
-      "status": "pending",
+      "status": "posted",
       "topic_class": "talk",
       "cover_ms": 500,
       "kind": "new",
@@ -6901,7 +6901,11 @@
         "idea",
         "implementation"
       ],
-      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day"
+      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day",
+      "permalink": "https://www.instagram.com/reel/DhAA0rXPExj/",
+      "posted_at": "2026-12-16T00:58:46-06:00",
+      "src_commit": "f7f5a6abc8666efcee413f5d83a1eaff6462e6b1",
+      "fb_page_video_id": "1034091645802035"
     },
     {
       "file": "ig-1215-mon.mp4",
