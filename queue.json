@@ -6917,7 +6917,7 @@
       "sam_verdict": "POST 2026-12-15",
       "hypothesis": "Book cover pop-in (Make Money Easy) + a concrete $150/mo result lifts saves over a plain affirmation talk reel.",
       "_note": "Sam r2 FIX (closer card missing last 2s) applied 12/15 eve: card re-burned 39.5-end.",
-      "status": "pending",
+      "status": "posted",
       "topic_class": "talk",
       "cover_ms": 500,
       "kind": "new",
@@ -6926,7 +6926,11 @@
         "idea",
         "implementation"
       ],
-      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day"
+      "arc_slot": "ARC-2026-12-13 talk-repost slot; mon and stw never same day",
+      "permalink": "https://www.instagram.com/reel/DhB3_cNvvdV/",
+      "posted_at": "2026-12-16T18:20:05-06:00",
+      "src_commit": "63bc0e745661b6d09b23b85275482819cd234a4c",
+      "fb_page_video_id": "1580583957298131"
     },
     {
       "file": "ig-1215-fel.mp4",
