@@ -421,6 +421,14 @@ def publish_ig(item, url, tok, ig, dry_run):
     # A rejected tag must never cost the post: retry once untagged and say so.
     if item.get("user_tags"):
         params["user_tags"] = json.dumps([{"username": u} for u in item["user_tags"]])
+    # Instagram's "AI info" label (BUILD-QUEUE #198). Since 2026-12-02 a photoreal
+    # AI image/video posted WITHOUT it is cut from non-follower recommendations,
+    # and repeat misses pull the whole profile. Meta added `is_ai_generated` to
+    # container creation 2026-06-22, "applies to all versions" (Instagram Platform
+    # changelog). Opt-in per row: "ai_label": true. No untagged retry on purpose --
+    # posting an AI rung unlabeled is the exact penalty this exists to avoid.
+    if item.get("ai_label") is True:
+        params["is_ai_generated"] = "true"
     try:
         cid = call("POST", f"{ig}/media", params)["id"]
     except RuntimeError as e:
@@ -447,8 +455,12 @@ def publish_ig(item, url, tok, ig, dry_run):
 
     media_id = call("POST", f"{ig}/media_publish",
                     {"creation_id": cid, "access_token": tok}, retry=False)["id"]
-    return call("GET", media_id, {"fields": "permalink",
-                                  "access_token": tok}).get("permalink", media_id)
+    fields = "permalink,is_ai_generated" if "is_ai_generated" in params else "permalink"
+    got = call("GET", media_id, {"fields": fields, "access_token": tok})
+    if "is_ai_generated" in params and got.get("is_ai_generated") is not True:
+        log(f"AI LABEL NOT CONFIRMED on {item['file']} ({media_id}): "
+            f"read back {got.get('is_ai_generated')!r} -- set it by hand in the app")
+    return got.get("permalink", media_id)
 
 
 def publish_fb(local_path, caption, tok):

@@ -17,6 +17,9 @@ and the publisher is that point -- it runs on GitHub with no session.
                   date its parent first posted. A repost is the same frames that
                   already went out, so the honest record is "already shipped",
                   never a Sam POST nobody gave. BUILD-QUEUE #170, 2026-12-08)
+    ai_label      OPTIONAL. true = publish with Instagram's AI info label
+                  (photoreal AI rung, Dec 2 rule). If present it must be a
+                  JSON boolean. BUILD-QUEUE #198, 2026-12-17
 
 ROLLOUT: ENFORCED since 2026-10-16 (warn-only 9/16-10/15). claim_next skips a
 failing row and logs REEL GATE skip; if no pending row passes it posts anyway.
@@ -76,6 +79,11 @@ def check_row(row):
                 date.fromisoformat(m.group(1))
             except ValueError:
                 fails.append(f"sam_verdict date {m.group(1)!r} invalid")
+    # Optional. Present = a decision was made, so it must be a real boolean:
+    # "yes"/"true" strings would silently post a photoreal AI rung unlabeled
+    # (publish.py only labels on `is True`). BUILD-QUEUE #198.
+    if "ai_label" in row and not isinstance(row["ai_label"], bool):
+        fails.append(f"ai_label {row['ai_label']!r} not true/false")
     return fails
 
 
