@@ -10,7 +10,7 @@ _Written by `publisher/craft_report.py` on **2026-12-18** from **369** posted re
 2. **topic** — **LEVER** — favour **utility**, 15 pts over talk; views agree. utility 45% (n=218) · meta 35% (n=14) · talk 30% (n=137)
 3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 11 pts over fresh; views agree. back-catalog 46% (n=159) · fresh 35% (n=210)
 4. **cover** — **NO LEVER** — 0 pts is noise; spend no effort here. custom cover 39% (n=171) · default cover 39% (n=198)
-5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 40% (n=363) · collab 36% (n=6, thin)
+5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 39% (n=363) · collab 36% (n=6, thin)
 
 **Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). The duration lever above is % watched; for utility, watch seconds grow with length. Rules: Rook `_Skills/reel-loop.md` §3a.
 

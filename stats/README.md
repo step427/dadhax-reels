@@ -26,7 +26,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | 10:00 | 1 | 0.0 | 0.0 | 0 |
 | 11:00 | 2 | 1.0 | 1.0 | 2 |
 | 12:00 | 34 | 1.0 | 3.3 | 44 |
-| 13:00 | 35 | 3.0 | 7.3 | 77 |
+| 13:00 | 35 | 3.0 | 7.3 | 78 |
 | 14:00 | 38 | 1.0 | 8.5 | 173 |
 | 15:00 | 20 | 1.0 | 1.8 | 11 |
 | 16:00 | 8 | 0.0 | 1.8 | 7 |
@@ -47,7 +47,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Wed | 53 | 1.0 | 3.4 | 31 |
 | Thu | 48 | 1.0 | 2.7 | 26 |
 | Fri | 55 | 1.0 | 3.5 | 44 |
-| Sat | 53 | 1.0 | 4.3 | 77 |
+| Sat | 53 | 1.0 | 4.3 | 78 |
 | Sun | 52 | 2.0 | 3.2 | 23 |
 
 ### Fresh vs back-catalog
@@ -71,7 +71,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | back-catalog @ 08:00 | 2 | 1.0 | 1.0 | 2 |
 | back-catalog @ 09:00 | 2 | 6.0 | 6.0 | 10 |
 | back-catalog @ 12:00 | 16 | 1.5 | 4.9 | 44 |
-| back-catalog @ 13:00 | 28 | 2.5 | 8.5 | 77 |
+| back-catalog @ 13:00 | 28 | 2.5 | 8.5 | 78 |
 | back-catalog @ 14:00 | 30 | 1.0 | 10.3 | 173 |
 | back-catalog @ 15:00 | 12 | 1.0 | 2.1 | 11 |
 | back-catalog @ 16:00 | 4 | 0.0 | 1.8 | 7 |
@@ -125,7 +125,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 10:00 | 35 | 0.0 | 0.7 | 5 |
 | 11:00 | 22 | 0.0 | 0.9 | 5 |
 | 12:00 | 57 | 1.0 | 3.6 | 72 |
-| 13:00 | 57 | 1.0 | 4.7 | 77 |
+| 13:00 | 57 | 1.0 | 4.7 | 78 |
 | 14:00 | 69 | 1.0 | 5.2 | 173 |
 | 15:00 | 63 | 0.0 | 1.2 | 12 |
 | 16:00 | 43 | 0.0 | 1.5 | 20 |
@@ -144,7 +144,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | Wed | 120 | 0.5 | 2.8 | 50 |
 | Thu | 113 | 1.0 | 2.2 | 35 |
 | Fri | 125 | 1.0 | 2.2 | 44 |
-| Sat | 143 | 1.0 | 2.8 | 77 |
+| Sat | 143 | 1.0 | 2.8 | 78 |
 | Sun | 164 | 0.0 | 1.8 | 42 |
 
 ## Top 10 by likes
@@ -152,7 +152,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | Posted (CT) | Likes | Comments | Kind | Link |
 |---|---|---|---|---|
 | 2026-09-29 14:22 | 173 | 6 | back-catalog | https://www.instagram.com/reel/Dd4f9HOlWhe/ |
-| 2026-11-14 13:06 | 77 | 1 | back-catalog | https://www.instagram.com/reel/Dfu6uHBDxuO/ |
+| 2026-11-14 13:06 | 78 | 1 | back-catalog | https://www.instagram.com/reel/Dfu6uHBDxuO/ |
 | 2025-11-22 12:47 | 72 | 0 | hand-posted | https://www.instagram.com/reel/DRXot5Bjzbn/ |
 | 2025-08-06 05:28 | 50 | 0 | hand-posted | https://www.instagram.com/reel/DNAppmhgQfr/ |
 | 2026-08-28 12:29 | 44 | 0 | back-catalog | https://www.instagram.com/reel/Dcl5mWqksgL/ |
