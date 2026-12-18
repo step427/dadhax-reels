@@ -6961,7 +6961,7 @@
       "title": "Is free AI usage expiring on you?",
       "caption": "Hey Dad,\n\nCheck out your usage page. Claude will drop promotional usage resets, and most people don't know this, at least until it's too late. I found a free full reset on mine (it expired Dec 15 at 10:59 PM, the night I filmed this). I'd been burning through all my tokens so that night I could use a full reset and basically get two weeks into one.\n\nI've let these slip past my fingers once before.\n\nTry this: check your usage page like once a month and look for the promotions.\n\nFollow if you'd rather use every hour you paid for.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "source_raw": "PXL_20261215_215523825.mp4",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-21",
       "topic_class": "talk",
       "sam_verdict": "POST 2026-12-15",
@@ -6974,7 +6974,11 @@
       ],
       "arc_slot": "12/21 (arc for 12/21+ not written yet; Sam: give it a named slot when the arc is written)",
       "hypothesis": "Real usage-page proof card + a 14.7s cut (under-20s talk bucket) holds above the 30% talk median.",
-      "_note": "Card = crop of his usage page from screen-20261215-160031 (no thread shown). Date chip on screen during \"tonight\". No AI imagery."
+      "_note": "Card = crop of his usage page from screen-20261215-160031 (no thread shown). Date chip on screen during \"tonight\". No AI imagery.",
+      "permalink": "https://www.instagram.com/reel/DhFKKNfhKkA/",
+      "posted_at": "2026-12-18T00:56:11-06:00",
+      "src_commit": "44d7fc6e151d43ba967399efba90aa69bc8d84ae",
+      "fb_page_video_id": "928935173619513"
     },
     {
       "file": "ig-1215-clt.mp4",
