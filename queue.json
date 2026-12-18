@@ -7035,7 +7035,7 @@
     {
       "file": "ig-1216-lim.mp4",
       "title": "Claude hit its limit mid-task?",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-17",
       "caption": "Hey Dad,\n\nYou hit your Claude five-hour limit in the middle of the work, and the work just sits there.\n\nOn Dec 15 I hit mine. This was my prompt when I hit my five-hour limit, to Claude Duet:\n\n\"All of my Claude, except for Claude Duet, is at a five-hour limit. So, I don't think you can talk to Claude to get this done. We're running until the five-hour limit was reached. I think you need to dive into the brain on what it was working on today and try to pick up any tasks or work that is still open.\"\n\nIt found some open tasks and got some things done. Is it as powerful as my Claude Code setup? No. But the work kept moving while I waited out the limit.\n\nThat only works because my work lives in a file structure any AI can access, not locked inside one chat.\n\nTry this: keep a log of open work in a folder, so whichever AI still has capacity can pick it up.\n\nFollow if you'd rather keep working when the limit hits.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7047,7 +7047,11 @@
       "sam_verdict": "POST 2026-12-16",
       "topic_class": "meta",
       "source_raw": "screen-20261215-132530-1797361992441.mp4",
-      "hypothesis": "If the real typed prompt stays sharp on screen while everything private blurs, then a 21s meta cut holds above the 35% meta median, because the viewer sees the exact words to copy."
+      "hypothesis": "If the real typed prompt stays sharp on screen while everything private blurs, then a 21s meta cut holds above the 35% meta median, because the viewer sees the exact words to copy.",
+      "permalink": "https://www.instagram.com/reel/DhGbw3kiihw/",
+      "posted_at": "2026-12-18T12:49:24-06:00",
+      "src_commit": "c15d7412c2f0b158d6f5f967d1f08e7245c8c882",
+      "fb_page_video_id": "4748359222087252"
     },
     {
       "file": "ig-1217-snow.mp4",
