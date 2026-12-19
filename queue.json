@@ -7118,6 +7118,28 @@
       "posted_at": "2026-12-19T12:20:17-06:00",
       "src_commit": "4416a62b5ab5621f5f63508512faadb1b11064f3",
       "fb_page_video_id": "1619976046815951"
+    },
+    {
+      "file": "ig-diy-bagbowl.mp4",
+      "title": "REPOST: Turn a bag into a bowl",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nNo bowl, no problem, no dishes after.\n\nRoll the bag down on itself and it stands up on its own. That's it. That's the whole hack.\n\nFourteen seconds. Go be a hero at snack time.\n\nThanks, Dad. I love you, Dad.\n\nFree tools — full list in my profile.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-bagbowl.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/5523aa8ed397b8cf2860ba595171bbae24f1a33d/ig-diy-bagbowl.mp4",
+      "cover_ms": null,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-15",
+      "_note": "Auto-repost: queue was empty. Parent had 31 likes and its family had rested 14+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DhJjwjnhUZ5/",
+      "posted_at": "2026-12-19T17:56:54-06:00",
+      "fb_page_video_id": "3080608725612114"
     }
   ]
 }
