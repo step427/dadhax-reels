@@ -6872,7 +6872,7 @@
         "entertainment",
         "idea"
       ],
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-16",
       "topic_class": "talk",
       "sam_verdict": "POST 2026-12-16 r2 (caption + closer for Tool 21)",
@@ -6883,7 +6883,11 @@
       "arc_slot": "v2 pair test (reel-loop 8b) vs ig-1212-psp.mp4; ARC-2026-12-13 talk; never same day as the other book v2",
       "hypothesis": "If the source (book/quote) pops on screen and the hook is a question, avg watch % and saves beat the v1, because authority + novelty hold attention (Nick 12/14).",
       "_note": "2026-12-15: was held off cmf2 day; released 12/15 eve for 12/16 (cmf2 posted 12/15). | 2026-12-16 weekly-tool: launch reel for Tool 21; closer re-burned FOLLOW -> FREE PAGE + nicksdadhax.com/pick-your-view; v2 caption/closer = tool URL, v1 = follow; saves confounded.",
-      "launch_of": "Tool 21 — Pick Your View (S7 path 2, 2026-12-16)"
+      "launch_of": "Tool 21 — Pick Your View (S7 path 2, 2026-12-16)",
+      "permalink": "https://www.instagram.com/reel/DhHEK2zhd97/",
+      "posted_at": "2026-12-18T18:42:22-06:00",
+      "src_commit": "5baedac1b8629735d8030a8f64f29e63cf61aea7",
+      "fb_page_video_id": "2379433125930662"
     },
     {
       "file": "ig-1215-stw.mp4",
