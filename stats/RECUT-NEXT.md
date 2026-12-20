@@ -12,8 +12,8 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 |---|---|---|---|---|---|
 | 1 | 11 | `ig-1019-pencil.mp4` | 2026-12-09 | `n/a` | You don't need the drill attachment to sharpen a pencil with a drill. Mine has failed me m |
 | 2 | 10 | `ig-diy-drillpencil.mp4` | 2026-12-08 | `PXL_20261019_164618281.mp4` | You don't need the drill attachment to sharpen a pencil with a drill. Mine has failed me m |
-| 3 | 44 | `ig-diy-woodfiller.mp4` | 2026-08-28 | `n/a` | Wood filler you can't buy in a store: glue plus the sawdust off the board you're filling. |
+| 3 | 45 | `ig-diy-woodfiller.mp4` | 2026-08-28 | `n/a` | Wood filler you can't buy in a store: glue plus the sawdust off the board you're filling. |
 | 4 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
 | 5 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
 
-_Updated 2026-12-16 16:09 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-20 12:16 Central. Bar: 5+ likes; recent = last 14 days._
