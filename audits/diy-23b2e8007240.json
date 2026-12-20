@@ -1,0 +1,28 @@
+{
+ "page": "diy.html",
+ "sha": "23b2e8007240",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LINE LENGTH: 33 chars/line on mobile (aim 35-45).",
+  "LONG: 5.9 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 33,
+  "words": 576,
+  "pageHeightPx": 4769,
+  "screens": 5.9,
+  "longestBlockWords": 26,
+  "links": 18
+ },
+ "fills": {
+  "projText": "plan the garage cleat wall",
+  "whereText": "Google Drive folder called Garage",
+  "doneText": "measured the wall; picked the plywood",
+  "openText": "cut list; find the studs",
+  "nextText": "make the cut list for one 8-foot sheet",
+  "rulesText": "keep it under 100 dollars"
+ },
+ "audited": "2026-12-20T13:45:17+00:00"
+}

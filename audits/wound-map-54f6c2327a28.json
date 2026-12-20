@@ -1,0 +1,28 @@
+{
+ "page": "wound-map.html",
+ "sha": "54f6c2327a28",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.6 phone screens of scroll.",
+  "DENSE: 938 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 938,
+  "pageHeightPx": 5382,
+  "screens": 6.6,
+  "longestBlockWords": 0,
+  "links": 15
+ },
+ "fills": {
+  "projText": "plan the garage cleat wall",
+  "whereText": "Google Drive folder called Garage",
+  "doneText": "measured the wall; picked the plywood",
+  "openText": "cut list; find the studs",
+  "nextText": "make the cut list for one 8-foot sheet",
+  "rulesText": "keep it under 100 dollars"
+ },
+ "audited": "2026-12-20T13:45:35+00:00"
+}
