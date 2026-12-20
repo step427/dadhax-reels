@@ -7,7 +7,7 @@ _Written by `publisher/craft_report.py` on **2026-12-19** from **372** posted re
 ## Levers, biggest first
 
 1. **duration** — **LEVER** — favour **under 20s**, 35 pts over over 70s; views agree. under 20s 49% (n=172) · 20-35s 33% (n=91) · 35-50s 26% (n=60) · 50-70s 27% (n=35) · over 70s 14% (n=14)
-2. **topic** — **LEVER** — favour **utility**, 15 pts over talk; views agree. utility 45% (n=219) · meta 36% (n=15) · talk 30% (n=138)
+2. **topic** — **LEVER** — favour **utility**, 16 pts over talk; views agree. utility 45% (n=219) · meta 36% (n=15) · talk 30% (n=138)
 3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 11 pts over fresh; views agree. back-catalog 46% (n=161) · fresh 35% (n=211)
 4. **cover** — **NO LEVER** — 0 pts is noise; spend no effort here. default cover 39% (n=200) · custom cover 39% (n=172)
 5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 39% (n=366) · collab 36% (n=6, thin)

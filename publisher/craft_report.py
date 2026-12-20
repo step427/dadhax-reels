@@ -46,7 +46,9 @@ FLAT = 5    # points of median retention; a smaller spread is noise, not a lever
 
 # verified live 2026-08-31; `plays` is NOT a valid metric on this edge
 METRICS = ("views,reach,saved,total_interactions,"
-           "ig_reels_avg_watch_time,ig_reels_video_view_total_time")
+           "ig_reels_avg_watch_time,ig_reels_video_view_total_time,shares")
+# shares verified live 2026-12-19. follows / profile_visits are NOT supported
+# for reels (API #100), so no tool can get them per reel.
 
 
 def latest_by_permalink():
@@ -118,6 +120,26 @@ def duration_s(fname, mid, tok, cache):
         return None                       # no ffprobe on this box is not a real miss -- caching it would blank the reel forever
     cache[mid] = d
     return d
+
+
+def audience(tok):
+    """Follower age + gender (Nick 12/19: learn from the posts, no tokens).
+    City is left out on purpose: this repo is public and the top city is home."""
+    uid = publish.creds().get("IG_USER_ID")
+    out = []
+    for bd in ("age", "gender"):
+        url = (f"https://graph.facebook.com/v21.0/{uid}/insights?metric=follower_demographics"
+               f"&period=lifetime&metric_type=total_value&breakdown={bd}&access_token={tok}")
+        try:
+            d = json.load(urllib.request.urlopen(url, timeout=30))
+            res = d["data"][0]["total_value"]["breakdowns"][0]["results"]
+        except Exception:
+            continue                      # nice to have; never costs the report
+        tot = sum(r["value"] for r in res) or 1
+        res = sorted(res, key=lambda r: -r["value"])
+        out.append(f"**{bd}:** " + ", ".join(
+            f"{r['dimension_values'][0]} {round(100 * r['value'] / tot)}%" for r in res[:5]))
+    return (["## Audience (followers)", ""] + [x + "  " for x in out] + [""]) if out else []
 
 
 def insights(mid, tok):
@@ -279,7 +301,7 @@ def main():
             L += table(g, lab, pct=True)
 
     for key, lab in (("views", "views"), ("reach", "reach"),
-                     ("saved", "saves"), ("likes", "likes")):
+                     ("saved", "saves"), ("shares", "shares"), ("likes", "likes")):
         if not any(key in j for j in joined):
             continue
         L += [f"## By {lab}", ""]
@@ -289,6 +311,8 @@ def main():
                 if key in j:
                     g[j[d]].append(j[key])
             L += table(g, dlab)
+
+    L += audience(tok)
 
     L += ["---", "",
           "**Read the median, not the mean** - one outlier makes a dead format look alive.", "",
