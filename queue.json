@@ -7184,6 +7184,28 @@
       "permalink": "https://www.instagram.com/reel/DhLhvabNscw/",
       "posted_at": "2026-12-20T12:17:47-06:00",
       "fb_page_video_id": "1913787576703116"
+    },
+    {
+      "file": "ig-diy-miterfence.mp4",
+      "title": "REPOST: The fence was bent, so I broke it",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nThe fence was bent. So I broke it.\n\nCheap miter saw, one-piece fence, bowed in — heat cracked it clean, and now it's square. An angle grinder gets you to the same place: two halves you can set independently.\n\nSometimes the fix is making the break on purpose.\n\nThanks, Dad. I love you, Dad.\n\nFree tools — full list in my profile.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-miterfence.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/0d487aa2074d2a2dfc7a4620fe28c6d64c3f8a3f/ig-diy-miterfence.mp4",
+      "cover_ms": null,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-23",
+      "_note": "Auto-repost: queue was empty. Parent had 23 likes and its family had rested 14+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DhMMh8dpkPy/",
+      "posted_at": "2026-12-20T18:31:53-06:00",
+      "fb_page_video_id": "1179448084692149"
     }
   ]
 }
