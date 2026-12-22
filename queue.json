@@ -7336,6 +7336,42 @@
       "hypothesis": "If the never-posted glass-in-the-bowl half of the pistachio Short opens and closes on the proof still under a hosting-week hook, then it clears 50% watched and beats the sibling's 41.0% and 4.9s.",
       "compare_with": "ig-yt-nutwedge.mp4",
       "_note": "Timely re-frame, Nick 2026-12-22. New footage: the half of yt:ywVE8wo9OgU that never reached IG (sibling of ig-yt-nutwedge, which used 21.0-34.5). Sam FIX r1 -> POST r2. EDL in Rook edls/ig-yt-nutbowl.txt; build in scratch_1222/timely/r2/build.sh."
+    },
+    {
+      "file": "ig-yt-roastbowl.mp4",
+      "title": "Christmas roast: one bowl of water keeps it from drying out",
+      "status": "pending",
+      "earliest": "2026-12-23",
+      "caption": "Hey Dad,\n\nCooking for Christmas? You can keep a roast from drying out with one bowl of water.\n\nSet a room-temperature, oven-safe bowl of water on the bare rack under it, with a mitt. It adds steam to the oven. Mine sat on a stone; don't set glass on a hot one. Never add water to hot glass, and let it cool in the oven.\n\nSame water trick from my ribs, on the bird. Two-plus hours later on convection, it was dripping. Pull yours at 165°F in the thickest part, not by the clock.\n\nFollow so you've got this on Christmas morning.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely (holiday cooking)",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "BEST 2026-12-22",
+      "topic_class": "utility",
+      "source_raw": "yt:jy1QAZwMDUs",
+      "not_before": "2026-12-23",
+      "_note": "BEST = best version after Sam's 3-round cap (10/30: bowl legibility, a taste objection; no hard gate open). Nick 2026-12-22: taste objections post the best version. Closer re-rendered for Christmas; picture unchanged. TikTok 9,588 views."
+    },
+    {
+      "file": "ig-yt-firestand.mp4",
+      "title": "$15 firewood stand: scrap 2x4s on cinder blocks",
+      "status": "pending",
+      "earliest": "2026-12-23",
+      "caption": "Hey Dad,\n\nMine cost under $15 and took under 2 hours, and it got the firewood pile out of the dirt.\n\nMine's ugly-pile lumber: scrap 2x4s on cinder blocks. Cut list: 2 at 60\", 4 at 48\", 2 at 5\". Drill a screw hole in the bottom supports so the deck screws can reach the angled supports. If your lumber is treated, never burn the offcuts.\n\n*Fact check on my own label: two years with no screws is true. The screws are this year's upgrade.\n\nThis design held 30+ bundles. My guess is about 700 lb, not a tested rating. 2 years, no maintenance, nothing has failed.\n\nSet the blocks level on firm ground, stack no higher than the legs, keep kids off it, and keep the pile you're working from away from the house.\n\nNext bonfire season, you won't remember where you saw this. Follow and you won't have to.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC catalog (TikTok winner)",
+      "pix": "P",
+      "value_forms": [
+        "implementation",
+        "idea"
+      ],
+      "sam_verdict": "BEST 2026-12-22",
+      "topic_class": "utility",
+      "source_raw": "yt:1lIeaoNNFjY",
+      "not_before": "2026-12-23",
+      "_note": "BEST = best version after Sam's cap (11/01, 11/02, 12/22). Nick 2026-12-22: the hatchet is fine; a claim that needs context gets an on-screen asterisk (added over 8.9-11.2s) and a caption fact-check line; taste objections (sketch open, soft screw shot) post anyway. TikTok 11,900 views."
     }
   ]
 }
