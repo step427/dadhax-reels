@@ -1,1 +1,12 @@
 __pycache__/
+
+# This repo is PUBLIC and auto-publishes to nicksdadhax.com. Never let these in (security sweep 2026-12-22).
+.env
+.env.*
+*.env
+.dev.vars
+_local-secrets/
+_private/
+*.pem
+client_secret*.json
+.claude/
