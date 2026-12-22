@@ -25,6 +25,19 @@ That is two jobs, and only one of them can run unattended in GitHub Actions:
     python publisher/fallback.py            print the repost bank and the re-cut list
     python publisher/fallback.py --write    also rewrite stats/RECUT-NEXT.md
 
+Nick, 2026-12-22, after 33 of 75 posts in a month were reposts and the same
+five came back every ~20 days (canoe pads went out on 12/21 in Minnesota):
+  "I see posts that I know I saw basically like 2 weeks ago ... a little bit
+   more variety ... obviously something pertinent to the current time."
+Three changes to the bank, all in bank():
+  * PROOF is likes OR reach. Likes run 0-20 here and missed reels Instagram
+    showed to thousands. 31 eligible families became ~75.
+  * SEASON. A reel whose title names a season only reposts inside it.
+  * ROTATION. Longest-rested goes first, so the whole bank turns over before
+    anything repeats, and a pick that echoes the last few posts waits.
+A timely RE-FRAME of old footage (new hook, new caption) is a re-cut, and
+that stays on the laptop with its gates: reel-loop "TIMELY FIRST".
+
 Off switch: create an empty file `publisher/NO_REPOSTS` and push. The publisher
 then goes back to failing red on an empty queue.
 """
@@ -46,6 +59,22 @@ MIN_LIKES = 5        # "proven" = cleared 5 likes. 58 of 292 posts as of 11/28.
 REST_DAYS = 14       # a reel's whole family (original + recuts + reposts) rests this long.
                      # 30 -> 14 on Nick's go, 2026-12-14: 26 eligible families instead of 17, no short day
 RECENT_DAYS = 14     # Nick: "the last week or two"
+RETENTION = REPO / "stats" / "retention.json"   # per-reel views; the reel loop rewrites it weekly
+TIER_DAYS = 15       # rotation step: rested 60d+ goes before 45d, before 30d, before 15d
+ECHO_LOOKBACK = 6    # a pick that shares a subject word with the last 6 posts waits its turn
+
+# Minnesota calendar. Matched on TITLE + FILE only: captions mention canoes and
+# mowers in passing inside evergreen lessons (26 false hits on 12/22). A queue
+# row's own `season` field ("warm" | "cold" | "any") overrides the guess.
+SEASONS = {
+    "warm": ({4, 5, 6, 7, 8, 9, 10},
+             r"canoe|kayak|\blawn|\bmow(er|ing)?\b|trimmer|weed ?whip|\bhose\b|sprinkler"
+             r"|garden|melon|\bgrill|\bbbq|\bcooler\b|\bpool\b(?![ -]?noodle)|\bcamp(ing|fire|site)\b"),
+    "cold": ({11, 12, 1, 2, 3},
+             r"\bsnow|\bicy\b|\bice\b(?! cube)|shovel|frost|windshield|\bwinter"),
+}
+_STOP = {"about", "after", "before", "every", "first", "other", "their", "there", "these",
+         "those", "three", "under", "where", "which", "while", "without", "repost"}
 MATCH_SECONDS = 300  # queue posted_at vs the API timestamp
 
 
@@ -131,9 +160,64 @@ def _rows(q):
     return items, by_file, likes, last_post
 
 
+def season_of(item):
+    """'warm' | 'cold' | None (evergreen)."""
+    s = item.get("season")
+    if s in SEASONS:
+        return s
+    if s:
+        return None                        # "any", or a typo: evergreen, never silently benched
+    text = f"{item.get('title') or ''} {item.get('file') or ''}"
+    return next((name for name, (_, rx) in SEASONS.items() if re.search(rx, text, re.I)), None)
+
+
+def out_of_season(item, now):
+    s = season_of(item)
+    return bool(s) and now.month not in SEASONS[s][0]
+
+
+def reach_by_post():
+    """({permalink: views}, proven-by-reach bar). Fails open to ({}, None) = likes only.
+
+    The bar is the account's own outlier line (retention_gate.py: 3x median
+    views, 555 on 12/21). stats/retention.json is a weekly laptop dump, which is
+    fresh enough: nothing under REST_DAYS old can be picked anyway.
+    """
+    try:
+        r = json.loads(RETENTION.read_text(encoding="utf-8"))
+        views = {x["permalink"]: x["views"] for x in r["reels"]
+                 if x.get("permalink") and x.get("views") is not None}
+        bar = (r.get("test") or {}).get("outlier_is_views_at_least") \
+            or 3 * statistics.median(views.values())
+        return views, bar
+    except Exception as e:
+        print(f"fallback: no reach data, proof is likes only ({e!r})", file=sys.stderr)
+        return {}, None
+
+
+def _subjects(title):
+    """Subject words of a title: 5+ letters, plural folded, no filler."""
+    words = re.findall(r"[a-z]{5,}", str(title or "").lower())
+    return {w[:-1] if w.endswith("s") else w for w in words} - _STOP
+
+
 def bank(q, now):
-    """Eligible reposts, best first. Each entry is (likes, original row)."""
+    """Eligible reposts, next pick first. Each entry is (likes, original row, why).
+
+    `why` = {views, rested (days), tier, season, echo}: what put the row where it is.
+    """
     items, by_file, likes, last_post = _rows(q)
+    views, bar = reach_by_post()
+    last_title = {}
+    posted = []
+    for i in items:
+        if i.get("status") == "posted" and i.get("posted_at"):
+            posted.append(i)
+            k, t = title_family(i), _ts(i["posted_at"])
+            if k:
+                last_title[k] = max(last_title.get(k, t), t)
+    posted.sort(key=lambda i: _ts(i["posted_at"]))
+    recent = set().union(*(_subjects(i.get("title")) for i in posted[-ECHO_LOOKBACK:]))
     # A family with a recut waiting in the queue (pending or hold) sits out: the
     # blade lesson posted 3x in 16 hours on 12/03-04 because the rest check only
     # saw what had already posted. Nick's go 2026-12-14. A recut parked on hold
@@ -150,16 +234,27 @@ def bank(q, now):
             continue                       # no recoverable video
         if i.get("no_repost") or i.get("collaborators"):
             continue                       # collabs re-invite the partner: never automatic
-        n = likes.get(id(i))
-        if n is None or n < MIN_LIKES:
+        n = likes.get(id(i)) or 0
+        v = views.get(i.get("permalink")) or 0
+        if n < MIN_LIKES and not (bar and v >= bar):
+            continue                       # proven = 5+ likes OR reach past the outlier bar
+        if out_of_season(i, now):
             continue
-        rested = now - last_post[family(i, by_file)]
+        fam_last = last_post[family(i, by_file)]
+        rested = now - fam_last
         if rested < timedelta(days=REST_DAYS):
             continue
-        out.append((n, i))
+        # the rotation clock also counts another cut of the same lesson (title family)
+        idle = (now - max(fam_last, last_title.get(title_family(i), fam_last))).days
+        out.append((n, i, {"views": v, "rested": idle, "tier": min(idle // TIER_DAYS, 4),
+                           "season": season_of(i),
+                           "echo": bool(_subjects(i.get("title")) & recent)}))
     out = _rest_by_title(out, items, now)
-    # utility first (it medians 7x talk on this account), then likes
-    out.sort(key=lambda x: (x[1].get("topic_class") != "utility", -x[0]))
+    # Longest-rested tier first, so the bank turns over before anything repeats.
+    # Inside a tier: not an echo of the last few posts, in season, utility (it
+    # medians 7x talk on this account), then reach, then likes.
+    out.sort(key=lambda x: (-x[2]["tier"], x[2]["echo"], not x[2]["season"],
+                            x[1].get("topic_class") != "utility", -x[2]["views"], -x[0]))
     return out
 
 
@@ -176,9 +271,9 @@ def _rest_by_title(out, items, now):
             if k and i.get("status") == "posted" and i.get("posted_at"):
                 t = _ts(i["posted_at"])
                 last[k] = max(last.get(k, t), t)
-        kept = [(n, i) for n, i in out
-                if not (title_family(i) in last
-                        and now - last[title_family(i)] < timedelta(days=REST_DAYS))]
+        kept = [x for x in out
+                if not (title_family(x[1]) in last
+                        and now - last[title_family(x[1])] < timedelta(days=REST_DAYS))]
     except Exception as e:
         print(f"fallback: title-family rest skipped ({e!r})", file=sys.stderr)
         return out
@@ -222,7 +317,7 @@ def pick(q, now):
     b = bank(q, now)
     if not b:
         return None
-    likes, src = b[0]
+    likes, src, why = b[0]
     return {
         "file": src["file"],
         "title": f"REPOST: {src.get('title', src['file'])}",
@@ -234,9 +329,11 @@ def pick(q, now):
         "video_url": RAW.format(sha=src["src_commit"], file=src["file"]),
         "cover_ms": src.get("cover_ms"),
         **gate_fields(src),
-        "_note": (f"Auto-repost: queue was empty. Parent had {likes} likes and its "
-                  f"family had rested {REST_DAYS}+ days. Lane: Nick 2026-11-28 "
-                  "('if the queue is empty, you start posting old shit ... or re-cuts')."),
+        "_note": (f"Auto-repost: queue was empty. Parent had {likes} likes, {why['views']} views; "
+                  f"its lesson had rested {why['rested']} days"
+                  + (f"; in season ({why['season']})" if why["season"] else "")
+                  + ". Lane: Nick 2026-11-28 ('if the queue is empty, you start posting "
+                  "old shit ... or re-cuts'); variety + season rules 2026-12-22."),
     }
 
 
@@ -262,7 +359,7 @@ def recut_targets(q, now, n=5):
     cutoff = now - timedelta(days=RECENT_DAYS)
     recent, alltime = [], []
     for f, (n_, best) in fam_likes.items():
-        if f in recent_cut or n_ < MIN_LIKES:
+        if f in recent_cut or n_ < MIN_LIKES or out_of_season(best, now):
             continue
         (recent if _ts(best["posted_at"]) >= cutoff else alltime).append((n_, f, best))
     recent.sort(key=lambda x: -x[0])
@@ -308,12 +405,15 @@ def main():
     q = load_queue()
     now = datetime.now(TZ)
     b = bank(q, now)
-    print(f"repost bank: {len(b)} rested winners ({MIN_LIKES}+ likes, {REST_DAYS}d rest)"
+    print(f"repost bank: {len(b)} rested winners ({MIN_LIKES}+ likes or outlier reach, "
+          f"{REST_DAYS}d floor, in season for month {now.month})"
           + ("  [OFF: publisher/NO_REPOSTS exists]" if OFF_SWITCH.exists() else ""))
-    for n_, i in b[:10]:
-        print(f"  {n_:>4}  {i.get('topic_class', '?'):<8} {i['file']}")
+    print("  likes  views  idle  topic    season  file   (next pick first; * = echoes a recent post)")
+    for n_, i, w in b[:15]:
+        print(f"  {n_:>5} {w['views']:>6} {w['rested']:>4}d  {i.get('topic_class', '?'):<8} "
+              f"{w['season'] or '-':<6}  {i['file']}{' *' if w['echo'] else ''}")
     if b:
-        print(f"  median likes in bank: {statistics.median(n for n, _ in b):.0f}")
+        print(f"  median likes in bank: {statistics.median(n for n, _, _ in b):.0f}")
     print("\nre-cut next:")
     for n_, f, best in recut_targets(q, now):
         print(f"  {n_:>4}  {f}  (best: {best['file']}, {best['posted_at'][:10]})")
