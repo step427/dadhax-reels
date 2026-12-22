@@ -46,6 +46,8 @@ PIX = {"P", "I", "X"}
 VALUE_FORMS = {"entertainment", "idea", "implementation"}
 VERDICT = re.compile(r"^POST (\d{4}-\d{2}-\d{2})$")
 REPOST_VERDICT = re.compile(r"^REPOST (\d{4}-\d{2}-\d{2})$")   # repost_of rows only
+BEST_VERDICT = re.compile(r"^BEST (\d{4}-\d{2}-\d{2})$")   # best version after the 3-round cap,
+#   only taste objections left, no hard gate open (Nick 2026-12-22; Rook _tools/reels/GATES.md)
 REQUIRED = ("arc_slot", "pix", "value_forms", "sam_verdict")
 QUEUE = Path(__file__).resolve().parent.parent / "queue.json"
 ARC = Path.home() / "Rook" / "_tools" / "reels" / "arcs" / "ARC-current.md"
@@ -73,7 +75,9 @@ def check_row(row):
         if not m and row.get("repost_of"):
             m = REPOST_VERDICT.match(str(verdict).strip())
         if not m:
-            fails.append(f"sam_verdict {verdict!r} not 'POST YYYY-MM-DD'")
+            m = BEST_VERDICT.match(str(verdict).strip())
+        if not m:
+            fails.append(f"sam_verdict {verdict!r} not 'POST YYYY-MM-DD' or 'BEST YYYY-MM-DD'")
         else:
             try:
                 date.fromisoformat(m.group(1))
