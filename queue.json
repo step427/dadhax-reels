@@ -7249,6 +7249,28 @@
       "posted_at": "2026-12-21T16:01:56-06:00",
       "src_commit": "02cb22a48dfb814e8ef41f2ac278d1a249cd4e28",
       "fb_page_video_id": "4568420240140318"
+    },
+    {
+      "file": "ig-diy-knives.mp4",
+      "title": "REPOST: Whetstone knife recovery",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nTen years of kitchen knives, coming back one pass at a time.\n\nA whetstone doesn't need talent. It needs a consistent angle and a little patience.\n\nI chewed up a hilt and a tip learning on the wrong tools — that part's in the video too, so you don't have to repeat it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools — full list in my profile.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-knives.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/09101b700a05dd52de988e645e9ed9b108820d14/ig-diy-knives.mp4",
+      "cover_ms": null,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-18",
+      "_note": "Auto-repost: queue was empty. Parent had 21 likes and its family had rested 14+ days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts').",
+      "permalink": "https://www.instagram.com/reel/DhOzM21BWXX/",
+      "posted_at": "2026-12-21T18:47:59-06:00",
+      "fb_page_video_id": "1228724932816721"
     }
   ]
 }
