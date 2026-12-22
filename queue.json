@@ -7297,7 +7297,7 @@
     {
       "file": "ig-1222-prompt2.mp4",
       "title": "AI answers too complicated? (Tool 22 launch)",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-22",
       "caption": "Hey Dad,\n\nMy most used AI prompt:\n\n\"Talk to me like an 8-year-old. Give me the next best 3 highest leverage moves I can make based on this vision: [your vision]\"\n\nIt only works if the AI can see the vision.\n\nLast week my Claude hit its limit in the middle of the work. I pointed Claude Duet at my folder to pick up anything still open. It found some open tasks and got some things done. Is it as powerful as my Claude Code setup? No. But the work kept moving, because it lives in a file structure any AI can access, not locked inside one chat.\n\nSo leave the note. What you're building, where the files live, what's done, what's open, the next step.\n\nFree page that writes the note for you. Type it in:\nnicksdadhax.com/handoff-note\n\nThanks, Dad. I love you, Dad.",
       "arc_slot": "Tue 12/22 1p (LAUNCH REEL, Tool 22)",
@@ -7311,7 +7311,11 @@
       "source_raw": "PXL_20261119_163713276.mp4",
       "hypothesis": "Pain-question hook + line-by-line prompt card + tool closer lifts hold above the parent's 50.4% at the same 16.2s",
       "recut_of": "ig-1119-prompt.mp4",
-      "kind": "old"
+      "kind": "old",
+      "permalink": "https://www.instagram.com/reel/DhQ5tGSujG-/",
+      "posted_at": "2026-12-22T14:23:22-06:00",
+      "src_commit": "89683689397957f0c37ba42ad647083ca8f4eff0",
+      "fb_page_video_id": "1365804398953936"
     }
   ]
 }
