@@ -223,7 +223,8 @@ def load_queue():
 def save_queue(q):
     """Temp file then replace, so a crash mid-write cannot corrupt the queue."""
     tmp = QUEUE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(q, indent=2, ensure_ascii=False), encoding="utf-8")
+    # newline: a laptop run must not rewrite all 14,000 lines as CRLF (it did on 2026-12-22)
+    tmp.write_text(json.dumps(q, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
     tmp.replace(QUEUE)
 
 
