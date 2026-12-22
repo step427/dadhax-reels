@@ -7316,6 +7316,25 @@
       "posted_at": "2026-12-22T14:23:22-06:00",
       "src_commit": "89683689397957f0c37ba42ad647083ca8f4eff0",
       "fb_page_video_id": "1365804398953936"
+    },
+    {
+      "file": "ig-yt-nutbowl.mp4",
+      "title": "Holiday hosting: a glass in the nut bowl",
+      "status": "pending",
+      "earliest": "2026-12-22",
+      "caption": "Hey Dad,\n\nCompany coming this week? Stand a tall glass in the nut bowl before you fill it.\n\nSet a tall, narrow glass or jar in the middle of the bowl and pour the nuts in around it. Shells go in the glass. Portable dispenser and garbage collection.\n\nThe taller and narrower the glass, the more nuts fit around it.\n\nI post the one I wish somebody had told me. Follow, it's free.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely (open shop-catalog slot)",
+      "pix": "I",
+      "value_forms": [
+        "implementation",
+        "idea"
+      ],
+      "sam_verdict": "POST 2026-12-22",
+      "topic_class": "utility",
+      "source_raw": "yt:ywVE8wo9OgU",
+      "hypothesis": "If the never-posted glass-in-the-bowl half of the pistachio Short opens and closes on the proof still under a hosting-week hook, then it clears 50% watched and beats the sibling's 41.0% and 4.9s.",
+      "compare_with": "ig-yt-nutwedge.mp4",
+      "_note": "Timely re-frame, Nick 2026-12-22. New footage: the half of yt:ywVE8wo9OgU that never reached IG (sibling of ig-yt-nutwedge, which used 21.0-34.5). Sam FIX r1 -> POST r2. EDL in Rook edls/ig-yt-nutbowl.txt; build in scratch_1222/timely/r2/build.sh."
     }
   ]
 }
