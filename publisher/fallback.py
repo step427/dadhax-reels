@@ -65,13 +65,15 @@ ECHO_LOOKBACK = 6    # a pick that shares a subject word with the last 6 posts w
 
 # Minnesota calendar. Matched on TITLE + FILE only: captions mention canoes and
 # mowers in passing inside evergreen lessons (26 false hits on 12/22). A queue
-# row's own `season` field ("warm" | "cold" | "any") overrides the guess.
+# row's own `season` field ("warm" | "cold" | "holiday" | "any") overrides the guess.
 SEASONS = {
     "warm": ({4, 5, 6, 7, 8, 9, 10},
              r"canoe|kayak|\blawn|\bmow(er|ing)?\b|trimmer|weed ?whip|\bhose\b|sprinkler"
              r"|garden|melon|\bgrill|\bbbq|\bcooler\b|\bpool\b(?![ -]?noodle)|\bcamp(ing|fire|site)\b"),
     "cold": ({11, 12, 1, 2, 3},
              r"\bsnow|\bicy\b|\bice\b(?! cube)|shovel|frost|windshield|\bwinter"),
+    # a holiday-framed re-cut never comes back in March
+    "holiday": ({11, 12}, r"holiday|christmas|xmas|thanksgiving"),
 }
 _STOP = {"about", "after", "before", "every", "first", "other", "their", "there", "these",
          "those", "three", "under", "where", "which", "while", "without", "repost"}
@@ -161,7 +163,7 @@ def _rows(q):
 
 
 def season_of(item):
-    """'warm' | 'cold' | None (evergreen)."""
+    """'warm' | 'cold' | 'holiday' | None (evergreen)."""
     s = item.get("season")
     if s in SEASONS:
         return s

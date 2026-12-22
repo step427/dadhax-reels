@@ -262,8 +262,11 @@ def plan(pending, start, days, skip=0):
                 continue
             if not left:
                 return out
+            due = [i for i in left if not fenced(i, day.strftime("%Y-%m-%d"))]
+            if not due:
+                continue     # only date-fenced rows left: the live run reposts a winner here
             prefer = wants_old(n, olds)
-            item = next((i for i in left if is_old(i) == prefer), left[0])
+            item = next((i for i in due if is_old(i) == prefer), due[0])
             left.remove(item)
             olds += is_old(item)
             out.append((day, label, item))
@@ -335,7 +338,20 @@ def _by_topic(pending):
     return sorted(pending, key=lambda i: TOPIC_RANK[topic_class(i)])
 
 
-def claim_next(q, prefer_old):
+def fenced(item, today):
+    """True while a row's own `not_before` date (YYYY-MM-DD) is still ahead.
+
+    Opt-in per row, for reels tied to a date: a holiday hook, a first-snow cut,
+    a launch reel (Nick 2026-12-22: "pertinent to the current time"). This is
+    not the old `earliest` gate coming back. That one sat on every row and
+    fenced tomorrow's reel off from today's catch-up. A fenced row cannot cost
+    a post: the slot falls through to the winner-repost, and if that comes up
+    empty the run takes the fenced row early (main loop, `fenced_ok`).
+    """
+    return str(item.get("not_before") or "") > today
+
+
+def claim_next(q, prefer_old, fenced_ok=False):
     """The next pending item, preferring the kind this slot is owed.
 
     Queue ORDER used to decide everything, and that is exactly what put three
@@ -361,6 +377,9 @@ def claim_next(q, prefer_old):
     run used to leave an item wedged in 'staging' until a timeout reclaimed it).
     """
     pending = _by_topic([i for i in q["items"] if i.get("status") == "pending"])
+    if not fenced_ok:
+        today = datetime.now(TZ).strftime("%Y-%m-%d")
+        pending = [i for i in pending if not fenced(i, today)]
     # BUILD-QUEUE #24(f): once reel_gate.ENFORCE is flipped, a row missing a
     # gate field is skipped and named in the run log. If NO pending row passes,
     # post anyway and say so -- a gap costs the three-a-day contract, a
@@ -685,6 +704,12 @@ def main():
             if item:
                 q["items"].append(item)
                 log(f"QUEUE EMPTY - reposting proven winner {item['repost_of']}")
+        if not item:
+            # never dark: with no winner to repost, a date-fenced row goes early
+            item = claim_next(q, wants_old(done + n, olds_today), fenced_ok=True)
+            if item:
+                log(f"QUEUE EMPTY - no winner to repost, posting {item['file']} "
+                    f"ahead of its not_before {item.get('not_before')}")
         if not item:
             log("QUEUE EMPTY - nothing left to post, and no rested winner to "
                 "repost. Refill via the reel loop.")
