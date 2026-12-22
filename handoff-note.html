@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Tool 22. Built 2026-12-20 by the dadhax-weekly-tool routine off Nick's reels (ig-1216-lim "Claude hit its limit
+     mid-task?", ig-1215-rst, ig-0821-machine, ig-0827-brain) and the 12/15 file-structure take; council pick 2026-12-20.
+     The "never in the note" rail sits above the output; password/card/SSN-shaped text triggers a warning. -->
+<title>The Hand-Off Note — @nicksdadhax</title>
+<meta name="description" content="AI hit its limit mid-task, or a new chat forgot everything? Fill in five lines and get a plain-text hand-off note for your project folder plus a prompt any AI can pick the work up from. Free, no gate, nothing leaves your device.">
+
+<style>
+  /* @nicksdadhax — dark field-instrument identity. Same tokens as tools 01-21.
+     SIGNAL YELLOW = your input / the action. WARN RED = the honest rail —
+     here that's "what never goes in the note." */
+  :root {
+    --carbon:   #0F0E0B;
+    --panel:    #17150F;
+    --panel-up: #1E1B14;
+    --hair:     #302B21;
+    --bone:     #F4F0E6;
+    --graphite: #8F887A;
+    --signal:   #FFC629;
+    --signal-d: #C8930F;
+    --warn:     #E8502C;
+    --ply:      #B8935A;
+
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono",
+            "Roboto Mono", Menlo, Consolas, "Courier New", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+
+    --gutter: clamp(18px, 5vw, 40px);
+    --maxw: 660px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--carbon);
+    color: var(--bone);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+    background-image:
+      repeating-linear-gradient(to right,  rgba(242,237,231,.035) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(to bottom, rgba(242,237,231,.035) 0 1px, transparent 1px 28px);
+  }
+
+  .sheet { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter) 96px; }
+
+  header { padding: 34px 0 8px; }
+  .protocol {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: .17em;
+    text-transform: uppercase; color: var(--graphite);
+  }
+  .protocol b { color: var(--signal); font-weight: 700; }
+  h1 {
+    font-family: var(--mono); font-weight: 700;
+    font-size: clamp(28px, 8vw, 48px); line-height: 1.04;
+    letter-spacing: -.03em; text-transform: uppercase;
+    margin: 12px 0 0; text-wrap: balance;
+  }
+  h1 .of { color: var(--signal); }
+  .dek { margin: 14px 0 0; max-width: 46ch; color: #CFC9BB; font-size: 17px; }
+  .dek em { color: var(--bone); font-style: normal; border-bottom: 1.5px solid var(--signal-d); }
+  .dek b { color: var(--bone); }
+
+  .privacy {
+    margin: 18px 0 0; padding: 13px 15px; font-size: 14.5px; line-height: 1.5;
+    color: #CFC9BB; background: var(--panel); border-left: 3px solid var(--signal);
+  }
+  .privacy b { color: var(--bone); }
+
+  .story { margin-top: 24px; padding: 15px 16px; background: var(--panel);
+    border: 1px solid var(--hair); }
+  .story p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.55; color: #CFC9BB; }
+  .story p:last-child { margin-bottom: 0; }
+  .story p b { color: var(--bone); }
+  .story a { color: var(--signal); font-weight: 700; text-decoration: none; }
+  .story a:hover { text-decoration: underline; }
+
+  .whys { margin-top: 26px; border: 1px solid var(--hair); }
+  .why { padding: 14px 15px; border-bottom: 1px solid var(--hair); }
+  .why:last-child { border-bottom: 0; }
+  .why .tag { display: block; font-family: var(--mono); font-size: 12.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-bottom: 5px; color: var(--signal); }
+  .why p { margin: 0; font-size: 15px; line-height: 1.5; color: #CFC9BB; }
+  .why p b { color: var(--bone); }
+
+  .redline-note {
+    margin: 14px 0 0; padding: 9px 12px;
+    border-left: 2.5px solid var(--warn);
+    background: #20130E; /* rgba(232,80,44,.08) on --carbon, solid so contrast is measurable */
+    font-size: 14.5px; line-height: 1.45; color: #E7DCD6;
+  }
+  .redline-note b { color: var(--warn); font-family: var(--mono);
+    font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase;
+    display: block; margin-bottom: 3px; }
+
+  .block { margin-top: 30px; }
+  .lbl {
+    display: block; font-family: var(--mono); font-size: 11.5px;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--graphite);
+    margin-bottom: 8px;
+  }
+  h2.part {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--signal); margin: 34px 0 4px; font-weight: 700;
+    padding-top: 20px; border-top: 1px solid var(--hair);
+  }
+  .partdek { margin: 0 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .partdek b { color: var(--bone); }
+
+  .seed {
+    border: 1.5px solid var(--signal); background: var(--panel);
+    padding: 16px 16px 14px;
+  }
+  .seed .lbl { color: var(--signal); margin-top: 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  @media (max-width: 380px) { .grid2 { grid-template-columns: 1fr; } }
+  input[type=text], input[type=number], input[type=date] {
+    display: block; width: 100%;
+    background: transparent; border: 0; border-bottom: 1.5px solid #453E2C;
+    color: var(--bone); font-family: var(--mono); font-size: 18px;
+    line-height: 1.5; padding: 4px 0 8px; border-radius: 0;
+    font-variant-numeric: tabular-nums; -moz-appearance: textfield;
+  }
+  input[type=date] { color-scheme: dark; min-height: 44px; }
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input::placeholder { color: #6B6455; font-family: var(--sans); font-size: 15px; }
+  input:focus { outline: 0; border-bottom-color: var(--signal); }
+  .seed .lbl + input { margin-bottom: 14px; }
+  .unit { font-family: var(--mono); font-size: 11px; color: var(--graphite); letter-spacing: .08em; }
+  .hint { margin: 6px 0 0; font-size: 13.5px; color: var(--graphite); line-height: 1.45; }
+  .seed .hint { margin: 0 0 16px; }
+
+  .zone { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+  .zone button { flex: 1 1 0; min-width: 86px; min-height: 48px; padding: 10px 6px; border-radius: 0; cursor: pointer;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+    font-weight: 700; background: transparent; color: var(--bone); border: 1.5px solid #453E2C; }
+  .zone button[aria-pressed="true"] { background: var(--signal); color: #14100F; border-color: var(--signal); }
+  .zone button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  /* the schedule */
+  .spec { margin-top: 22px; padding: 18px 16px; background: var(--panel-up);
+    border: 2px solid var(--signal); }
+  .spec[hidden] { display: none; }
+  .spec .lbl { color: var(--signal); }
+  .spec p { margin: 0 0 8px; font-size: 16.5px; line-height: 1.5; color: var(--bone); }
+  .spec p b { color: var(--signal); font-family: var(--mono); }
+  .spec p.fine { margin-top: 10px; font-size: 14px; color: #CFC9BB; }
+  .spec p.no { color: #E7DCD6; border-left: 2.5px solid var(--warn); padding-left: 10px; }
+  .spec p.no b { color: var(--warn); }
+  .steps { margin: 12px 0 0; }
+  .step { padding: 10px 0 8px; border-top: 1px solid var(--hair); }
+  .step .head { display: flex; gap: 12px; align-items: center; margin: 0 0 6px; }
+  .step .pic { flex: 0 0 72px; }
+  .step .pic svg { display: block; width: 72px; height: auto; }
+  .step .pic text { font-family: var(--mono); font-weight: 700; font-size: 10px; fill: var(--signal); }
+  .step h3 { margin: 0; font-family: var(--mono); font-size: 14px; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--signal); }
+  .step h3 i { font-style: normal; color: var(--bone); display: block; letter-spacing: 0; }
+  .step ul { margin: 0; padding: 0 0 0 18px; }
+  .step ul li { font-family: var(--sans); font-size: 14.5px; line-height: 1.4; color: var(--bone); }
+  .step ul li.w { color: #E7DCD6; list-style: "! "; }
+  .step ul li.w::marker { color: var(--warn); font-family: var(--mono); font-weight: 700; }
+
+  .callbox { margin-top: 28px; padding: 18px 16px 16px; background: var(--panel-up);
+    border: 2px dashed var(--signal-d); }
+  .callbox .lbl { color: var(--signal); }
+  .callbox .means { margin: 10px 0 14px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .callbox .means b { color: var(--bone); }
+  .callbox input[type=text] { font-family: var(--sans); font-size: 17px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .actions button {
+    font-family: var(--mono); font-size: 12.5px; letter-spacing: .1em;
+    text-transform: uppercase; font-weight: 700; min-height: 48px;
+    padding: 13px 18px; border-radius: 0; cursor: pointer;
+    background: var(--signal); color: #14100F; border: 1.5px solid var(--signal);
+  }
+  .actions button.ghost { background: transparent; color: var(--bone); border-color: #453E2C; }
+  .actions button:hover { filter: brightness(1.1); }
+  .actions button.ghost:hover { border-color: var(--signal); color: var(--signal); filter: none; }
+  .actions button:focus-visible { outline: 2px solid var(--bone); outline-offset: 2px; }
+
+  .said {
+    margin-top: 14px; font-family: var(--mono); font-size: 12px;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--signal);
+    min-height: 1em;
+  }
+
+  .titleblock {
+    margin-top: 44px; border: 1px solid var(--hair);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  }
+  .tb { padding: 11px 13px; border-right: 1px solid var(--hair); }
+  .tb:last-child { border-right: 0; }
+  .tb dt {
+    font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--graphite); margin: 0 0 4px;
+  }
+  .tb dd {
+    margin: 0; font-family: var(--mono); font-size: 13px; font-weight: 700;
+    color: var(--bone); font-variant-numeric: tabular-nums;
+  }
+  .tb dd.red { color: var(--signal); }
+
+  .cta { margin-top: 18px; font-size: 15px; color: #CFC9BB; line-height: 1.5; }
+  .cta b { color: var(--bone); }
+  .cta a { color: var(--signal); font-weight: 700; text-decoration: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media print {
+    @page { size: letter; margin: .5in .55in; }
+    :root {
+      --carbon: #fff; --panel: #fff; --panel-up: #FFF8E2;
+      --hair: #C9C2BC; --bone: #14100F; --graphite: #5E5651;
+      --signal: #7A5B00; --signal-d: #7A5B00; --warn: #B93A18; --ply: #E4D2A8;
+    }
+    body { background-image: none; font-size: 10.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .actions, .said, .nav, .tail, .cta, .privacy { display: none; }
+    .spec[hidden] { display: block !important; }
+    input { border-bottom-color: #9AA0A8; min-height: .42in; }
+    .redline-note { background: none; }
+    h1 { font-size: 26pt; }
+  }
+</style>
+<style>
+  /* Tool 22 additions: the five boxes, the note, the private-text warning. */
+  .seed input[type=text], .own input[type=text] { font-family: var(--sans); font-size: 17px; }
+  .note { margin: 10px 0 0; padding: 14px 14px; background: var(--carbon); border: 1px solid var(--hair);
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.55; color: var(--bone); white-space: pre-wrap;
+    overflow-wrap: anywhere; }
+  .help { margin-top: 14px; padding: 12px 13px; border: 2px solid var(--warn); background: #20130E;
+    font-size: 15.5px; line-height: 1.5; color: #E7DCD6; }
+  .help[hidden] { display: none; }
+  .help b { color: var(--bone); }
+  .check { margin: 10px 0 0; padding: 0; list-style: none; }
+  .check li { padding: 9px 0 8px; border-top: 1px solid var(--hair); font-size: 15.5px; line-height: 1.45; }
+  .check li b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--signal); }
+  .ask { margin: 14px 0 0; padding: 12px 13px; background: var(--carbon); border: 1px solid var(--hair);
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.5; color: var(--bone); white-space: pre-wrap; }
+  .story p a, .fine a, .spec a, .redline-note a { color: var(--signal); }
+  @media print {
+    h2.part, .partdek, .story, .callbox, header .dek, .seed, .redline-note { display: none; }
+  }
+</style>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <nav class="nav">
+    <div class="navtop">
+      <a class="brand" href="index.html">@nicksdadhax</a>
+      <span class="meta">Tool 22 · free · no gate</span>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="toolbox.html" aria-current="true"><svg class="tbx" width="15" height="13" viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><g class="lid"><path d="M5.5 4.5v-.75a2.5 2.5 0 0 1 5 0v.75"/><rect x="1" y="4.5" width="14" height="2.5" rx=".5"/></g><rect x="1" y="7" width="14" height="6" rx=".5"/></svg>The Toolbox</a>
+      <a href="log.html">The Flip</a>
+      <a href="houses.html">I have a house</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="protocol">Decide &amp; act <b>·</b> leave the note <b>·</b> any AI can pick it up</div>
+    <h1>The hand-off <span class="of">note</span></h1>
+    <p class="dek">You're mid-project with your AI and it hits its limit. Or you open a new chat
+      and it remembers nothing. The work just sits there.</p>
+    <p class="dek">That's the cost of keeping the work inside one chat: every restart, you explain it
+      all again, and nothing else can help. Fill in 5 short lines. You walk out with <b>a plain-text
+      note for your project folder and a prompt any AI can pick the work up from</b>. Mine is
+      loaded below.</p>
+    <p class="privacy"><b>Nothing you type here leaves your device.</b> No account, no server, no
+      analytics. It's erased when you close the tab.</p>
+  </header>
+
+  <div class="redline-note">
+    <b>what never goes in the note</b>
+    Passwords, PINs, API keys, card, bank or account numbers, Social Security numbers, and private
+    details about clients, patients or anyone else. An AI will read this note, and so will anyone
+    you share the folder with. Point to where a login lives; never paste it.
+  </div>
+
+  <div class="story">
+    <span class="lbl">Why this one exists</span>
+    <p>On Dec 15 <a href="https://www.instagram.com/reel/DhGbw3kiihw/">I hit my Claude five-hour
+      limit</a> in the middle of the work. So I told a second AI to dive into what it was working
+      on that day and pick up any tasks that were still open. It found some open tasks and got some
+      things done. Is it as powerful as my main setup? No. <b>But the work kept moving while I
+      waited out the limit.</b></p>
+    <p>That only works because my work lives in plain files any AI can open, not locked inside one
+      chat. I didn't know anything about file structure either. I pointed my AIs at free teaching
+      and had them build it. <b>The smallest version is one note in the folder.</b></p>
+  </div>
+
+  <h2 class="part">Part 1 &mdash; What you're working on</h2>
+  <div class="seed">
+    <span class="lbl">The project, in one line</span>
+    <input type="text" id="projText" placeholder="e.g. plan the garage cleat wall">
+    <span class="lbl">Where the files live</span>
+    <input type="text" id="whereText" placeholder="e.g. Google Drive folder called Garage">
+    <p class="hint">One folder beats five apps. If it's scattered, name the main place.</p>
+  </div>
+
+  <h2 class="part">Part 2 &mdash; Where it stands</h2>
+  <div class="seed">
+    <span class="lbl">Done (separate with ;)</span>
+    <input type="text" id="doneText" placeholder="e.g. measured the wall; picked the plywood">
+    <span class="lbl">Open (separate with ;)</span>
+    <input type="text" id="openText" placeholder="e.g. cut list; find the studs">
+    <span class="lbl">The very next step</span>
+    <input type="text" id="nextText" placeholder="e.g. make the cut list for one 8-foot sheet">
+    <span class="lbl">House rules (optional)</span>
+    <input type="text" id="rulesText" placeholder="e.g. metric is fine; keep it under $100">
+  </div>
+
+  <h2 class="part">Part 3 &mdash; Your note</h2>
+  <div class="spec" id="spec">
+    <span class="lbl" id="oLabel">Your note</span>
+    <p class="fine">Save this as <b>HANDOFF.md</b> (or any text file) in the project folder. Update
+      the Done, Open and Next lines when you stop for the day.</p>
+    <div class="note" id="oNote"></div>
+    <div class="help" id="oWarn" hidden>
+      <b>Something in your boxes looks private</b> (a password, key, card, account or Social Security
+      number). Take it out before you save or share this note. Write where it lives instead, like
+      &ldquo;login is in my password manager.&rdquo;
+    </div>
+  </div>
+
+  <h2 class="part">Before you stop for the day &mdash; the 3-line test</h2>
+  <ul class="check">
+    <li><b>1 · Could a stranger tell what this is?</b>One line. If it takes a paragraph, the project is two projects.</li>
+    <li><b>2 · Could they tell what's open?</b>Done and open, written down, not remembered.</li>
+    <li><b>3 · Could they take the next step without asking you?</b>If not, the next step isn't small enough yet.</li>
+  </ul>
+
+  <div class="callbox">
+    <span class="lbl">Leave the note: the AI prompt</span>
+    <p class="means">Paste this into any AI along with the note (or point it at the folder). It
+      reads where things stand, does only the next step, asks before anything that can't be
+      undone, and hands you back an updated note.</p>
+    <div class="ask" id="oAsk"></div>
+  </div>
+
+  <div class="callbox">
+    <span class="lbl">The boulder question</span>
+    <p class="means">Name one person whose work would stall if they got sick tomorrow. <b>Now make
+      the call.</b> Ask: &ldquo;If someone had to pick up your project tomorrow, where would they
+      start?&rdquo;</p>
+  </div>
+
+  <div class="actions">
+    <button id="copyNote" type="button">Copy the note</button>
+    <button id="copyBtn" class="ghost" type="button">Copy the AI prompt</button>
+    <button id="resetBtn" class="ghost" type="button">Start over</button>
+  </div>
+  <div class="said" id="said" role="status" aria-live="polite"></div>
+
+  <p class="cta">The note format and the 3-line test are my own synthesis from how I run my
+    projects. It works with any AI that can read a text file, and no AI is as good as another at
+    everything. A note doesn't make a weaker AI stronger. It just means the work doesn't start
+    from zero.</p>
+
+  <dl class="titleblock">
+    <div class="tb"><dt>Protocol</dt><dd>LEAVE THE NOTE</dd></div>
+    <div class="tb"><dt>Tool</dt><dd>22 of 22</dd></div>
+    <div class="tb"><dt>Open items</dt><dd class="red" id="nOpen">0</dd></div>
+    <div class="tb"><dt>By</dt><dd class="red">@nicksdadhax</dd></div>
+  </dl>
+
+  <!--TAIL-->
+  <div class="tail">
+  <a class="tail-next" href="7-layers-of-why.html">
+    <span class="k">Read next</span>
+    <b>Tool 01 &mdash; 7 Layers of Why</b>
+    <span class="s">The note says what's next. This one goes under it: why the project matters to
+      you, seven layers down.</span>
+  </a>
+  <section class="optin" id="next">
+    <h2>What I ask</h2>
+    <p class="plain">That was free and nothing here sits behind an email. If it was
+      useful, here's the whole exchange: <b>send it to one or two people who'd use it
+      too.</b> That's it. I'm trusting you with it, you pass it on.</p>
+    <p class="plain">Want the next one before anyone else? I'm building an interest
+      list &mdash; no selling, no sequence, your address goes nowhere.
+      <a href="index.html#next">Exactly what that means, in plain words.</a></p>
+    <p class="fine">The list itself isn't open yet &mdash; I'm still setting it up, and
+      I'd rather say that than put up a box that doesn't work. The ask above stands
+      either way, and it's the one that matters. If you want to tell me what to build
+      next, my DMs are open.</p>
+    <div class="ctas">
+      <a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a>
+    </div>
+  </section>
+  </div>
+  <!--/TAIL-->
+
+  <p class="cta">Free. This tool asks you for nothing: no gate, no email, no
+    analytics. A week from now, <b>DM me who picked up your note</b>.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  // Example modeled on Nick's reel setup (raws dropped in a folder, a queue file, a playbook, a log).
+  var EX = { projText: "Reel loop: cut, caption and post my phone takes, 3 a day",
+    whereText: "One folder: raw takes in, a queue file, a playbook, a log",
+    doneText: "Today's three reels queued; captions checked",
+    openText: "Two new takes need a first cut; one caption needs a fact-check",
+    nextText: "Read the log, take the oldest open take, cut it",
+    rulesText: "Nothing posts without a review pass" };
+  var IDS = ["projText", "whereText", "doneText", "openText", "nextText", "rulesText"];
+  // Shapes of things that never belong in a note an AI reads. Warn, don't block.
+  var PRIVATE = /(password|passcode|\bpin\b|api[ _-]?key|\b\d{3}-\d{2}-\d{4}\b|\b(?:\d[ -]?){12,19}\b|routing|account (no|number|#))/i;
+  var KEY = "ndh-handoff-v1";
+  var $ = function (id) { return document.getElementById(id); };
+  var said = $("said");
+  var touched = false;
+  function val(id) { var v = $(id).value.trim(); return v || (touched ? "" : EX[id]); }
+  function list(id) { return val(id).split(";").map(function (s) { return s.trim(); }).filter(Boolean); }
+  function today() { var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function bullets(a, empty) { return a.length ? a.map(function (s) { return "- " + s; }).join("\n") : "- " + empty; }
+  function noteText() {
+    var rules = list("rulesText");
+    return [
+      "# HANDOFF: " + (val("projText") || "[the project in one line]"),
+      "Updated: " + today(),
+      "",
+      "## Where things live",
+      val("whereText") || "[the main folder]",
+      "",
+      "## Done",
+      bullets(list("doneText"), "[nothing yet]"),
+      "",
+      "## Open",
+      bullets(list("openText"), "[what's still open]"),
+      "",
+      "## Next step",
+      val("nextText") || "[the very next step, small enough to do without asking]",
+      "",
+      "## House rules",
+      "- Ask before anything that sends, posts, spends, signs or deletes.",
+      rules.map(function (s) { return "- " + s; }).join("\n"),
+      "",
+      "## Never in this note",
+      "Passwords, keys, card or account numbers, SSNs, private details about other people."
+    ].filter(function (l, i, a) { return !(l === "" && a[i - 1] === ""); }).join("\n").replace(/\n\n\n+/g, "\n\n");
+  }
+  function promptText() {
+    return [
+      "Below is the hand-off note for a project I'm working on (or read HANDOFF.md in the folder I've shared).",
+      "",
+      "1. In three lines: what this project is, what's open, and the next step.",
+      "2. Do the next step only. Nothing else.",
+      "3. Ask me before anything that sends, posts, spends, signs or deletes.",
+      "4. If anything in the note looks like a password, key, account number or private detail",
+      "   about another person, stop and flag it. Don't use it.",
+      "5. When you finish, give me the updated note: move what you did to Done, and write the new Next step.",
+      "",
+      "--- HANDOFF ---",
+      noteText()
+    ].join("\n");
+  }
+  function draw() {
+    $("oNote").textContent = noteText();
+    $("oAsk").textContent = promptText();
+    $("oWarn").hidden = !PRIVATE.test(IDS.map(function (id) { return $(id).value; }).join(" "));
+    $("nOpen").textContent = list("openText").length;
+    $("oLabel").textContent = touched ? "Your note" : "The example: mine. Fill in yours above.";
+  }
+  function save() {
+    try {
+      // sessionStorage, NOT localStorage: same promise as every tool on the site.
+      var o = {}; IDS.forEach(function (id) { o[id] = $(id).value; });
+      sessionStorage.setItem(KEY, JSON.stringify(o));
+    } catch (e) {}
+  }
+  function load() {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (!d || typeof d !== "object") return;
+    IDS.forEach(function (id) { if (typeof d[id] === "string") $(id).value = d[id].slice(0, 500); });
+    touched = IDS.some(function (id) { return $(id).value.trim(); });
+  }
+  IDS.forEach(function (id) {
+    $(id).addEventListener("input", function () { touched = IDS.some(function (x) { return $(x).value.trim(); }); draw(); save(); });
+  });
+  function copyText(text, okMsg) {
+    function fallback() {
+      var t = document.createElement("textarea"); t.value = text;
+      t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { said.textContent = okMsg; },
+        function () { fallback(); said.textContent = okMsg; });
+    } else { fallback(); said.textContent = okMsg; }
+  }
+  $("copyNote").addEventListener("click", function () { copyText(noteText(), "Copied. Save it in the project folder. Leave the note."); });
+  $("copyBtn").addEventListener("click", function () { copyText(promptText(), "Copied. Paste it into any AI."); });
+  $("resetBtn").addEventListener("click", function () {
+    IDS.forEach(function (id) { $(id).value = ""; }); touched = false;
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    draw(); said.textContent = "Cleared. Back to the example."; window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  load(); draw();
+  window.__handoff = { noteText: noteText, promptText: promptText, PRIVATE: PRIVATE };   // for the engine check
+})();
+</script>
+</body>
+</html>

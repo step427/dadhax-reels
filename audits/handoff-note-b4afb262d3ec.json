@@ -1,0 +1,28 @@
+{
+ "page": "handoff-note.html",
+ "sha": "b4afb262d3ec",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7.8 phone screens of scroll.",
+  "DENSE: 1061 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1061,
+  "pageHeightPx": 6329,
+  "screens": 7.8,
+  "longestBlockWords": 20,
+  "links": 9
+ },
+ "fills": {
+  "projText": "plan the garage cleat wall",
+  "whereText": "Google Drive folder called Garage",
+  "doneText": "measured the wall; picked the plywood",
+  "openText": "cut list; find the studs",
+  "nextText": "make the cut list for one 8-foot sheet",
+  "rulesText": "keep it under 100 dollars"
+ },
+ "audited": "2026-12-20T13:45:36+00:00"
+}
