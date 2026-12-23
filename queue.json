@@ -7412,6 +7412,42 @@
       "sam_verdict": "POST 2026-12-23",
       "topic_class": "utility",
       "source_raw": "yt:3HlrrBse7ig"
+    },
+    {
+      "file": "ig-yt-cakeflip.mp4",
+      "title": "Leftover cake? A bowl and its lid, flipped, is a cake carrier",
+      "status": "pending",
+      "earliest": "2026-12-23",
+      "caption": "Hey Dad,\n\nYou've got leftover cake and no cake carrier. A big bowl with a lid is one, upside down.\n\nSet the lid on the counter and use it as the tray. Slide the cake onto it. Turn the bowl over the cake and press it down onto the lid.\n\nFollow so you've got this for the next cake.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover (open shop-catalog slot, holiday)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-23",
+      "topic_class": "utility",
+      "source_raw": "yt:rNwrh_F4NMQ"
+    },
+    {
+      "file": "ig-1226-toterack.mp4",
+      "not_before": "2026-12-26",
+      "title": "Where do the Christmas totes go? One 2x4 rack",
+      "status": "pending",
+      "earliest": "2026-12-26",
+      "caption": "Hey Dad,\n\nYou get the Christmas totes out once a year, and they never go back as neat as they came out. One 2x4 rack gives every tote its own slot.\n\nEach slot is at least 27\" x 18\", so a tote slides out without unstacking the ones on top. Slats are 3.75\" apart. Treated 2x4 feet where the rack touches concrete. My verticals are 85.5\" for a 9 ft basement. Measure your ceiling, ducts and pipes before you cut.\n\nBefore you load it, screw the top to the wall framing or a ceiling joist. A 7 ft rack full of totes can tip, and kids climb.\n\n*Fact check: my lumber came off the big box store's discount pile. The prices on screen were mine at the time, and that pile changes by store and by day.\n\nFollow so it's here when you build it.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely (open shop-catalog slot Sat 12/26)",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-23",
+      "topic_class": "utility",
+      "source_raw": "yt:BGzs6TYcr1U",
+      "hypothesis": "If the tote rack opens on the loaded wall under a Christmas-totes hook and runs 9.8s instead of 19.8s, then % watched beats the parent's 20.6%, because the parent lost viewers at 4s before the rack was shown full.",
+      "recut_of": "ig-yt-toterack.mp4",
+      "kind": "old"
     }
   ]
 }
