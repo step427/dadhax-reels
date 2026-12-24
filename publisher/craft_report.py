@@ -38,6 +38,7 @@ HISTORY = STATS / "history.jsonl"
 QUEUE = REPO / "queue.json"
 REPORT = STATS / "CRAFT.md"
 RULES = STATS / "CUT-RULES.md"
+INSIGHTS = STATS / "insights.jsonl"   # 12/24: one row per reel per night while it is under 15 days old
 DIMS = (("topic", "topic"), ("len", "duration"), ("kind", "fresh/catalog"),
         ("cover", "cover"), ("collab", "collab"))
 LEN_ORDER = ("under 20s", "20-35s", "35-50s", "50-70s", "over 70s")
@@ -271,7 +272,8 @@ def main():
     hist = latest_by_permalink()
     tok = publish.creds()["META_ACCESS_TOKEN"]
     publish._REDACT.append(tok)           # runs in Actions now, and this repo's logs are public
-    joined, why = [], ""
+    joined, why, fresh = [], "", []
+    today = datetime.date.today().isoformat()
     cache = json.loads(DURCACHE.read_text(encoding="utf-8")) if DURCACHE.exists() else {}
     cache_at_start = dict(cache)
 
@@ -298,6 +300,22 @@ def main():
         if awt and dur:
             rec["retention"] = min(100.0, (awt / 1000.0) / dur * 100.0)
         joined.append(rec)
+        try:
+            age = (datetime.datetime.now(datetime.timezone.utc)
+                   - datetime.datetime.fromisoformat(p["posted_at"])).total_seconds() / 3600
+        except (KeyError, ValueError, TypeError):
+            age = None
+        if ins and age is not None and age < 15 * 24:
+            fresh.append({"day": today, "age_h": round(age, 1), "file": p.get("file"),
+                          "permalink": p["permalink"], "topic": rec["topic"], "dur_s": dur,
+                          "views": ins.get("views"), "reach": ins.get("reach"), "saves": ins.get("saved"),
+                          "shares": ins.get("shares"), "awt_s": round(awt / 1000, 1) if awt else None})
+    # The API only reports counts as they are NOW, so a 48-hour or 7-day read exists only if we
+    # write it down that night. Same-day re-runs replace the day's rows, never double them.
+    if fresh:
+        old = [l for l in INSIGHTS.read_text(encoding="utf-8").splitlines()
+               if l.strip() and json.loads(l)["day"] != today] if INSIGHTS.exists() else []
+        INSIGHTS.write_text(chr(10).join(old + [json.dumps(r) for r in fresh]) + chr(10), encoding="utf-8")
 
     L = ["# Craft report - engagement by how the reel was CUT", "",
          f"Joined **{len(joined)}** posted reels (queue.json x history.jsonl on permalink).", ""]
