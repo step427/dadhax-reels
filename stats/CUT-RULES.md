@@ -12,6 +12,21 @@ _Written by `publisher/craft_report.py` on **2026-12-24** from **387** posted re
 4. **cover** — **NO LEVER** — 2 pts is noise; spend no effort here. default cover 41% (n=212) · custom cover 39% (n=175)
 5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 40% (n=381) · collab 36% (n=6, thin)
 
+## Length inside each topic (read this before using the duration lever)
+
+| topic | length | n | % watched | seconds watched | median views | reach 1,000 views |
+|---|---|---|---|---|---|---|
+| utility | under 20s | 126 | 52% | 7.7s | 896 | 48% |
+| utility | 20-35s | 45 | 42% | 11.0s | 505 | 40% |
+| utility | 35-50s | 37 | 38% | 15.2s | 557 | 46% |
+| utility | 50-70s | 20 | 37% | 19.2s | 1276 | 55% |
+| talk | under 20s | 48 | 45% | 6.9s | 150 | 6% |
+| talk | 20-35s | 44 | 29% | 7.3s | 145 | 5% |
+| talk | 35-50s | 24 | 23% | 8.9s | 140 | 0% |
+| talk | 50-70s | 15 | 16% | 9.9s | 111 | 0% |
+
+_Never shorten a complete how-to to win % watched: compare seconds and views in its own topic first._
+
 **Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). The duration lever above is % watched; for utility, watch seconds grow with length. Rules: Rook `_Skills/reel-loop.md` §3a.
 
 **Beats before seconds** (Nick, 2026-12-10). Length is an OUTPUT. Cut filler first. Then every beat left must be one of: hook, a step/point, proof, payoff, CTA. If it is, it stays, even past the ceiling; Sam names each over-ceiling beat in the verdict. Still over 60s with every beat earning its place = split into Part 1/Part 2 or long-form, never a silent trim.

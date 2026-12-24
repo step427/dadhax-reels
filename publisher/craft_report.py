@@ -232,6 +232,27 @@ def cut_rules(joined):
          f"files — an uncommitted re-run is erased by the next checkout (the n=100 run was, 9/08).", "",
          "## Levers, biggest first", ""]
     L += [f"{i}. **{lab}** — {line}" for i, (_, lab, line) in enumerate(levers, 1)]
+    # 2026-12-24: the pooled length lever is confounded by topic (short reels are mostly utility),
+    # so show length INSIDE each topic, with seconds watched and views beside % watched.
+    cell = defaultdict(list)
+    for j in joined:
+        if "retention" in j and j.get("ig_reels_avg_watch_time"):
+            cell[(j["topic"], j["len"])].append(j)
+    rows = []
+    for t in ("utility", "talk"):
+        for b in LEN_ORDER:
+            g = cell.get((t, b), [])
+            if len(g) >= THIN:
+                rows.append(f"| {t} | {b} | {len(g)} "
+                            f"| {statistics.median(x['retention'] for x in g):.0f}% "
+                            f"| {statistics.median(x['ig_reels_avg_watch_time'] for x in g) / 1000:.1f}s "
+                            f"| {statistics.median(x.get('views') or 0 for x in g):.0f} "
+                            f"| {100 * sum((x.get('views') or 0) >= 1000 for x in g) / len(g):.0f}% |")
+    if rows:
+        L += ["", "## Length inside each topic (read this before using the duration lever)", "",
+              "| topic | length | n | % watched | seconds watched | median views | reach 1,000 views |",
+              "|---|---|---|---|---|---|---|", *rows, "",
+              "_Never shorten a complete how-to to win % watched: compare seconds and views in its own topic first._"]
     # Nick 2026-10-05: % watched falls with length by construction; utility watch SECONDS grow with it
     L += ["", "**Standing exception — hands-and-tools how-tos run 35-60s** (Nick, 2026-10-05). "
           "The duration lever above is % watched; for utility, watch seconds grow with length. "
