@@ -61,6 +61,7 @@ REST_DAYS = 14       # a reel's whole family (original + recuts + reposts) rests
 RECENT_DAYS = 14     # Nick: "the last week or two"
 RETENTION = REPO / "stats" / "retention.json"   # per-reel views; the reel loop rewrites it weekly
 TIER_DAYS = 15       # rotation step: rested 60d+ goes before 45d, before 30d, before 15d
+WEAK_PCT = 35        # 12/24: a reel that last held under 35% was pushed 1 of 6 times on repost, the rest 21 of 25
 ECHO_LOOKBACK = 6    # a pick that shares a subject word with the last 6 posts waits its turn
 
 # Minnesota calendar. Matched on TITLE + FILE only: captions mention canoes and
@@ -255,9 +256,26 @@ def bank(q, now):
     # Longest-rested tier first, so the bank turns over before anything repeats.
     # Inside a tier: not an echo of the last few posts, in season, utility (it
     # medians 7x talk on this account), then reach, then likes.
-    out.sort(key=lambda x: (-x[2]["tier"], x[2]["echo"], not x[2]["season"],
+    # First of all: a reel people left early waits behind every other pick. Demoted, never
+    # dropped, so a slot that would have posted still posts.
+    weak = weak_files()
+    out.sort(key=lambda x: (x[1]["file"] in weak, -x[2]["tier"], x[2]["echo"], not x[2]["season"],
                             x[1].get("topic_class") != "utility", -x[2]["views"], -x[0]))
     return out
+
+
+def weak_files():
+    """Files whose latest measured run held under WEAK_PCT of the reel. Fails open to none."""
+    try:
+        rows = json.loads(RETENTION.read_text(encoding="utf-8"))["reels"]
+        last = {}
+        for r in sorted(rows, key=lambda r: r["posted_at"]):
+            if r.get("ratio_pct") is not None:
+                last[r["file"]] = r["ratio_pct"]
+        return {f for f, pct in last.items() if pct < WEAK_PCT}
+    except Exception as e:
+        print(f"fallback: hold check skipped ({e!r})", file=sys.stderr)
+        return set()
 
 
 def _rest_by_title(out, items, now):
