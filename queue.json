@@ -7392,7 +7392,7 @@
     {
       "file": "ig-yt-bladeflip.mp4",
       "title": "Planer leaving lines? Rotate the blade (DW735)",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-23",
       "caption": "Hey Dad,\n\nYou can fix the lines your DW735 is leaving, and these knives have a second edge before you buy new ones.\n\n1. Unplug it.\n2. T30 bit, torque low so you don't strip the screws. Cover off.\n3. Take out the 3 red thumb screws. Rotate the dust port up and slide it out to the side.\n4. Push the clutch down and hold it, then turn the cutter head with a piece of scrap wood.\n5. Loosen the blade guard. Use a magnet to lift out the guard and rotate the blade. Mine's on the end of the T30 wrench.\n6. Finger tighten the guard, then snug it up.\n7. Dust port back in, rotated down to closed. Thumb screws back in. Cover on.\n\nSame on all 3 knives.\n\nNext time the planer leaves a line, you won't remember where you saw this. Follow and you won't have to.\n\nDad disclaimer: that's my hand turning the cutter head. The manual says use a piece of scrap wood. Use the scrap wood.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover (open shop-catalog slot)",
@@ -7403,7 +7403,11 @@
       ],
       "sam_verdict": "POST 2026-12-23",
       "topic_class": "utility",
-      "source_raw": "yt:DkNA14mno6o"
+      "source_raw": "yt:DkNA14mno6o",
+      "permalink": "https://www.instagram.com/reel/DhWAQKOuHuF/",
+      "posted_at": "2026-12-24T13:56:43-06:00",
+      "src_commit": "4e0785a8f449440f5d6441c0ce116733e50928d8",
+      "fb_page_video_id": "1193583389785307"
     },
     {
       "file": "ig-yt-bikerack.mp4",
