@@ -7460,7 +7460,7 @@
     {
       "file": "ig-1223-snow2.mp4",
       "title": "Kids helped shovel the driveway? Then the snowblower got a turn",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-24",
       "caption": "Hey Dad,\n\nThe kids helped shovel. \"My guess is about two inches right now sitting on my driveway on average.\" Plus the banks \"the kids made as they tried to help.\"\n\nThen I got my turn. The clock on screen is real: 8 minutes 45 seconds for this stretch. I cut some of the middle, the clock kept counting. Then the battery went back on the charger, ready for the next one.\n\nIt's the DeWalt 60V 21-inch single-stage. No affiliate link, I just use it.\n\nSave this for the next time the kids help shovel.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OPEN shop slot (arc Thu 12/24, utility)",
@@ -7471,7 +7471,11 @@
       ],
       "sam_verdict": "POST 2026-12-23",
       "topic_class": "utility",
-      "source_raw": "PXL_20261223_225444468.mp4"
+      "source_raw": "PXL_20261223_225444468.mp4",
+      "permalink": "https://www.instagram.com/reel/DhUilWosmVL/",
+      "posted_at": "2026-12-24T00:18:15-06:00",
+      "src_commit": "11f7884f5c48eb8001469aebd6dbcc428bbc9621",
+      "fb_page_video_id": "1504601738474842"
     }
   ]
 }
