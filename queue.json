@@ -7493,6 +7493,38 @@
       "posted_at": "2026-12-24T00:18:15-06:00",
       "src_commit": "11f7884f5c48eb8001469aebd6dbcc428bbc9621",
       "fb_page_video_id": "1504601738474842"
+    },
+    {
+      "file": "ig-yt-threeplates.mp4",
+      "title": "3 plates of leftovers? Heat them in one microwave run",
+      "status": "pending",
+      "earliest": "2026-12-25",
+      "caption": "Hey Dad,\n\nYou've got three plates of leftovers and one microwave. Flat, they take up the whole tray and there's no room to turn. So go up.\n\nSet an empty jar on the tray, lid off, and put a plate on top. Do the same with a small bowl. The last plate goes on the tray. Give the tray a slow spin by hand first, to check nothing hits the walls.\n\nUse a jar, bowl and plates that are safe for the microwave. Three plates need more time than one, so check the middle of each before you serve it.\n\nFollow so it's here for the leftovers.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover (open shop-catalog slot, holiday leftovers)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-24",
+      "topic_class": "utility",
+      "source_raw": "yt:ciKW9_-3QYY"
+    },
+    {
+      "file": "ig-yt-doubleboil.mp4",
+      "title": "Cheese burning in the pan? Put a bowl on a pot",
+      "status": "pending",
+      "earliest": "2026-12-25",
+      "caption": "Hey Dad,\n\nYou turn around for a second and the cheese is stuck to the pan. Put a bowl on a pot instead.\n\nPut an inch or two of water in the pot and get it steaming. Set a bowl on top that's wider than the pot, so it sits on the rim and doesn't touch the water. Put the cheese in the bowl and stir. Steam does the melting, not the burner.\n\nIt works for chocolate too. Keep the water out of the chocolate or it turns grainy. The bowl gets hot, so wear the mitt.\n\nDad disclaimer: that's a glass bowl on my stove. Pyrex says keep their glass off the stovetop. A steel bowl does the same job.\n\nFollow so it's here when you melt chocolate.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover (open shop-catalog slot)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-24",
+      "topic_class": "utility",
+      "source_raw": "yt:C87i6VNL3jA"
     }
   ]
 }
