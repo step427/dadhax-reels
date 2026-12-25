@@ -10,10 +10,10 @@ whenever cover is under 2 days. A re-cut sets `recut_of` to the file below.
 
 | # | Likes | Reel | Posted | Raw to re-cut from | What it says |
 |---|---|---|---|---|---|
-| 1 | 5 | `ig-1221-stopblock.mp4` | 2026-12-21 | `20260816_104525.mp4` | You've got a stack of pieces to cut the same length. Instead of pulling out the tape measu |
-| 2 | 45 | `ig-diy-woodfiller.mp4` | 2026-08-28 | `n/a` | Wood filler you can't buy in a store: glue plus the sawdust off the board you're filling. |
-| 3 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
-| 4 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
-| 5 | 26 | `ig-0817-pencil.mp4` | 2026-08-21 | `20260816_105629.mp4` | You can measure perfectly and still be off, and it isn't the tape's fault. |
+| 1 | 14 | `ig-1224-snowwall.mp4` | 2026-12-24 | `PXL_20261224_132155600.mp4` | Christmas Eve morning. Garage door goes up, and there's a wall of snow standing right behi |
+| 2 | 5 | `ig-1221-stopblock.mp4` | 2026-12-21 | `20260816_104525.mp4` | You've got a stack of pieces to cut the same length. Instead of pulling out the tape measu |
+| 3 | 45 | `ig-diy-woodfiller.mp4` | 2026-08-28 | `n/a` | Wood filler you can't buy in a store: glue plus the sawdust off the board you're filling. |
+| 4 | 31 | `ig-diy-bagbowl.mp4` | 2026-08-15 | `n/a` | No bowl, no problem, no dishes after. |
+| 5 | 26 | `ig-0817-fingers.mp4` | 2026-08-20 | `20260816_104525.mp4` | The scariest second on a miter saw isn't the cut. It's after it. |
 
-_Updated 2026-12-24 00:17 Central. Bar: 5+ likes; recent = last 14 days._
+_Updated 2026-12-25 13:45 Central. Bar: 5+ likes; recent = last 14 days._
