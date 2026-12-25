@@ -17,7 +17,7 @@ _Written by `publisher/craft_report.py` on **2026-12-25** from **390** posted re
 | topic | length | n | % watched | seconds watched | median views | reach 1,000 views |
 |---|---|---|---|---|---|---|
 | utility | under 20s | 128 | 52% | 7.8s | 950 | 49% |
-| utility | 20-35s | 46 | 41% | 10.8s | 558 | 39% |
+| utility | 20-35s | 46 | 41% | 10.8s | 569 | 39% |
 | utility | 35-50s | 37 | 38% | 15.2s | 557 | 46% |
 | utility | 50-70s | 20 | 37% | 19.2s | 1278 | 55% |
 | talk | under 20s | 48 | 45% | 6.9s | 150 | 6% |
