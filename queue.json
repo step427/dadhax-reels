@@ -845,6 +845,7 @@
     },
     {
       "file": "ig-0816r-revscrew.mp4",
+      "no_repost": true,
       "title": "The no-split screw trick: reverse first",
       "status": "posted",
       "source_raw": "20260816_125145+104525.mp4",
@@ -1399,6 +1400,7 @@
     },
     {
       "file": "ig-0907-screws.mp4",
+      "no_repost": true,
       "title": "The screw trick that stops splits",
       "topic_class": "utility",
       "source_raw": "20260816_125043.mp4+20260816_125145.mp4",
@@ -3494,6 +3496,7 @@
     },
     {
       "file": "ig-1011-poly.mp4",
+      "no_repost": true,
       "title": "Poly every side, bottom first",
       "status": "posted",
       "earliest": "2026-10-12",
@@ -3712,6 +3715,7 @@
     },
     {
       "file": "ig-1014-glue.mp4",
+      "no_repost": true,
       "title": "Super glue + painter's tape = a one-minute clamp",
       "status": "posted",
       "earliest": "2026-10-15",
@@ -3733,6 +3737,7 @@
     },
     {
       "file": "ig-1014-coat2.mp4",
+      "no_repost": true,
       "title": "Don't rush the next coat: 220, then wait",
       "status": "posted",
       "earliest": "2026-10-15",
@@ -4921,6 +4926,7 @@
     },
     {
       "file": "ig-yt-hitchfix.mp4",
+      "no_repost": true,
       "title": "Fix a rattling hitch: clamp it tight",
       "status": "posted",
       "earliest": "2026-11-06",
