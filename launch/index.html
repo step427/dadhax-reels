@@ -40,6 +40,12 @@
   .btn:hover { background: var(--panel-up); }
   .btn.primary { background: var(--signal); border-color: var(--signal); color: var(--carbon); }
   .btn.primary:hover { background: var(--signal-d); }
+  .btn.glint { position: relative; animation: breathe 3.2s ease-in-out infinite; }
+  .btn.glint::after { content: ""; position: absolute; inset: -5px; border-radius: 10px; padding: 2px; background: conic-gradient(from var(--a), transparent 0 80%, #e8eaed 92%, transparent 100%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: orbit 3.2s linear infinite; pointer-events: none; }
+  @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+  @keyframes orbit { to { --a: 360deg; } }
+  @keyframes breathe { 0%,100% { box-shadow: 0 0 0 2px rgba(200,205,212,.25); } 50% { box-shadow: 0 0 0 4px rgba(232,234,237,.7); } }
+  @media (prefers-reduced-motion: reduce) { .btn.glint, .btn.glint::after { animation: none; } }
 
   .draft { display: inline-block; margin-top: .8rem; border-left: 3px solid #e8a33d; background: #2a2010; color: #f0c98a; font: 500 .8rem/1.45 var(--mono); padding: .5rem .7rem; }
   .draft-strip { background: #2a2010; color: #f0c98a; text-align: center; font: 500 .8rem/1.4 var(--mono); padding: .5rem 1rem; }
@@ -64,6 +70,7 @@
   summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
   summary::after { content: "+"; font-family: var(--mono); color: var(--graphite); }
   details[open] summary::after { content: "-"; }
+  details.more { margin-top: 1rem; border-top: 1px solid var(--hair); }
   details p { color: var(--soft); max-width: 44rem; }
   .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 2.2rem; max-width: 720px; }
   .door { text-align: left; background: var(--panel); border: 1px solid var(--hair); border-radius: 10px; padding: 1.2rem 1.2rem 1.3rem; color: var(--bone); font: inherit; cursor: pointer; transition: border-color .2s, background .2s; }
@@ -166,6 +173,8 @@
       <p class="tag">AI systems for local founders · Washington County, MN</p>
       <h1>You started a business to do the work.<br><span class="muted">Not the second shift.</span></h1>
       <p class="lead">The posting, the follow-up texts, the website, the reminders. I build the systems that run them, so you get your evenings back. Plain English, built for you, and you own every login.</p>
+      <p style="margin-top:1.4rem"><a class="btn primary glint" href="#talk">Book a free 30-minute coffee</a></p>
+      <p class="muted" style="font-size:.9rem;margin-top:.7rem">Mondays and Fridays in Washington County, or by video.</p>
       <p style="margin-top:1.2rem"><a class="ig" href="https://www.instagram.com/nicksdadhax/" target="_blank" rel="noopener">@nicksdadhax · watch me build it in public</a></p>
       <div class="doors" role="group" aria-label="What do you run?">
         <button class="door" type="button" data-door="trades" aria-pressed="true"><span class="tag">I run a trade</span><h3>Builders, lawn, snow, sprinklers, remodelers</h3><p>The calls you miss on a roof are jobs someone else books.</p></button>
@@ -207,11 +216,13 @@
       <div>
         <p class="tag">Why me</p>
         <h2>I'm a home care physical therapist who invests in real estate. Time is the thing I never have.</h2>
-        <p class="lead">I was inconsistent with posting. Not lazy. Nobody wants to be glued to their phone, the guy who whips it out instead of being present.</p>
+        <details class="more"><summary>I was inconsistent with posting. Not lazy.</summary>
+        <p class="lead">Nobody wants to be glued to their phone, the guy who whips it out instead of being present.</p>
         <p class="lead">So I built a posting machine that does it for me, and it still grows.</p>
         <p class="quote">"Anytime I get an idea, one to two minutes, I drop it in a shared folder. My AI edits, posts and tags. It kept posting while I was completely off grid."</p>
         <p class="lead">Why me: 12 months in a founder coaching program built on the book <i>Buy Back Your Time</i>, learning these systems, then running them in my own businesses. I treat patients and I hire contractors, so I build what I'd want from both sides of the counter.</p>
         <p class="lead"><b>The point isn't more work.</b> It's the hours back for the roles nobody can hire out: the parent at the game, the spouse at dinner, the neighbor who shows up.</p>
+        </details>
         <div class="guard" style="margin-top:1.4rem">
           <p class="tag">No gatekeeping</p>
           <p style="margin-top:.5rem">Want my posting machine, prompt and all? DM me <b>MACHINE</b> on Instagram and I'll send it right over. You don't even need to talk to me.</p>
@@ -256,7 +267,7 @@
           <h3>Launch Partner</h3>
           <ul><li>Up to 3 hours of changes a month</li><li>One 60-minute working call</li><li>One new workflow automated each month</li></ul>
           <p class="price">$450<small>/mo</small></p>
-          <p class="sub">6-month term · $2,700 total · your website built at cost when you sign on</p>
+          <p class="sub">Month to month · cancel with 30 days' notice · your website built at cost when you sign on</p>
           <p class="sub" style="color:var(--soft)">Not more software. A person: setup, coaching and one accountable neighbor.</p>
           <a class="btn" href="#talk" style="margin-top:1.2rem;text-align:center">Ask about it</a>
         </div>

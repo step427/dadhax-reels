@@ -1,0 +1,26 @@
+{
+ "page": "index.html",
+ "sha": "7d953c368e56",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8.4 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "words": 564,
+  "pageHeightPx": 6820,
+  "screens": 8.4,
+  "longestBlockWords": 7,
+  "links": 6
+ },
+ "fills": {
+  "nm": "Pat",
+  "biz": "ExampleRoofing",
+  "drain": "Answeringleads",
+  "em": "pat@example.com",
+  "ph": "6125550100",
+  "rate": "75"
+ },
+ "audited": "2026-12-26T02:58:06+00:00"
+}
