@@ -10,3 +10,6 @@ _private/
 *.pem
 client_secret*.json
 .claude/
+
+# kid-check contact sheets are private scratch: never publish (audit 2026-12-25)
+*_kidsheet/
