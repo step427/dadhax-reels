@@ -7622,7 +7622,7 @@
     {
       "file": "ig-1224-nohands.mp4",
       "title": "Lost on homedepot.com again? Look, no hands",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-26",
       "caption": "Hey Dad,\n\nSurfing homedepot.com is distracting.\n\n\"It is driving for me.\" That's Claude, working the browser and going through cabinets for our mudroom while I hold the camera.\n\n\"See, look, I got no hands.\"\n\nIt bought back my time.\n\nComment STARTAI and I'll send you my free start page.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7634,7 +7634,11 @@
       "sam_verdict": "POST 2026-12-24",
       "topic_class": "talk",
       "source_raw": "20260905_142054.mp4",
-      "not_before": "2026-12-26"
+      "not_before": "2026-12-26",
+      "permalink": "https://www.instagram.com/reel/DhZq03pPsUi/",
+      "posted_at": "2026-12-26T00:06:23-06:00",
+      "src_commit": "0cc29d93ece37ccf1fd14f9b6d53de89623428bb",
+      "fb_page_video_id": "1021038340626854"
     },
     {
       "file": "ig-1224-strap.mp4",
