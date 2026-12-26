@@ -1,136 +1,472 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nick Stephens — @nicksdadhax</title>
-<meta name="description" content="A dad building out loud: garage builds, AI that gives you hours back, and real estate on the way to financial freedom. Free tools, no gate.">
-<link rel="stylesheet" href="hub.css">
-<link rel="stylesheet" href="site.css">
+<title>NicksDadHax | AI systems for local founders + free tools</title>
+<meta name="description" content="AI systems for local trades and health-care founders. Your website, follow-up and posting built for you, so you get your evenings back. Built by Nick Stephens, DPT and real estate investor.">
+<meta name="theme-color" content="#0F0E0B">
+<link rel="canonical" href="https://nicksdadhax.com/">
+<meta property="og:title" content="NicksDadHax | AI systems for local founders">
+<meta property="og:description" content="AI systems for trades and health-care founders in Washington County, MN, plus free tools every Tuesday. Coffee's on me. So is the book.">
+<meta property="og:image" content="https://nicksdadhax.com/launch/vsl-poster.jpg">
+<meta property="og:url" content="https://nicksdadhax.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F0E0B'/%3E%3Cpath d='M8 22V10h4l4 7 4-7h4v12' stroke='%23FFC629' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --carbon:#0F0E0B; --panel:#17150F; --panel-up:#1E1B14; --hair:#302B21; --bone:#F4F0E6; --graphite:#8F887A; --signal:#FFC629; --signal-d:#C8930F; --soft:#cfc8b8;
+    --mono: ui-monospace,"SF Mono",SFMono-Regular,"Cascadia Mono","Roboto Mono",Menlo,Consolas,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--carbon); color: var(--bone); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  h1, h2, h3 { margin: 0; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 800; }
+  h2 { font-size: clamp(1.9rem, 4.2vw, 2.9rem); font-weight: 800; }
+  h3 { font-size: 1.25rem; font-weight: 700; }
+  p { margin: .8rem 0 0; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 64px 0; border-top: 1px solid var(--hair); }
+  .tag { font: 600 .74rem/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--signal); }
+  .muted { color: var(--graphite); }
+  .lead { font-size: 1.15rem; color: var(--soft); max-width: 38rem; }
+  :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+
+  /* Yellow grammar: ONE solid yellow block per page = the call button. Everything else is outline or mono. */
+  .btn { display: inline-block; border: 1px solid var(--bone); border-radius: 6px; background: transparent; color: var(--bone); font: 600 .9rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 1rem 1.3rem; text-decoration: none; cursor: pointer; }
+  .btn:hover { background: var(--panel-up); }
+  .btn.primary { background: var(--signal); border-color: var(--signal); color: var(--carbon); }
+  .btn.primary:hover { background: var(--signal-d); }
+  .btn.glint { position: relative; animation: breathe 3.2s ease-in-out infinite; }
+  .btn.glint::after { content: ""; position: absolute; inset: -5px; border-radius: 10px; padding: 2px; background: conic-gradient(from var(--a), transparent 0 80%, #e8eaed 92%, transparent 100%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: orbit 3.2s linear infinite; pointer-events: none; }
+  @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+  @keyframes orbit { to { --a: 360deg; } }
+  @keyframes breathe { 0%,100% { box-shadow: 0 0 0 2px rgba(200,205,212,.25); } 50% { box-shadow: 0 0 0 4px rgba(232,234,237,.7); } }
+  @media (prefers-reduced-motion: reduce) { .btn.glint, .btn.glint::after { animation: none; } }
+
+  .draft { display: inline-block; margin-top: .8rem; border-left: 3px solid #e8a33d; background: #2a2010; color: #f0c98a; font: 500 .8rem/1.45 var(--mono); padding: .5rem .7rem; }
+  .draft-strip { background: #2a2010; color: #f0c98a; text-align: center; font: 500 .8rem/1.4 var(--mono); padding: .5rem 1rem; }
+
+  header { border-bottom: 1px solid var(--hair); }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .logo { display: inline-block; padding: 14px 0; font: 700 1rem/1 var(--mono); letter-spacing: .04em; text-decoration: none; }
+  .logo span { color: var(--signal); }
+  header nav a { font: 500 .8rem var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--graphite); text-decoration: none; margin-left: 1.4rem; }
+  header nav a:hover { color: var(--bone); }
+  @media (max-width: 700px) { header nav { display: none; } section { padding: 48px 0; } }
+
+  .hero { padding: 56px 0 72px; border-top: 0; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .vsl { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--hair); background: #000; aspect-ratio: 9/16; max-height: 640px; margin-left: auto; }
+  .vsl video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vsl-cap { font: 500 .82rem var(--mono); color: var(--graphite); margin-top: .6rem; text-align: right; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 24px; } .vsl { max-height: 440px; margin: 0 auto; } .vsl-cap { text-align: center; } .door p { display: none; } .tier:not(.best) ul, .tier:not(.best) .sub, #packages .chips { display: none; } }
+  .ig { display: inline-flex; align-items: center; gap: .45rem; font: 600 .82rem var(--mono); color: var(--bone); text-decoration: none; border: 1px solid var(--hair); border-radius: 999px; padding: .45rem .8rem; }
+  .ig:hover { border-color: var(--graphite); }
+  details { border-bottom: 1px solid var(--hair); padding: 1rem 0; }
+  summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  summary::after { content: "+"; font-family: var(--mono); color: var(--graphite); }
+  details[open] summary::after { content: "-"; }
+  details.more { margin-top: 1rem; border-top: 1px solid var(--hair); }
+  details p { color: var(--soft); max-width: 44rem; }
+  .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 2.2rem; max-width: 720px; }
+  .door { text-align: left; background: var(--panel); border: 1px solid var(--hair); border-radius: 10px; padding: 1.2rem 1.2rem 1.3rem; color: var(--bone); font: inherit; cursor: pointer; transition: border-color .2s, background .2s; }
+  .door:hover { border-color: var(--graphite); }
+  .door[aria-pressed="true"] { border-color: var(--bone); background: var(--panel-up); }
+  .door .tag { color: var(--graphite); }
+  .door[aria-pressed="true"] .tag { color: var(--signal); }
+  .door h3 { margin-top: .5rem; }
+  .door p { font-size: .92rem; color: var(--graphite); margin-top: .35rem; }
+  @media (max-width: 560px) { .doors { grid-template-columns: 1fr; } }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  @media (max-width: 860px) { .two { grid-template-columns: 1fr; gap: 28px; } }
+  .shift { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+  .shift li { background: var(--panel); border: 1px solid var(--hair); border-radius: 8px; padding: .8rem 1rem; font: 500 .95rem/1.4 var(--mono); color: var(--soft); }
+  .shift li b { color: var(--bone); font-weight: 600; }
+
+  /* Calculator */
+  .calc { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 1.6rem; }
+  .row { display: grid; grid-template-columns: 1fr 4.5rem; gap: .4rem 1rem; align-items: center; padding: .7rem 0; border-bottom: 1px dashed var(--hair); }
+  .row label { font-size: .95rem; }
+  .row output { font: 600 .95rem var(--mono); text-align: right; color: var(--bone); }
+  .row input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: var(--bone); }
+  .rate { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; font-size: .95rem; }
+  .rate input { width: 6rem; background: var(--carbon); color: var(--bone); border: 1px solid var(--hair); border-radius: 6px; padding: .55rem .7rem; font: 600 1rem var(--mono); }
+  .result { margin-top: 1.4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stat { background: var(--carbon); border: 1px solid var(--hair); border-radius: 10px; padding: 1rem; }
+  .stat b { display: block; font: 800 2.2rem/1 var(--sans); letter-spacing: -.02em; }
+  .stat span { font: 500 .78rem var(--mono); color: var(--graphite); text-transform: uppercase; letter-spacing: .08em; }
+
+  /* Story */
+  .quote { border-left: 2px solid var(--signal); padding: .2rem 0 .2rem 1.1rem; margin: 1.2rem 0 0; font: 500 1.15rem/1.5 var(--mono); color: var(--bone); }
+  .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 2rem; }
+  .proof div { padding: .8rem !important; }
+  .proof div { background: var(--panel); border: 1px solid var(--hair); border-radius: 10px; padding: 1.1rem; }
+  .proof b { display: block; font: 800 1.9rem/1 var(--sans); }
+  .proof span { font-size: .85rem; color: var(--graphite); }
+  @media (max-width: 700px) { .proof b { font-size: 1.4rem !important; } }
+
+  /* Steps */
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .steps li { counter-increment: s; background: var(--panel); border: 1px solid var(--hair); border-radius: 10px; padding: 1.2rem; }
+  .steps li::before { content: "0" counter(s); display: block; font: 600 .8rem var(--mono); color: var(--signal); margin-bottom: .6rem; }
+  .steps p { font-size: .92rem; color: var(--graphite); margin-top: .4rem; }
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
+
+  /* Pricing */
+  .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 2.2rem; align-items: stretch; }
+  .tier { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 1.6rem; position: relative; }
+  .tier.best { border-color: var(--bone); background: var(--panel-up); }
+  .tier .flag { position: absolute; top: -11px; left: 1.2rem; background: var(--carbon); border: 1px solid var(--bone); border-radius: 4px; font: 600 .68rem var(--mono); letter-spacing: .12em; text-transform: uppercase; padding: .25rem .5rem; }
+  .tier ul { list-style: none; padding: 0; margin: 1rem 0 1.2rem; display: grid; gap: .45rem; font-size: .95rem; color: var(--soft); }
+  .tier li::before { content: "+ "; color: var(--graphite); font-family: var(--mono); }
+  .price { margin-top: auto; font: 800 2.4rem/1 var(--sans); letter-spacing: -.02em; }
+  .price small { font: 500 .85rem var(--mono); color: var(--graphite); letter-spacing: 0; }
+  .tier .sub { font: 500 .82rem var(--mono); color: var(--graphite); margin-top: .4rem; }
+  @media (max-width: 860px) { .tiers { grid-template-columns: 1fr; } .tier.best { order: -1; } }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; padding: 0; list-style: none; }
+  .chips li { border: 1px solid var(--hair); border-radius: 999px; padding: .4rem .8rem; font: 500 .82rem var(--mono); color: var(--soft); }
+
+  .founding { margin-top: 2rem; background: var(--panel); border: 1px dashed var(--graphite); border-radius: 12px; padding: 1.4rem 1.6rem; }
+
+  /* Health-care guardrail */
+  .guard { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 1.4rem 1.6rem; margin-top: 1.6rem; }
+
+  /* Form */
+  form, .sent { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 1.6rem; }
+  form label { display: block; font: 500 .8rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--graphite); margin-top: 1rem; }
+  form input, form select, form textarea { width: 100%; margin-top: .35rem; background: var(--carbon); color: var(--bone); border: 1px solid var(--hair); border-radius: 8px; padding: .8rem .9rem; font: 400 1rem var(--sans); }
+  form textarea { min-height: 64px; resize: vertical; }
+  form input:focus, form select:focus, form textarea:focus { outline: 2px solid var(--bone); border-color: transparent; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  @media (max-width: 560px) { .pair { grid-template-columns: 1fr; } }
+  .err { color: #ff8a7a; font-size: .9rem; margin-top: .8rem; }
+  .hp { position: absolute; left: -9999px; }
+  pre.out { white-space: pre-wrap; background: var(--carbon); border: 1px dashed #e8a33d; color: #f0c98a; border-radius: 8px; padding: .8rem; font: .8rem/1.5 var(--mono); }
+
+  footer { border-top: 1px solid var(--hair); padding: 40px 0 60px; font: 500 .82rem/1.7 var(--mono); color: var(--graphite); }
+  footer a { color: var(--soft); }
+
+  details.fold { margin-top: 1.4rem; border-top: 1px solid var(--hair); }
+  details.fold > summary { font: 600 .9rem/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--bone); min-height: 44px; align-items: center; }
+  details.fold .doors { margin-top: 1rem; } details.fold .calc, details.fold .tiers { margin-top: 1rem; }
+  .tool-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 1rem; }
+  .tool { display: block; background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 1.2rem; text-decoration: none; color: var(--bone); }
+  .tool:hover { border-color: var(--graphite); }
+  .tool h3 { margin-top: .5rem; }
+  .tool p { font-size: .92rem; color: var(--graphite); margin-top: .4rem; }
+  @media (max-width: 860px) { .tool-grid { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
 </head>
 <body>
-<div class="sheet">
 
-  <nav class="nav">
-    <div class="navtop">
-      <a class="brand" href="index.html">@nicksdadhax</a>
-      <span class="meta">Free tools · no gate</span>
-    </div>
-    <div class="navlinks">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="diy.html">DIY</a>
-      <a href="ai.html">AI</a>
-      <a href="realestate.html">Real estate</a>
-      <a href="kits.html">Kits</a>
-    </div>
-  </nav>
 
-  <div class="hello">
-    <img src="nick.jpg" alt="Nick Stephens, smiling, in a ball cap" width="112" height="112">
-    <div class="who"><b>Nick Stephens</b>Dad · physical therapist · first-time investor · Cottage Grove, MN</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="./">NICKS<span>DAD</span>HAX / launch partner</a>
+    <nav aria-label="Main"><a href="#tools">Free tools</a><a href="dadhax.html">DadHax</a><a href="#week">Your week</a><a href="#story">Why me</a><a href="#packages">Packages</a><a href="#talk">Talk</a></nav>
   </div>
+</header>
 
-  <header>
-    <h1>Here's me.<span class="of">Here's what I'm working on.</span></h1>
-    <p class="dek">You've got more in you than your calendar allows. Same here. So I build in
-      the open: the garage projects, the AI that gives me hours back, the houses. Everything
-      that works lands on this site, free, so it costs you less than it cost me.</p>
-  </header>
+<main id="top">
 
-  <!-- VIDEO SLOT 1: 60-second hello, Nick to camera. Recorded later; never placeholder footage. -->
-  <div class="vslot">Video slot: 60-second hello (Nick records)</div>
-
-  <h2>Pick what you're building</h2>
-  <div class="tiles">
-    <a class="tile diy" href="diy.html">
-      <span class="k">01 · DIY dad stuff</span>
-      <span class="t">Build it this weekend</span>
-      <span class="s">Garage builds and shop math, turned into free tools that hand you a cut list instead of a headache.</span>
-      <span class="now">The Cleat Wall, plus 22 free tools</span>
-    </a>
-    <a class="tile ai" href="ai.html">
-      <span class="k">02 · AI for life, business and beyond</span>
-      <span class="t">Get your hours back</span>
-      <span class="s">How I use AI to run the work after the work, at home and in business, and how I set it up for small business owners.</span>
-      <span class="now">My posting machine runs 3 reels a day, hands-off</span>
-    </a>
-    <a class="tile re" href="realestate.html">
-      <span class="k">03 · Real estate &amp; financial freedom</span>
-      <span class="t">Buy your time back</span>
-      <span class="s">My first flip with the numbers left in, and what I'm learning about property as a way to own your time.</span>
-      <span class="now">One Old House, start to finish</span>
-    </a>
-  </div>
-  <p class="muted" style="margin-top:12px;font-size:15px">Want the build plans to print and take to the garage? <a href="kits.html">The kits shelf →</a></p>
-
-  <section class="join" id="next">
-    <h2>Get what I build next</h2>
-    <p>One email when something new is worth your time: a tool, a kit, a lesson I paid for so you don't have to.
-      The tools stay free and ungated either way. This list is the only thing on the site that asks for anything.</p>
-
-    <div id="pending">
-      <p class="fine">The list opens soon, and I'd rather say so than put up a box that doesn't work.
-        Until then, DM me and I'll send you the next one myself.</p>
-      <div class="ctas"><a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a></div>
+  <!-- HERO: reader is the hero. Negative force = the second shift. -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+      <p class="tag">AI systems for local founders · Washington County, MN</p>
+      <h1>You started a business to do the work.<br><span class="muted">Not the second shift.</span></h1>
+      <p class="lead">The posting, the follow-up texts, the website, the reminders. I build the systems that run them, so you get your evenings back. Plain English, built for you, and you own every login.</p>
+      <p style="margin-top:1.4rem"><a class="btn primary glint" href="#talk">Book a free 30-minute coffee</a></p>
+      </div>
+      <div>
+        <div class="vsl"><video controls playsinline preload="metadata" poster="launch/vsl-poster.jpg" aria-label="Nick's story: I was the bottleneck. 1 minute 49 seconds, captioned."><source src="launch/vsl.mp4" type="video/mp4"></video></div>
+        <p class="vsl-cap">1:49 · my story, in my words · captioned</p>
+      </div>
     </div>
-
-    <form id="joinForm" novalidate hidden>
-      <div class="two">
-        <div><label for="fn">First name</label><input id="fn" name="fname" type="text" autocomplete="given-name" required></div>
-        <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
-      </div>
-      <label>What you're building (pick any)</label>
-      <div class="lanes">
-        <label class="chk"><input type="checkbox" name="lane" value="diy"> DIY and garage builds</label>
-        <label class="chk"><input type="checkbox" name="lane" value="ai"> AI for life and business</label>
-        <label class="chk"><input type="checkbox" name="lane" value="realestate"> Real estate and financial freedom</label>
-      </div>
-      <div class="hp" aria-hidden="true"><label for="hw_check">Leave empty</label><input id="hw_check" name="hw_check" type="text" tabindex="-1" autocomplete="off"></div>
-      <label class="chk" style="margin-top:12px"><input type="checkbox" id="ok" required> Yes, email me when something new is up. Unsubscribe anytime.</label>
-      <button type="submit">Send me the next one</button>
-      <p class="msg" id="msg" aria-live="polite"></p>
-    </form>
   </section>
 
-  <footer>
-    <p>Own a house in Washington or Dakota County, MN and need it gone?
-      <a href="houses.html">I buy houses</a> &mdash; and I'll tell you if you shouldn't sell me yours.</p>
-    <p>Hand-built, nothing tracking you: <a href="https://github.com/step427/dadhax-reels">view source</a>.</p>
-  </footer>
-</div>
+  <!-- PAIN + INSTRUMENT: the buyback calculator -->
+  <section id="week">
+    <div class="wrap two">
+      <div>
+        <p class="tag">The second shift</p>
+        <h2 id="painTitle">The work after the work.</h2>
+        <p class="lead" id="painLead"></p>
+      </div>
+      <details class="fold calcfold"><summary id="calcTitle">Buy back your week</summary>
+        <div class="doors" role="group" aria-label="What do you run?">
+          <button class="door" type="button" data-door="trades" aria-pressed="true"><span class="tag">I run a trade</span><h3>Builders, lawn, snow, sprinklers, remodelers</h3><p>The calls you miss on a roof are jobs someone else books.</p></button>
+          <button class="door" type="button" data-door="health" aria-pressed="false"><span class="tag">I run a practice</span><h3>Clinics, PTs, NPs, chiropractors, wellness</h3><p>You trained for patients, not for Instagram.</p></button>
+        </div>
+      <div class="calc" aria-labelledby="calcTitle">
+        <p class="muted" style="margin-top:.4rem;font-size:.92rem">Slide each one to the hours you spend in a normal week.</p>
+        <div id="rows"></div>
+        <div class="rate"><label for="rate">What's one hour of your time worth?</label><span>$</span><input id="rate" type="number" inputmode="numeric" min="10" max="1000" value="75"></div>
+        <div class="result" aria-live="polite">
+          <div class="stat"><b id="hrs">0</b><span>hours you spend a year</span></div>
+          <div class="stat"><b id="usd">$0</b><span>what those hours are worth</span></div>
+        </div>
+        <p class="muted" style="font-size:.85rem;margin-top:1rem">Your own estimate of where your time goes today. It isn't a promise of hours saved. On the call we pick which of these to take off your plate first.</p>
+      </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- GUIDE: Nick's story, in his own words -->
+  <section id="story">
+    <div class="wrap two">
+      <div>
+        <p class="tag">Why me</p>
+        <h2>I'm a home care physical therapist who invests in real estate. Time is the thing I never have.</h2>
+        <details class="more"><summary>I was inconsistent with posting. Not lazy.</summary>
+        <p class="lead">I was inconsistent with posting. Not lazy. Nobody wants to be glued to their phone, the guy who whips it out instead of being present.</p>
+        <p class="lead">So I built a posting machine that does it for me, and it still grows.</p>
+        <p class="quote">"Anytime I get an idea, one to two minutes, I drop it in a shared folder. My AI edits, posts and tags. It kept posting while I was completely off grid."</p>
+        <p class="lead">Why me: 12 months in a founder coaching program built on the book <i>Buy Back Your Time</i>, learning these systems, then running them in my own businesses. I treat patients and I hire contractors, so I build what I'd want from both sides of the counter.</p>
+        <p class="lead"><b>The point isn't more work.</b> It's the hours back for the roles nobody can hire out: the parent at the game, the spouse at dinner, the neighbor who shows up.</p>
+        <div class="guard" style="margin-top:1.4rem">
+          <p class="tag">No gatekeeping</p>
+          <p style="margin-top:.5rem">Want my posting machine, prompt and all? DM me <b>MACHINE</b> on Instagram and I'll send it right over. You don't even need to talk to me.</p>
+          <a class="btn" href="https://ig.me/m/nicksdadhax" target="_blank" rel="noopener" style="margin-top:1rem">DM @nicksdadhax</a>
+        </div>
+        <p style="margin-top:1.2rem"><a class="ig" href="https://www.instagram.com/nicksdadhax/" target="_blank" rel="noopener">@nicksdadhax · watch me build it in public</a></p>
+        </details>
+      </div>
+      <div>
+        <div class="proof" style="margin-top:0">
+          <div><b>3</b><span>reels a day, hands-off</span></div>
+          <div><b>15</b><span>free tools, no gate</span></div>
+          <div><b>1 day</b><span>to build a clinic site + video</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES: best value center on desktop, first on phones -->
+  <section id="packages">
+    <div class="wrap">
+      <p class="tag">Packages</p>
+      <h2>Pick where to start.</h2>
+      <p class="lead">Fixed prices, written scope, no surprise bills. Software is billed to you at cost, in your name.</p>
+      <details class="fold"><summary>Launch Blueprint · Launch Kit · Launch Partner</summary>
+      <div class="tiers">
+        <div class="tier">
+          <p class="tag" style="color:var(--graphite)">Start here</p>
+          <h3>Launch Blueprint</h3>
+          <ul><li>90-minute time audit</li><li>Your tool stack, picked for you</li><li>A written 30-day plan</li></ul>
+          <p class="price">$750 <small>one time</small></p>
+          <a class="btn" href="#talk" style="margin-top:1.2rem;text-align:center">Ask about it</a>
+        </div>
+        <div class="tier best">
+          <span class="flag">Best value</span>
+          <p class="tag">Built for you</p>
+          <h3>Launch Kit</h3>
+          <ul><li>Website + domain, live in days</li><li>Lead form that lands in your phone</li><li>The posting machine, set up and running</li></ul>
+          <p class="price">$2,500 <small>one time</small></p>
+          <p class="sub">A freelance site alone runs $1,500 to $5,000</p>
+          <a class="btn" href="#talk" style="margin-top:1.2rem;text-align:center">Ask about it</a>
+        </div>
+        <div class="tier">
+          <p class="tag" style="color:var(--graphite)">Keep it running</p>
+          <h3>Launch Partner</h3>
+          <ul><li>Up to 3 hours of changes a month</li><li>One 60-minute working call</li><li>One new workflow automated each month</li></ul>
+          <p class="price">$450<small>/mo</small></p>
+          <p class="sub">Month to month · cancel with 30 days' notice · your website built at cost when you sign on</p>
+          <p class="sub" style="color:var(--soft)">Not more software. A person: setup, coaching and one accountable neighbor.</p>
+          <a class="btn" href="#talk" style="margin-top:1.2rem;text-align:center">Ask about it</a>
+        </div>
+      </div>
+      <ul class="chips"><li>Add-on: Automation Sprint $750</li><li>Add-on: Content Day $600</li><li>Just a call a month: Office Hours $150/mo</li><li>Coming: Founders Table group coaching</li></ul>
+      <div class="founding">
+        <p class="tag">Founding clients</p>
+        <h3 style="margin-top:.5rem">The first five businesses get 50% off for 12 months.</h3>
+        <p class="muted">In return: once it's working, a 60-second video about what changed. You keep the rate whatever you say.</p>
+      </div>
+      </details>
+      <details class="fold" id="faq"><summary>What people ask me first.</summary>
+        <p class="tag" style="margin-top:.4rem">Straight answers</p>
+        <details><summary>I'm not a tech person.</summary><p>Good. You don't need to be. I build it, I explain it in plain English, and your jobs are small: film a short clip, approve posts, answer the leads it hands you.</p></details>
+        <details><summary>What if I want out?</summary><p>Every account is in your name from day one: domain, website, email, social. Cancel with 30 days' notice and you keep all of it.</p></details>
+        <details><summary>Is it safe for a health-care practice?</summary><p>I only build the marketing side. Patient data stays in tools that sign a HIPAA business associate agreement, and I set those up on a screen-share while you're logged in.</p></details>
+      </details>
+    </div>
+  </section>
+
+  <!-- HEALTH-CARE GUARDRAIL (shown for the practice door) -->
+  <section id="guardSec" hidden>
+    <div class="wrap">
+      <p class="tag">For health-care founders</p>
+      <h2>I never touch your patient data.</h2>
+      <div class="guard">
+        <p style="margin-top:0">I build the marketing side: website, founding list, social posting, emails to people who aren't patients yet. Your clinical tools (EHR, scribe, patient texting) come from vendors that sign a HIPAA business associate agreement, and I set them up on a screen-share while you're logged in. Rule we put on the wall: no patient information in any AI tool without a BAA.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- THE OTHER HALF: DadHax free tools, embedded from toolbox.html (newest three, live) -->
+  <section id="tools">
+    <div class="wrap">
+      <p class="tag">Free tools · no gate · one a week</p>
+      <h2>The other half of the site: <span class="muted">free tools for dads who build things.</span></h2>
+      <details class="fold"><summary>Open all the free tools</summary>
+      <p class="lead">Every Tuesday I ship one free tool from what I'm working on. No email wall, no catch.</p>
+      <div class="tool-grid" id="toolGrid">
+        <a class="tool" href="toolbox.html"><span class="tag">Toolbox</span><h3>Open all the free tools</h3><p>Self-interviews, cut lists, money splits and more.</p></a>
+      </div>
+      </details>
+      <p style="margin-top:1.4rem"><a class="btn" href="toolbox.html">See every tool</a> <a class="btn" href="dadhax.html" style="margin-left:.4rem">The DadHax story</a></p>
+    </div>
+  </section>
+
+
+  <!-- CALL TO ACTION: the one solid yellow button on the page -->
+  <section id="talk">
+    <div class="wrap two">
+      <div>
+        <p class="tag">Talk</p>
+        <h2>Coffee's on me. So is the book.</h2>
+        <p class="lead">Thirty minutes, free, in Washington County. You leave with the first thing to automate and a copy of <i>Buy Back Your Time</i>.</p>
+        <p class="muted" style="font-size:.9rem">Mondays and Fridays. Not local? We'll meet by video and I'll send the audiobook.</p>
+      </div>
+      <div>
+        <form id="talkForm" novalidate>
+          <div class="pair">
+            <div><label for="nm">Your name</label><input id="nm" name="name" type="text" autocomplete="name" required></div>
+            <div><label for="biz">Business</label><input id="biz" name="business" type="text" autocomplete="organization" required></div>
+          </div>
+          <label for="kind">What you run</label>
+          <select id="kind" name="kind"><option value="trades">A trade</option><option value="health">A practice</option><option value="other">Something else</option></select>
+          <label for="drain">What eats your week?</label>
+          <textarea id="drain" name="drain" placeholder="Answering leads at night, posting, the website..."></textarea>
+          <div class="pair">
+            <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="ph">Phone (I call back fast)</label><input id="ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="muted" style="font-size:.82rem;margin-top:1rem">Health-care folks: please don't include patient details.</p>
+          <p class="err" id="err" role="alert" hidden></p>
+          <button class="btn primary" type="submit" style="width:100%;margin-top:1rem">Book my free consult + book</button>
+        </form>
+        <div class="sent" id="sent" tabindex="-1" hidden>
+          <p class="tag">Got it</p>
+          <h3 style="margin-top:.5rem" id="sentTitle">Thanks.</h3>
+          <p class="muted">I call back fast, usually the same day. Watch for a call from a 763 number.</p>
+          <pre class="out" id="out"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">NicksDadHax · Nick Stephens, DPT · Cottage Grove, MN · <a href="https://www.instagram.com/nicksdadhax/" target="_blank" rel="noopener">@nicksdadhax</a></p>
+    <p style="margin:.2rem 0 0">Free tools, no gate, one a week: <a href="https://step427.github.io/dadhax-reels/toolbox.html">the toolbox</a></p>
+    <p style="margin:.2rem 0 0">Not legal, tax or medical advice. Results depend on your business and how much you use the system.</p>
+  </div>
+</footer>
+
 <script>
-/* Old deep links pointed at homepage sections that are real pages now. */
-(function(){
-  if (location.hash === '#tools') location.replace('toolbox.html');
-  if (location.hash === '#houses') location.replace('houses.html');
-})();
-if (/[?&]slots\b/.test(location.search)) document.body.classList.add('slots');
-/* The list. LIST_LIVE flips to true once the 'dadhax' form exists in Nick's form script
-   (one entry + a sheet; see the hand-over memo). Until then the honest DM block shows.
-   ?list in the URL shows the form for testing. */
-(function(){
-  var LIST_LIVE = false;
+  var DOORS = {
+    trades: {
+      title: 'The work after the work.',
+      lead: 'You spend the day on the job, then the night on your phone. Every unanswered call is a job someone else books.',
+      list: ['<b>9 pm:</b> texting back the leads you missed on the roof', '<b>Sunday:</b> trying to post the job you finished Thursday', '<b>Always:</b> the quote you meant to send'],
+      jobs: 'Snap the finished job, approve posts, call back the leads the system hands you.',
+      rows: [['Posting jobs to social', 3], ['Texting back leads and following up on quotes', 4], ['Scheduling and reminders', 2], ['Writing estimates and invoices', 3], ['Website and Google profile', 1]]
+    },
+    health: {
+      title: 'Charting at home was bad enough.',
+      lead: 'You trained for patients, not for Instagram, booking emails and no-show calls. The business side quietly takes your evenings.',
+      list: ['<b>After clinic:</b> answering "do you have openings?" messages', '<b>Weekend:</b> the post you swore you\'d write', '<b>Monday:</b> calling the no-shows from last week'],
+      jobs: 'Film one short education clip a week, approve posts, see the new patients the system books.',
+      rows: [['Social posts and patient education', 3], ['Answering inquiries and booking', 3], ['Reminders and no-show follow-up', 2], ['Intake paperwork and forms', 2], ['Website and Google profile', 1]]
+    }
+  };
+  var door = 'trades', rows = document.getElementById('rows'), rate = document.getElementById('rate');
+  function calc() {
+    var h = 0; rows.querySelectorAll('input').forEach(function (i) { h += +i.value; i.parentNode.querySelector('output').textContent = i.value + ' h'; });
+    var yr = h * 50, r = Math.max(0, Math.min(1000, +rate.value || 0));
+    document.getElementById('hrs').textContent = yr.toLocaleString();
+    document.getElementById('usd').textContent = '$' + (yr * r).toLocaleString();
+  }
+  function setDoor(d) {
+    door = d; var D = DOORS[d];
+    document.querySelectorAll('.door').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.door === d ? 'true' : 'false'); });
+    document.getElementById('painTitle').textContent = D.title;
+    document.getElementById('painLead').textContent = D.lead;
+    
+    var jobs = document.getElementById('jobs'); if (jobs) jobs.textContent = D.jobs;
+    rows.innerHTML = D.rows.map(function (r, i) {
+      return '<div class="row"><label for="r' + i + '">' + r[0] + '</label><output for="r' + i + '"></output><input id="r' + i + '" type="range" min="0" max="10" step="1" value="' + r[1] + '"></div>';
+    }).join('');
+    document.getElementById('guardSec').hidden = d !== 'health';
+    document.getElementById('kind').value = d;
+    calc();
+  }
+  document.querySelectorAll('.door').forEach(function (b) { b.addEventListener('click', function () { setDoor(b.dataset.door); document.getElementById('week').scrollIntoView(); }); });
+  rows.addEventListener('input', calc); rate.addEventListener('input', calc);
+  setDoor('trades');
+
+  // Where the lead came from: ?src= on the link wins (e.g. ?src=kit), else the page that sent them here.
+  function leadSource() {
+    var s = new URLSearchParams(location.search).get('src');
+    if (s) return s.slice(0, 60);
+    try { var r = new URL(document.referrer); return r.hostname === location.hostname ? r.pathname : r.hostname; } catch (e) { return 'direct'; }
+  }
+  // Booking form. Empty webhook = draft mode: nothing leaves the page.
   var WEBHOOK = 'https://script.google.com/macros/s/AKfycbzzI0CNMYQmPlhqw5fIgYgqzxS4rWI1-4dvrXQWmDCaM8tA_AkHS3MkGex3VSRAmX6h/exec';
-  var f = document.getElementById('joinForm'), m = document.getElementById('msg');
-  if (!(LIST_LIVE || /[?&]list\b/.test(location.search))) return;
-  document.getElementById('pending').hidden = true; f.hidden = false;
-  f.addEventListener('submit', function(e){
+  var form = document.getElementById('talkForm'), err = document.getElementById('err');
+  form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (f.hw_check.value) { m.textContent = "You're on the list."; return; }
-    var name = f.fname.value.trim(), email = f.email.value.trim();
-    if (!name) { m.textContent = 'Add your first name.'; f.fname.focus(); return; }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { m.textContent = 'That email looks off. Check it?'; f.email.focus(); return; }
-    if (!document.getElementById('ok').checked) { m.textContent = 'Tick the box so I know it is okay to email you.'; return; }
-    var lanes = [].map.call(f.querySelectorAll('input[name=lane]:checked'), function(x){ return x.value; }).join(', ');
-    var btn = f.querySelector('button'); btn.disabled = true; m.textContent = 'Sending...';
-    fetch(WEBHOOK, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' },
-      body: JSON.stringify({ form:'dadhax', name:name, email:email, lanes:lanes, consent:true, joined:new Date().toISOString(), source:'hub' }) })
-      .then(function(r){ return r.json(); })
-      .then(function(j){ if (!j.ok) throw 0; f.reset(); m.textContent = "You're on the list. The next one comes to you first."; })
-      .catch(function(){ m.textContent = "That didn't go through. DM me @nicksdadhax and I'll add you."; })
-      .finally(function(){ btn.disabled = false; });
+    var f = form.elements, email = f.email.value.trim();
+    var msg = !f.name.value.trim() ? 'Please add your name.' : !f.business.value.trim() ? 'What\'s the business called?'
+      : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'Please check your email.'
+      : f.phone.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length !== 10 ? 'Add a 10-digit phone so I can call you back.' : '';
+    if (msg) { err.textContent = msg; err.hidden = false; return; }
+    var hrs = document.getElementById('hrs').textContent;
+    var lead = { name: f.name.value.trim(), business: f.business.value.trim(), kind: f.kind.value, drain: f.drain.value.trim(), email: email, phone: f.phone.value.trim(), calculator_hours_per_year: hrs, sent: new Date().toISOString(), source: leadSource(), page: location.pathname };
+    function done() {
+      document.getElementById('sentTitle').textContent = 'Thanks, ' + lead.name.split(' ')[0] + '.';
+      var out = document.getElementById('out');
+      out.hidden = !!WEBHOOK; out.textContent = 'DRAFT MODE: nothing was sent. Nick would receive:\n' + JSON.stringify(lead, null, 2);
+      form.hidden = true; document.getElementById('sent').hidden = false; document.getElementById('sent').focus();
+    }
+    if (f.company.value || !WEBHOOK) { done(); return; }
+    lead.form = 'launch-partner';
+    // text/plain = no CORS preflight; Apps Script answers {ok:true}
+    fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(lead) })
+      .then(function (r) { return r.json(); }).then(function (j) { if (!j.ok) throw 0; done(); })
+      .catch(function () { err.textContent = 'That didn\'t go through. Text me instead.'; err.hidden = false; });
   });
-})();
+  form.addEventListener('input', function () { err.hidden = true; });
+
+  // Folds: open on desktop (nothing changes there); on a phone they stay shut until tapped.
+  // A link to #packages, #week or #tools opens the fold inside that section.
+  var wide = matchMedia('(min-width: 861px)').matches;
+  function openFor(id) { var sec = id && document.getElementById(id); if (sec) sec.querySelectorAll('details.fold').forEach(function (d) { d.open = true; }); }
+  document.querySelectorAll('details.fold').forEach(function (d) { if (wide) d.open = true; });
+  openFor(location.hash.slice(1)); addEventListener('hashchange', function () { openFor(location.hash.slice(1)); });
+  document.querySelectorAll('.door').forEach(function (b) { b.addEventListener('click', function () { openFor('week'); }); });
+
+  // Newest three tools, straight from the toolbox page, so the front door updates itself every Tuesday.
+  fetch('toolbox.html').then(function (r) { return r.text(); }).then(function (html) {
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var cards = [].slice.call(doc.querySelectorAll('a.card')).filter(function (a) { return /\.html$/.test(a.getAttribute('href') || ''); }).slice(-3).reverse();
+    if (!cards.length) return;
+    document.getElementById('toolGrid').innerHTML = cards.map(function (a) {
+      var t = a.querySelector('b, h2, h3'), p = a.querySelector('.d, p'), sn = a.querySelector('.sheetno'), n = sn ? sn.textContent.trim() : '';
+      return '<a class="tool" href="' + a.getAttribute('href') + '"><span class="tag">Tool ' + (n || '') + '</span><h3>' + (t ? t.textContent.trim() : 'Free tool') + '</h3><p>' + (p ? p.textContent.trim() : '') + '</p></a>';
+    }).join('');
+  }).catch(function () {});
 </script>
 </body>
 </html>

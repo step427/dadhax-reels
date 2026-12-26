@@ -1,0 +1,20 @@
+{
+ "page": "kits.html",
+ "sha": "bea610414f74",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LINE LENGTH: 33 chars/line on mobile (aim 35-45)."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 33,
+  "words": 310,
+  "pageHeightPx": 2370,
+  "screens": 2.9,
+  "longestBlockWords": 0,
+  "links": 12
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:20:57+00:00"
+}

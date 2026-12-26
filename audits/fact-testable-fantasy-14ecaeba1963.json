@@ -1,0 +1,18 @@
+{
+ "page": "fact-testable-fantasy.html",
+ "sha": "14ecaeba1963",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 635,
+  "pageHeightPx": 3587,
+  "screens": 4.4,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:15:29+00:00"
+}

@@ -960,3 +960,10 @@ Checklist lives in `~/.claude/skills/service-site/LEGAL-SECURITY.md`. nicksdadha
 - `decision-forcer.html`: `--fill rev-yes=1 info-no=1 days=90 times=3` (expanded: PASS WITH WARNINGS, 7.4 screens).
 - `stop-block.html`: `--fill "cut=phone at the dinner table" "cost=twenty minutes and a short temper" "when=6:15pm, kitchen" t1=1 "blockdesc=the phone lives on the mudroom charger from 6 to 8" installday=Monday s1=1 s2=1 s3=1 s4=1 callName=Sam` (expanded: PASS WITH WARNINGS, 8 screens).
 None FAILs expanded, so no live defect; all three carry the LONG/DENSE warnings.
+
+## Front door v2 (branch `front-door-swap-1225`, 2026-12-25, BUILD-QUEUE #133) -- NOT merged until Nick says yes
+- `index.html` = the Launch Partner page, built from the LIVE `launch/index.html` (main 1db2082: month to month, one top booking button, Why-me fold) by `ai-launch-partner/site/drafts/build_front.py`. The November `make_front_door.py` built from the stale `site/index.html` draft; do not rerun it or the `front-door-swap-1110` routine.
+- Cut by folding only, his words: doors + calculator under "Buy back your week"; the MACHINE DM offer and the Instagram link inside the Why-me fold; tiers, add-ons and founding deal under "Launch Blueprint · Launch Kit · Launch Partner"; the three FAQs under "What people ask me first." inside the packages section; the newest-three-tools grid (read live from toolbox.html) under "Open all the free tools". Folds open by themselves on desktop (861px+) and when a link targets #week, #packages or #tools.
+- Length: 4483px = 5.5 screens, audit PASS (the 11/10 attempt was 8525px / 10.5 and FAILED). Adding anything visible means folding something else.
+- The DadHax hub moved to `dadhax.html`; every `href="index.html"` on the root pages now points there. `launch/index.html` is a stub that forwards to `/` and keeps `?src=` and `#talk`.
+- Tool ships never edit `index.html` (it updates itself from toolbox.html). `build_log.py` picks `dadhax.html` as Home when that file exists.

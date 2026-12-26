@@ -1,0 +1,20 @@
+{
+ "page": "ai.html",
+ "sha": "b277443709e2",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8.1 phone screens of scroll."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 42,
+  "words": 636,
+  "pageHeightPx": 6595,
+  "screens": 8.1,
+  "longestBlockWords": 8,
+  "links": 19
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:32:30+00:00"
+}

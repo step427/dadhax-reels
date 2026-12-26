@@ -1,0 +1,21 @@
+{
+ "page": "ask-again.html",
+ "sha": "6b41b4c58bfa",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.4 phone screens of scroll.",
+  "DENSE: 1012 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1012,
+  "pageHeightPx": 5208,
+  "screens": 6.4,
+  "longestBlockWords": 56,
+  "links": 10
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:10:34+00:00"
+}

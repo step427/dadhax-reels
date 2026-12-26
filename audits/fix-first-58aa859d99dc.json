@@ -1,0 +1,21 @@
+{
+ "page": "fix-first.html",
+ "sha": "58aa859d99dc",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.6 phone screens of scroll.",
+  "DENSE: 1016 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1016,
+  "pageHeightPx": 5394,
+  "screens": 6.6,
+  "longestBlockWords": 29,
+  "links": 10
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:17:53+00:00"
+}

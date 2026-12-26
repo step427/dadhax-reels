@@ -1,0 +1,13 @@
+{
+ "page": "index.html",
+ "sha": "1ecae298fa37",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "redirect": "https://nicksdadhax.com/",
+  "http": 200
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:02:35+00:00"
+}

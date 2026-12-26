@@ -1,0 +1,21 @@
+{
+ "page": "handoff-note.html",
+ "sha": "74a88ae96e77",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7.9 phone screens of scroll.",
+  "DENSE: 1114 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1114,
+  "pageHeightPx": 6429,
+  "screens": 7.9,
+  "longestBlockWords": 20,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:18:20+00:00"
+}

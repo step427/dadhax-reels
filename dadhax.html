@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Stephens — @nicksdadhax</title>
+<meta name="description" content="A dad building out loud: garage builds, AI that gives you hours back, and real estate on the way to financial freedom. Free tools, no gate.">
+<link rel="stylesheet" href="hub.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="sheet">
+
+  <nav class="nav">
+    <div class="navtop">
+      <a class="brand" href="dadhax.html">@nicksdadhax</a>
+      <span class="meta">Free tools · no gate</span>
+    </div>
+    <div class="navlinks">
+      <a href="dadhax.html" aria-current="page">Home</a>
+      <a href="diy.html">DIY</a>
+      <a href="ai.html">AI</a>
+      <a href="realestate.html">Real estate</a>
+      <a href="kits.html">Kits</a>
+    </div>
+  </nav>
+
+  <div class="hello">
+    <img src="nick.jpg" alt="Nick Stephens, smiling, in a ball cap" width="112" height="112">
+    <div class="who"><b>Nick Stephens</b>Dad · physical therapist · first-time investor · Cottage Grove, MN</div>
+  </div>
+
+  <header>
+    <h1>Here's me.<span class="of">Here's what I'm working on.</span></h1>
+    <p class="dek">You've got more in you than your calendar allows. Same here. So I build in
+      the open: the garage projects, the AI that gives me hours back, the houses. Everything
+      that works lands on this site, free, so it costs you less than it cost me.</p>
+  </header>
+
+  <!-- VIDEO SLOT 1: 60-second hello, Nick to camera. Recorded later; never placeholder footage. -->
+  <div class="vslot">Video slot: 60-second hello (Nick records)</div>
+
+  <h2>Pick what you're building</h2>
+  <div class="tiles">
+    <a class="tile diy" href="diy.html">
+      <span class="k">01 · DIY dad stuff</span>
+      <span class="t">Build it this weekend</span>
+      <span class="s">Garage builds and shop math, turned into free tools that hand you a cut list instead of a headache.</span>
+      <span class="now">The Cleat Wall, plus 22 free tools</span>
+    </a>
+    <a class="tile ai" href="ai.html">
+      <span class="k">02 · AI for life, business and beyond</span>
+      <span class="t">Get your hours back</span>
+      <span class="s">How I use AI to run the work after the work, at home and in business, and how I set it up for small business owners.</span>
+      <span class="now">My posting machine runs 3 reels a day, hands-off</span>
+    </a>
+    <a class="tile re" href="realestate.html">
+      <span class="k">03 · Real estate &amp; financial freedom</span>
+      <span class="t">Buy your time back</span>
+      <span class="s">My first flip with the numbers left in, and what I'm learning about property as a way to own your time.</span>
+      <span class="now">One Old House, start to finish</span>
+    </a>
+  </div>
+  <p class="muted" style="margin-top:12px;font-size:15px">Want the build plans to print and take to the garage? <a href="kits.html">The kits shelf →</a></p>
+
+  <section class="join" id="next">
+    <h2>Get what I build next</h2>
+    <p>One email when something new is worth your time: a tool, a kit, a lesson I paid for so you don't have to.
+      The tools stay free and ungated either way. This list is the only thing on the site that asks for anything.</p>
+
+    <div id="pending">
+      <p class="fine">The list opens soon, and I'd rather say so than put up a box that doesn't work.
+        Until then, DM me and I'll send you the next one myself.</p>
+      <div class="ctas"><a href="https://www.instagram.com/nicksdadhax/"><b>Tell me what to build next</b><span>DM @nicksdadhax</span></a></div>
+    </div>
+
+    <form id="joinForm" novalidate hidden>
+      <div class="two">
+        <div><label for="fn">First name</label><input id="fn" name="fname" type="text" autocomplete="given-name" required></div>
+        <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label>What you're building (pick any)</label>
+      <div class="lanes">
+        <label class="chk"><input type="checkbox" name="lane" value="diy"> DIY and garage builds</label>
+        <label class="chk"><input type="checkbox" name="lane" value="ai"> AI for life and business</label>
+        <label class="chk"><input type="checkbox" name="lane" value="realestate"> Real estate and financial freedom</label>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="hw_check">Leave empty</label><input id="hw_check" name="hw_check" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="ok" required> Yes, email me when something new is up. Unsubscribe anytime.</label>
+      <button type="submit">Send me the next one</button>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Own a house in Washington or Dakota County, MN and need it gone?
+      <a href="houses.html">I buy houses</a> &mdash; and I'll tell you if you shouldn't sell me yours.</p>
+    <p>Hand-built, nothing tracking you: <a href="https://github.com/step427/dadhax-reels">view source</a>.</p>
+  </footer>
+</div>
+<script>
+/* Old deep links pointed at homepage sections that are real pages now. */
+(function(){
+  if (location.hash === '#tools') location.replace('toolbox.html');
+  if (location.hash === '#houses') location.replace('houses.html');
+})();
+if (/[?&]slots\b/.test(location.search)) document.body.classList.add('slots');
+/* The list. LIST_LIVE flips to true once the 'dadhax' form exists in Nick's form script
+   (one entry + a sheet; see the hand-over memo). Until then the honest DM block shows.
+   ?list in the URL shows the form for testing. */
+(function(){
+  var LIST_LIVE = false;
+  var WEBHOOK = 'https://script.google.com/macros/s/AKfycbzzI0CNMYQmPlhqw5fIgYgqzxS4rWI1-4dvrXQWmDCaM8tA_AkHS3MkGex3VSRAmX6h/exec';
+  var f = document.getElementById('joinForm'), m = document.getElementById('msg');
+  if (!(LIST_LIVE || /[?&]list\b/.test(location.search))) return;
+  document.getElementById('pending').hidden = true; f.hidden = false;
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (f.hw_check.value) { m.textContent = "You're on the list."; return; }
+    var name = f.fname.value.trim(), email = f.email.value.trim();
+    if (!name) { m.textContent = 'Add your first name.'; f.fname.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { m.textContent = 'That email looks off. Check it?'; f.email.focus(); return; }
+    if (!document.getElementById('ok').checked) { m.textContent = 'Tick the box so I know it is okay to email you.'; return; }
+    var lanes = [].map.call(f.querySelectorAll('input[name=lane]:checked'), function(x){ return x.value; }).join(', ');
+    var btn = f.querySelector('button'); btn.disabled = true; m.textContent = 'Sending...';
+    fetch(WEBHOOK, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' },
+      body: JSON.stringify({ form:'dadhax', name:name, email:email, lanes:lanes, consent:true, joined:new Date().toISOString(), source:'hub' }) })
+      .then(function(r){ return r.json(); })
+      .then(function(j){ if (!j.ok) throw 0; f.reset(); m.textContent = "You're on the list. The next one comes to you first."; })
+      .catch(function(){ m.textContent = "That didn't go through. DM me @nicksdadhax and I'll add you."; })
+      .finally(function(){ btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+ "page": "side-gig-llc.html",
+ "sha": "c70ba90fc53d",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.7 phone screens of scroll.",
+  "DENSE: 912 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 912,
+  "pageHeightPx": 5477,
+  "screens": 6.7,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:26:05+00:00"
+}

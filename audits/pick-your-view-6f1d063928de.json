@@ -1,0 +1,21 @@
+{
+ "page": "pick-your-view.html",
+ "sha": "6f1d063928de",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 7 phone screens of scroll.",
+  "DENSE: 1031 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1031,
+  "pageHeightPx": 5686,
+  "screens": 7,
+  "longestBlockWords": 22,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:23:30+00:00"
+}

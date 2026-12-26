@@ -119,6 +119,14 @@
   summary::after { content:"+"; font:400 26px var(--sans); color:var(--graphite); }
   details[open] summary::after { content:"–"; }
   details p { color:var(--ink2); margin:10px 0 0; }
+  .jobs details.job { border-bottom:0; padding:14px 0; }
+  .jobs details.job summary { font-size:21px; }
+  .jobs details.job p { font-size:16.5px; }
+  details.box { border-bottom:0; padding:14px 0 0; }
+  details.box summary { font:600 14.5px var(--sans); min-height:44px; }
+  details.box p { font-size:14.5px; }
+  details.more { margin-top:8px; }
+  details.more summary { font:500 clamp(18px,2.2vw,21px)/1.5 var(--sans); color:var(--ink2); }
 
   /* close */
   .close { text-align:center; }
@@ -143,11 +151,11 @@
 <div class="navbar">
   <nav class="nav">
     <div class="navtop">
-      <a class="brand" href="index.html" style="color:var(--bone)">@nicksdadhax</a>
+      <a class="brand" href="dadhax.html" style="color:var(--bone)">@nicksdadhax</a>
       <span class="meta">AI for small business owners</span>
     </div>
     <div class="navlinks">
-      <a href="index.html">Home</a>
+      <a href="dadhax.html">Home</a>
       <a href="diy.html">DIY</a>
       <a href="ai.html" aria-current="page">AI</a>
       <a href="realestate.html">Real estate</a>
@@ -188,10 +196,10 @@
       <h2>What we hand off first</h2>
       <p class="lead">Start with whatever eats your week. Most owners pick one or two of these.</p>
       <div class="jobs">
-        <div class="job"><h3>Getting found</h3><p>A site that works on a phone, a Google profile that's current, and posts that go out without you writing each one.</p></div>
-        <div class="job"><h3>Leads at 9 pm</h3><p>Every form, call and message lands on your phone in one place and gets a reply in minutes, not tomorrow.</p></div>
-        <div class="job"><h3>Content</h3><p>Record one short clip. AI cuts it, captions it and posts it all week. That's the machine I run on my own account.</p></div>
-        <div class="job"><h3>Follow-up and reviews</h3><p>Quotes and reminders go out on time, and happy customers get asked for a review while they're happiest.</p></div>
+        <details class="job"><summary>Getting found</summary><p>A site that works on a phone, a Google profile that's current, and posts that go out without you writing each one.</p></details>
+        <details class="job"><summary>Leads at 9 pm</summary><p>Every form, call and message lands on your phone in one place and gets a reply in minutes, not tomorrow.</p></details>
+        <details class="job"><summary>Content</summary><p>Record one short clip. AI cuts it, captions it and posts it all week. That's the machine I run on my own account.</p></details>
+        <details class="job"><summary>Follow-up and reviews</summary><p>Quotes and reminders go out on time, and happy customers get asked for a review while they're happiest.</p></details>
       </div>
     </div>
   </section>
@@ -232,8 +240,8 @@
           <ul><li>Up to 3 hours of changes a month</li><li>One 60-minute working call</li><li>One new workflow automated each month</li></ul>
           <p class="price">$450 <small>/ month · 6-month term</small></p>
           <!-- WELCOME BOX SLOT: not final, no price until Nick decides (KIT-CHECKOUT-MEMO.md). -->
-          <p class="box"><b>In the works: a welcome box.</b> The book that shaped this program, a phone tripod and clip mic
-            for recording once and posting all week, and a printed quickstart card, mailed when you sign on.</p>
+          <details class="box"><summary>In the works: a welcome box.</summary><p>The book that shaped this program, a phone tripod and clip mic
+            for recording once and posting all week, and a printed quickstart card, mailed when you sign on.</p></details>
           <a class="btn ghost" href="launch/#talk" style="margin-top:16px">Ask about the Partner plan</a>
         </div>
       </div>
@@ -249,9 +257,11 @@
           <p class="eyebrow">Who's building it</p>
           <h2>Time is the thing I never have.</h2>
           <p class="lead">I'm a dad and a home care PT. I was inconsistent with posting, not lazy. I didn't want to be glued to my phone instead of present, so I built a machine that does it for me.</p>
+          <details class="more"><summary>A year in a founder coaching program taught me to buy back my time.</summary>
           <p class="quote">"Any time I get an idea, I drop a one- or two-minute clip in a folder. AI edits it, posts it and tags it.
             It kept posting while I was completely off grid."</p>
-          <p class="lead">A year in a founder coaching program taught me to buy back my time. I treat patients and hire contractors, so I build what I'd want from both sides.</p>
+          <p class="lead">I treat patients and hire contractors, so I build what I'd want from both sides.</p>
+          </details>
         </div>
       </div>
     </div>
@@ -288,7 +298,7 @@
         piece yourself with what I share. Or, if you already know you want it done, <mark>the best day to get it done is today.</mark></p>
       <div class="row">
         <a class="btn" href="launch/#talk">Book a free 30-minute call</a>
-        <a class="btn ghost" href="index.html#next">Get the next free one first</a>
+        <a class="btn ghost" href="dadhax.html#next">Get the next free one first</a>
       </div>
       <p style="margin-top:22px;font-size:16px;color:var(--graphite)">Want a website? <a href="vision/">Show me your vision in five questions</a> and I build from what you see.</p>
     </div>

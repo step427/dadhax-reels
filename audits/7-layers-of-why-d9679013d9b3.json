@@ -1,0 +1,18 @@
+{
+ "page": "7-layers-of-why.html",
+ "sha": "d9679013d9b3",
+ "verdict": "PASS",
+ "fail": [],
+ "warn": [],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 414,
+  "pageHeightPx": 2446,
+  "screens": 3,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {},
+ "audited": "2026-12-26T04:09:43+00:00"
+}
