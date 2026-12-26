@@ -7808,6 +7808,126 @@
       "kind": "old",
       "not_before": "2027-04-01",
       "season": "warm"
+    },
+    {
+      "file": "ig-1225-screw.mp4",
+      "title": "Screw keeps splitting the board?",
+      "status": "pending",
+      "earliest": "2027-01-02",
+      "caption": "Hey Dad,\n\nScrew keeps splitting the board? Try this before you drive it.\n\n1. Dent the wood with the tip of the bit.\n2. Set the screw in the dent and run it in reverse a little bit.\n3. Now drive it in.\n\nNo splits on this board. One board isn't proof, but it should cut down how many you get. It won't stop all of them.\n\nHard wood, or close to the end of a board? Drill a pilot hole first.\n\nI got this one from the YouTube channel DIY Renovision.\n\nDad disclaimer: my fingers are right next to that bit. Go slow, and let go as soon as the screw stands up by itself.\n\nSave this for your next build.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "20260816_125145+104525.mp4",
+      "hypothesis": "Three moves in 14 s hold more than the 31 s version",
+      "recut_of": "ig-0816r-revscrew.mp4",
+      "kind": "old",
+      "not_before": "2027-01-02"
+    },
+    {
+      "file": "ig-1225-coat2.mp4",
+      "title": "Second coat went on streaky?",
+      "status": "pending",
+      "earliest": "2027-01-03",
+      "caption": "Hey Dad,\n\nSecond coat of poly went on streaky? I got impatient and put mine on at about the two-hour mark. The first coat was still a little tacky.\n\n1. Let it dry all the way. Follow the time on your can. Mine was four to six hours. Coat two over a tacky coat can take longer. If the sandpaper gums up instead of making white powder, stop and wait.\n2. Sand it light with 220. Hook up a vacuum and wear a dust mask.\n3. Wipe off the dust. Then put on the next coat.\n\nOily rags and sanding dust from oil-based poly can catch fire on their own. Don't pile them up. Put them in a metal can filled with water, lid on tight, and ask your city where it goes. Empty the vacuum the same day.\n\nDad disclaimer: no mask on me in that shot. Wear yours.\n\nComment COAT and I'll send you the free page that puts a clock time on every coat, so you don't rush coat two like I did.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "PXL_20261011_133453707.mp4",
+      "hypothesis": "Opening on the bad coat holds more than opening on the advice",
+      "recut_of": "ig-1014-coat2.mp4",
+      "kind": "old",
+      "not_before": "2027-01-03"
+    },
+    {
+      "file": "ig-1225-tape.mp4",
+      "title": "No clamp fits that tiny piece?",
+      "status": "pending",
+      "earliest": "2027-01-04",
+      "caption": "Hey Dad,\n\nNo clamp fits that tiny piece? Use painter's tape.\n\nI saw this one on This Old House, from Tom Silva:\n\n1. Put the tape on first, with a tail hanging past the joint.\n2. A couple dots of super glue. (I used more than a couple.)\n3. Fold the piece in and pull the tape tight. The tape is the clamp, and it helps keep glue from bleeding out of the seam.\n4. Give it the time on the tube, then peel the tape off slow.\n\nDad disclaimer: this is for trim and looks. If the joint has to carry weight, use wood glue and real clamps, plus screws. And keep your fingers off the seam. Super glue likes skin too.\n\nSave this for the next piece too small to clamp.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "PXL_20261010_180547125.mp4",
+      "hypothesis": "Opening on the piece and ending on the finished seam holds more",
+      "recut_of": "ig-1014-glue.mp4",
+      "kind": "old",
+      "not_before": "2027-01-04"
+    },
+    {
+      "file": "ig-1225-toothpick.mp4",
+      "title": "Drawer screw just spins?",
+      "status": "pending",
+      "earliest": "2027-01-07",
+      "caption": "Hey Dad,\n\nDoes your drawer screw just spin and never grab? The hole is stripped. You can fix it with a couple of toothpicks and wood glue.\n\n1. Put a little wood glue on the toothpicks.\n2. Push them in until the hole is packed.\n3. Trim them flush with a utility knife.\n4. Drive the screw by hand, not with a drill. Stop when it's snug. Won't start? Poke a small hole in the middle first.\n\nI didn't wait for the glue to dry. It dries around the screw. Go easy on that drawer until it does. The time is on the bottle.\n\nThis one went into pine. Particleboard crumbles, so this may not hold as long there.\n\nDad disclaimer: my other hand is hanging out below that blade. Move yours. Light cuts, and cut away from your fingers.\n\nSave this for the next loose drawer.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "PXL_20261017_185750275.mp4",
+      "hypothesis": "Opening on the stripped hole at 14 s holds more than the 41 s version",
+      "recut_of": "ig-1022-toothpick.mp4",
+      "kind": "old",
+      "not_before": "2027-01-07"
+    },
+    {
+      "file": "ig-1225-center.mp4",
+      "title": "What's half of just shy of 15 inches?",
+      "status": "pending",
+      "earliest": "2027-01-28",
+      "caption": "Hey Dad,\n\nWhat's half of just shy of 15 inches? You don't need to know to find the center.\n\n1. Round it to 15. Half is 7-1/2. Mark that from one edge.\n2. Hook the tape on the other edge and mark 7-1/2 again.\n3. The two marks won't meet. Mine were about 1/16 apart. The center is right between them.\n4. Put your pencil there, slide a square up to it, and carry the line to the front.\n\nIt works because both marks are the same distance from their own edge.\n\nMeasure the drawer front, not the box behind it. The pull goes on the front.\n\nSend this to whoever's hanging pulls.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "PXL_20261011_152836988.mp4",
+      "hypothesis": "A question you cannot answer in your head holds more than the rusty tape",
+      "recut_of": "ig-1015-center.mp4",
+      "kind": "old",
+      "not_before": "2027-01-28"
+    },
+    {
+      "file": "ig-1225-poly.mp4",
+      "title": "Which side gets poly first?",
+      "status": "pending",
+      "earliest": "2027-02-08",
+      "caption": "Hey Dad,\n\nWhich side of a butcher block counter gets poly first? The bottom.\n\n1. Bottom side up. Roll it on. (I poured mine right on the wood. On the next coat that gave me drips and swirl marks. Load the roller from a tray instead.)\n2. Let it dry as long as the can says. Flipping puts the fresh side down, so give it extra time.\n3. Flip it. Now do the top and the edges.\n\nThere will probably be drips. Do the top last and they run down toward the side nobody sees. After you flip it, check the good side for drips from the first pass and sand them off before you roll.\n\nDo every side, not only the pretty one. I went with oil-based because this counter lives in a laundry room and mudroom, and I wanted it tougher.\n\nDad disclaimer: oily rags and sanding dust from oil-based poly can catch fire on their own. Don't pile them up. Put them in a metal can filled with water, lid on tight, and ask your city where it goes.\n\nComment COAT and I'll send you the free page that puts a clock time on every coat and the flip.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC cover",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-25",
+      "topic_class": "utility",
+      "source_raw": "PXL_20261010_190334188.mp4",
+      "hypothesis": "Asking it as a question holds more than the command",
+      "recut_of": "ig-1011-poly.mp4",
+      "kind": "old",
+      "not_before": "2027-02-08"
     }
   ]
 }
