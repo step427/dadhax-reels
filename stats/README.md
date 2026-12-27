@@ -15,7 +15,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Hour | Posts | Median | Mean | Best |
 |---|---|---|---|---|
 | 00:00 | 11 | 3.0 | 3.6 | 10 |
-| 01:00 | 8 | 2.0 | 2.1 | 5 |
+| 01:00 | 8 | 2.0 | 2.4 | 5 |
 | 02:00 | 3 | 1.0 | 1.7 | 4 |
 | 03:00 | 31 | 1.0 | 1.6 | 18 |
 | 04:00 | 12 | 1.5 | 2.3 | 11 |
@@ -47,14 +47,14 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Wed | 56 | 1.0 | 3.3 | 31 |
 | Thu | 51 | 1.0 | 2.9 | 26 |
 | Fri | 60 | 1.0 | 3.4 | 45 |
-| Sat | 59 | 1.0 | 4.3 | 79 |
+| Sat | 59 | 1.0 | 4.4 | 79 |
 | Sun | 56 | 2.0 | 3.4 | 23 |
 
 ### Fresh vs back-catalog
 
 | Kind | Posts | Median | Mean | Best |
 |---|---|---|---|---|
-| back-catalog | 181 | 2.0 | 5.4 | 173 |
+| back-catalog | 181 | 2.0 | 5.5 | 173 |
 | fresh | 215 | 1.0 | 2.2 | 26 |
 
 ### Hour x kind — which one is actually driving it
@@ -62,7 +62,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | Bucket | Posts | Median | Mean | Best |
 |---|---|---|---|---|
 | back-catalog @ 00:00 | 6 | 5.0 | 5.3 | 10 |
-| back-catalog @ 01:00 | 6 | 2.5 | 2.7 | 5 |
+| back-catalog @ 01:00 | 6 | 3.0 | 3.0 | 5 |
 | back-catalog @ 02:00 | 2 | 2.5 | 2.5 | 4 |
 | back-catalog @ 03:00 | 3 | 0.0 | 0.7 | 2 |
 | back-catalog @ 04:00 | 5 | 2.0 | 3.8 | 11 |
@@ -70,12 +70,12 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | back-catalog @ 06:00 | 5 | 3.0 | 5.0 | 10 |
 | back-catalog @ 08:00 | 2 | 1.0 | 1.0 | 2 |
 | back-catalog @ 09:00 | 2 | 6.0 | 6.0 | 10 |
-| back-catalog @ 12:00 | 19 | 1.0 | 4.7 | 45 |
+| back-catalog @ 12:00 | 19 | 1.0 | 4.8 | 45 |
 | back-catalog @ 13:00 | 31 | 2.0 | 7.9 | 79 |
 | back-catalog @ 14:00 | 31 | 1.0 | 10.0 | 173 |
 | back-catalog @ 15:00 | 12 | 1.0 | 2.1 | 11 |
 | back-catalog @ 16:00 | 4 | 0.0 | 1.8 | 7 |
-| back-catalog @ 17:00 | 14 | 2.0 | 2.7 | 12 |
+| back-catalog @ 17:00 | 14 | 2.0 | 2.8 | 12 |
 | back-catalog @ 18:00 | 14 | 3.0 | 4.6 | 22 |
 | back-catalog @ 19:00 | 3 | 0.0 | 3.3 | 10 |
 | back-catalog @ 20:00 | 5 | 1.0 | 2.8 | 11 |
@@ -113,7 +113,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | Hour | Posts | Median | Mean | Best |
 |---|---|---|---|---|
 | 00:00 | 25 | 1.0 | 2.0 | 10 |
-| 01:00 | 12 | 1.5 | 1.6 | 5 |
+| 01:00 | 12 | 1.5 | 1.8 | 5 |
 | 02:00 | 7 | 0.0 | 0.9 | 4 |
 | 03:00 | 33 | 0.0 | 1.5 | 18 |
 | 04:00 | 12 | 1.5 | 2.3 | 11 |
@@ -129,8 +129,8 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 14:00 | 70 | 1.0 | 5.1 | 173 |
 | 15:00 | 63 | 0.0 | 1.2 | 12 |
 | 16:00 | 44 | 0.5 | 1.6 | 20 |
-| 17:00 | 84 | 1.0 | 1.7 | 15 |
-| 18:00 | 66 | 0.0 | 2.2 | 26 |
+| 17:00 | 84 | 1.0 | 1.8 | 15 |
+| 18:00 | 66 | 0.0 | 2.3 | 26 |
 | 19:00 | 32 | 1.0 | 1.9 | 16 |
 | 20:00 | 67 | 0.0 | 1.3 | 16 |
 | 21:00 | 29 | 0.0 | 2.5 | 33 |

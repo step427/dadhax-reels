@@ -7,8 +7,8 @@ _Written by `publisher/craft_report.py` on **2026-12-27** from **396** posted re
 ## Levers, biggest first
 
 1. **duration** — **LEVER** — favour **under 20s**, 35 pts over over 70s; views agree. under 20s 49% (n=185) · 20-35s 33% (n=97) · 35-50s 27% (n=64) · 50-70s 27% (n=36) · over 70s 14% (n=14). % watched falls with length by construction, so this lever trims FILLER (dead air, repeats, false starts, asides), never a complete beat (Nick, 2026-12-10).
-2. **topic** — **LEVER** — favour **utility**, 15 pts over talk; views agree. utility 45% (n=240) · meta 36% (n=15) · talk 30% (n=141)
-3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 10 pts over fresh; views agree. back-catalog 45% (n=181) · fresh 35% (n=215)
+2. **topic** — **LEVER** — favour **utility**, 16 pts over talk; views agree. utility 45% (n=240) · meta 36% (n=15) · talk 30% (n=141)
+3. **fresh/catalog** — **LEVER** — favour **back-catalog**, 10 pts over fresh; views agree. back-catalog 46% (n=181) · fresh 35% (n=215)
 4. **cover** — **NO LEVER** — 2 pts is noise; spend no effort here. default cover 41% (n=220) · custom cover 39% (n=176)
 5. **collab** — **TOO THIN** — not enough posts on both sides to act on. solo 40% (n=390) · collab 36% (n=6, thin)
 
@@ -17,11 +17,11 @@ _Written by `publisher/craft_report.py` on **2026-12-27** from **396** posted re
 | topic | length | n | % watched | seconds watched | median views | reach 1,000 views |
 |---|---|---|---|---|---|---|
 | utility | under 20s | 132 | 52% | 7.7s | 898 | 48% |
-| utility | 20-35s | 47 | 42% | 11.0s | 560 | 38% |
+| utility | 20-35s | 47 | 42% | 11.0s | 633 | 40% |
 | utility | 35-50s | 37 | 38% | 15.2s | 557 | 46% |
 | utility | 50-70s | 20 | 37% | 19.2s | 1280 | 55% |
 | talk | under 20s | 48 | 45% | 6.9s | 150 | 6% |
-| talk | 20-35s | 45 | 29% | 7.2s | 145 | 4% |
+| talk | 20-35s | 45 | 29% | 7.4s | 145 | 4% |
 | talk | 35-50s | 24 | 23% | 8.9s | 140 | 0% |
 | talk | 50-70s | 15 | 16% | 9.9s | 111 | 0% |
 
