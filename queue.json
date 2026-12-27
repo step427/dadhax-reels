@@ -7655,7 +7655,7 @@
     {
       "file": "ig-1224-strap.mp4",
       "title": "Strap goes slack before you crank?",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-27",
       "caption": "Hey Dad,\n\nYour ratchet strap goes slack before you ever get to crank it. How do you hold it tight with only two hands?\n\nYou can keep tension on a ratchet strap before you even do your first crank. Open the ratchet. Feed the loose end in through the slot and back around. Pull the slack.\n\nNow you've got another hand to crank. One hand holds the tail, the other one cranks. Keep that starting tension on until the strap wraps over itself at least twice. Then it holds itself. Tie off the tail so it doesn't flap.\n\nIt took me almost 40 years to learn this. You get it in 17 seconds.\n\nSave this for the next load you strap down alone.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7671,7 +7671,11 @@
       "recut_of": "ig-1117-strap.mp4",
       "kind": "old",
       "not_before": "2026-12-27",
-      "season": "any"
+      "season": "any",
+      "permalink": "https://www.instagram.com/reel/DhdnE0TB9lL/",
+      "posted_at": "2026-12-27T12:50:39-06:00",
+      "src_commit": "294126b40defe619fb235a7be44d93930016eece",
+      "fb_page_video_id": "1216032660750602"
     },
     {
       "file": "ig-1224-thirds.mp4",
