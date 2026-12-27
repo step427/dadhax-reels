@@ -7574,7 +7574,7 @@
     {
       "file": "ig-yt-doubleboil.mp4",
       "title": "Cheese burning in the pan? Put a bowl on a pot",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-25",
       "caption": "Hey Dad,\n\nYou turn around for a second and the cheese is stuck to the pan. Put a bowl on a pot instead.\n\nPut an inch or two of water in the pot and get it steaming. Set a bowl on top that's wider than the pot, so it sits on the rim and doesn't touch the water. Put the cheese in the bowl and stir. Steam does the melting, not the burner.\n\nIt works for chocolate too. Keep the water out of the chocolate or it turns grainy. The bowl gets hot, so wear the mitt.\n\nDad disclaimer: that's a glass bowl on my stove. Pyrex says keep their glass off the stovetop. A steel bowl does the same job.\n\nFollow so it's here when you melt chocolate.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover (open shop-catalog slot)",
@@ -7585,7 +7585,11 @@
       ],
       "sam_verdict": "POST 2026-12-24",
       "topic_class": "utility",
-      "source_raw": "yt:C87i6VNL3jA"
+      "source_raw": "yt:C87i6VNL3jA",
+      "permalink": "https://www.instagram.com/reel/DhbsQSkB3vu/",
+      "posted_at": "2026-12-26T18:57:28-06:00",
+      "src_commit": "6a47925694c46eb0b412ce0811a882e6cd6a2b56",
+      "fb_page_video_id": "1485571003751626"
     },
     {
       "file": "ig-yt-bricktop.mp4",
