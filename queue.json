@@ -3360,7 +3360,8 @@
       "permalink": "https://www.instagram.com/reel/De0YXMOkldC/",
       "posted_at": "2026-10-22T20:30:28-05:00",
       "fb_page_video_id": "1138410969124737",
-      "src_commit": "2962bf5e5e04270be39e758ac4366de56c128623"
+      "src_commit": "2962bf5e5e04270be39e758ac4366de56c128623",
+      "no_repost": true
     },
     {
       "file": "ig-yt-trimmer.mp4",
@@ -8003,7 +8004,8 @@
       "source_raw": "PXL_20261007_140119860.mp4",
       "hypothesis": "His words over an unrelated satisfying job get more reach than his face in the car",
       "recut_of": "ig-1007-power.mp4",
-      "kind": "old"
+      "kind": "old",
+      "not_before": "2026-12-30"
     }
   ]
 }
