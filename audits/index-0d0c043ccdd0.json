@@ -1,0 +1,27 @@
+{
+ "page": "index.html",
+ "sha": "0d0c043ccdd0",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LINE LENGTH: 33 chars/line on mobile (aim 35-45)."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 33,
+  "words": 336,
+  "pageHeightPx": 2290,
+  "screens": 2.8,
+  "longestBlockWords": 0,
+  "links": 13
+ },
+ "fills": {
+  "nm": "Pat",
+  "biz": "ExampleRoofing",
+  "drain": "Answeringleads",
+  "em": "pat@example.com",
+  "ph": "6125550100",
+  "rate": "75"
+ },
+ "audited": "2026-12-27T13:47:35+00:00"
+}

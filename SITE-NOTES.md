@@ -914,6 +914,23 @@ Story beat is Nick's own words only: posted `ig-1216-lim` (permalink DhGbw3kiihw
 
 Chain: 21 → **22** → 01. Toolbox card 22 live, 23 "in the shop", diy "Twenty-two free tools" + newest → The Hand-Off Note, index lane tile "22 free tools", titleblocks 07–21 read "of 22", sitemap entry added. `log.html` untouched (generated). (`dadhax.html` does not exist, so `index.html` is still the DadHax home.)
 
+## Tool 23 — Give It an Address (built 2026-12-27 by `dadhax-weekly-tool`, ships Tue 12/29)
+
+`address.html`. Council pick 12/27 (87.0; next One Step Out 71.8, then The 20 Questions 68.5; brief `_tools/council/briefs/BRIEF-2026-12-27.md`; gate still DISTRIBUTION with nothing built-unshipped, so the winner was built). The implementation layer of `ARC-2026-12-27` ("give it an address", easter egg **an address**). Up to three piles (name, shape, how often used; native selects) → one spot each on an SVG garage-wall map, the matching reel, ONE pile for this Saturday, a list to copy or print, and a photo prompt for any AI. Loads with three piles from Nick's reels, labelled as the example. "Can't remember" = out of the house.
+
+Design-against from the council dissent: three piles max and the page ends on one Saturday move, never a system; every address carries its safety line and the studs/tipping rail sits ABOVE the output; no weight ratings anywhere. Fuel, propane, solvents, paint, chemicals and guns are refused by the shape option AND by the `RISKY` name regex (engine-checked: "old gas", "paint cans", "fuel" caught; "paint brushes", "glue guns", "gas snow blower" not). Silva review 12/27: FIX, all applied (roof trusses, tall tools tipping, blades and tines, heaviest totes low, "leaned" not "flat"). Saturday order: refused items, then what leaves, then leaning sheets (tip hazard), totes, bikes, heavy, long, hooks, small. **No "I buy houses" block**, same reason as Tools 15–22.
+
+Story beat is from Nick's own published reels only: `ig-yt-garage` (DhI9O2Sqnut: three-car garage, zero cars, "guilty as any shop troll", eight months, one weekend, the toy tractor), `ig-diy-pvcscraps` (Dcbx2c7D2R6: "the scrap wood finally has an address"), `ig-1215-clt` ("90% of my garage is hanging on a French cleat"). Methods link to `ig-1226-toterack`, `ig-yt-cleatstore`, `ig-1116-holders`, `ig-yt-bikerack`, `ig-1116-zipties`, `ig-diy-canoe`. The sorting rules are labelled as Nick's own.
+
+**Launch reel (S7 plan, path 1):** repost of posted `ig-1116-holders` ("2 cleat holders that skip the shed", 17.4s, 56% hold, last posted 11/17; src_commit ddd1ab5e) as `ig-diy-twoholders.mp4`, Tue 1p catalog slot, ONE link `nicksdadhax.com/address`. Fallback: `ig-yt-cleatstore` (51% hold, posted 11/04). Everything else on the theme ran inside the last month.
+
+**Audit fills (Tool 23):** `--fill p1=Christmas totes s1=tote f1=year p2=Leaning plywood s2=sheet f2=month p3=Yard tools s3=hook f3=week` — every input the page needs set before its real output exists on screen. Date inputs take `+Nd` (resolves to today+N, never rots). Never a real person's name or a sensitive number.
+(Pass each value as one quoted argument: `"p1=Christmas totes" s1=tote f1=year "p2=Leaning plywood" s2=sheet f2=month "p3=Yard tools" s3=hook f3=week`.) → PASS WITH WARNINGS (LONG/DENSE), 1085 words / 5545px, 6.8 screens: Tool 21/22 parity. `intro_audit.py` counts 567 words before the first input because the boxes are built in script; on screen they sit right after the story.
+
+Chain: 22 → **23** → 01. Toolbox card 23 live, 24 "in the shop", diy "Twenty-three free tools" + newest → Give It an Address, index lane tile "23 free tools", titleblocks 07–22 read "of 23", sitemap entry added. `log.html` untouched (generated). **Toolbox hit the 7000px cap at 23 cards** (7072px FAIL), so card padding and line-height were tightened; the grouping planned under "Navigation" is due before it fails again.
+
+⚠️ **Never run `audit_headless.py` twice at once in one folder.** It writes fixed-name `_audit-*.html` files beside the page, so parallel runs record one page's result under another page's name (caught 12/27: it would have passed the failing toolbox). Parallel lanes need one folder copy each.
+
 ## The hub revamp (shipped 2026-11-11, Nick: "Ship it")
 
 nicksdadhax.com now opens on **Nick's face** (`nick.jpg`, cropped from Drive `07_Content/DADHAX-PROFILE-PIC.jpg`), "Here's me. Here's what I'm working on.", and **three lane tiles**: DIY (`diy.html`), AI (`ai.html`), Real estate (`realestate.html`), plus the kits shelf (`kits.html`). Shared styles in `hub.css` (same tokens and yellow grammar; site.css still owns nav and CTA rows).
