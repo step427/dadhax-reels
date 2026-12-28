@@ -7705,7 +7705,7 @@
     {
       "file": "ig-top10-kitchen.mp4",
       "title": "10 kitchen hacks, ranked by your views",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-28",
       "caption": "Hey Dad,\n\n10 kitchen hacks, ranked by your views.\n\n10. Wrap falls apart: heat the shell 10-20 seconds, center the filling. Fold it over, tuck it tight, tuck both sides in, roll it closed.\n9. Leftover pizza: slices on a griddle, one ice cube next to them, lid on till the cheese melts.\n8. Eggs that won't peel: cover the boiled eggs in water for 24 hours, in the fridge. Crack the shell all over, then a gentle roll. Eat them within a week of boiling.\n7. Bacon grease: foil over a mug, tip the grease in, let it cool and set, toss the foil. Hot grease melts a trash bag, so give it time first.\n6. Knife basics: pinch the blade, flatten an edge so the food sits still, claw grip. On an apple, cut in at an angle and twist out the core.\n5. Prepped food browning: a few drops of lemon juice, then cover it, in the fridge.\n4. Before you buy new knives: get a whetstone. Soak it, start on the coarse side, keep it wet, hold one angle, flip and do the other side, then the finer grit.\n3. A row of strawberries: line them up between 2 butter knives and slice straight down the row.\n2. Snack bag bowl: tip the snacks to the top and roll the bottom under until the bag stands up on its own.\n1. Peanut butter: use a spatula, not a butter knife. It scrapes the jar clean and spreads smooth.\n\n*Fact check: lemon juice keeps the color, not the safety. University of Maine Extension says eat cut or peeled vegetables within 3 to 4 days, so don't copy the week in this clip.\n*Maker's guide: 14 degrees per side is Wüsthof's number for its knives. Check yours.\n\nSave this for the next time you're cooking.\n\nDad disclaimer: hot pan, bare hand on the mug. Let it cool a bit and wear a mitt.\n\nThanks, Dad. I love you, Dad.\n\nFree DIY tools: nicksdadhax.com/diy",
       "arc_slot": "OFF-ARC cover",
@@ -7716,7 +7716,11 @@
       ],
       "sam_verdict": "POST 2026-12-24",
       "topic_class": "utility",
-      "not_before": "2026-12-28"
+      "not_before": "2026-12-28",
+      "permalink": "https://www.instagram.com/reel/Dhe5nBiuFxj/",
+      "posted_at": "2026-12-28T00:52:28-06:00",
+      "src_commit": "08a227b1e97eecfa9c8fbe131764c844cd1b85e1",
+      "fb_page_video_id": "1051713584647341"
     },
     {
       "file": "ig-1224-level.mp4",
