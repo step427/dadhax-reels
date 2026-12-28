@@ -470,7 +470,8 @@
       "posted_at": "2026-08-22T13:53:28-05:00",
       "fb_page_video_id": "1432052988984183",
       "topic_class": "utility",
-      "src_commit": "d088fc53ed05bb9847f7e6cab7743da759ae1778"
+      "src_commit": "d088fc53ed05bb9847f7e6cab7743da759ae1778",
+      "no_repost": true
     },
     {
       "file": "ig-diy-miterfence.mp4",
@@ -2205,7 +2206,8 @@
       "permalink": "https://www.instagram.com/reel/DdzPJc-lSO_/",
       "posted_at": "2026-09-27T13:19:25-05:00",
       "fb_page_video_id": "1562278125674164",
-      "src_commit": "8db61712edaa0e23435c3fa0cec6de6a9e3a6e9b"
+      "src_commit": "8db61712edaa0e23435c3fa0cec6de6a9e3a6e9b",
+      "no_repost": true
     },
     {
       "file": "ig-0925-walk.mp4",
@@ -2294,7 +2296,8 @@
       "permalink": "https://www.instagram.com/reel/Dd2DHTtjyVB/",
       "posted_at": "2026-09-28T15:31:52-05:00",
       "fb_page_video_id": "1549363336962784",
-      "src_commit": "fccd5ad817ad8a621b5007ce3f548e095ec487f1"
+      "src_commit": "fccd5ad817ad8a621b5007ce3f548e095ec487f1",
+      "no_repost": true
     },
     {
       "file": "ig-0925-bucket.mp4",
