@@ -7619,7 +7619,7 @@
     {
       "file": "ig-1224-ratiopunch.mp4",
       "title": "One jab costs more than one nice thing",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-26",
       "caption": "Hey Dad,\n\nOne jab in an argument costs more than one nice thing to fix.\n\nThe Gottmans' number is 5 to 1. For every one negative thing that happens during conflict, five positive things need to occur.\n\nA positive thing can be small:\n1. Validate their experience.\n2. Genuinely listen to them.\n\nTry it: in your next disagreement, catch your first jab, then count what comes after it.\n\nThe book: Fight Right, John and Julie Gottman.\n\nSend this to your person so you're both counting.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7634,7 +7634,11 @@
       "hypothesis": "Fast reframes hold more of a talk reel than one steady shot",
       "recut_of": "ig-1119-ratio.mp4",
       "kind": "old",
-      "not_before": "2026-12-26"
+      "not_before": "2026-12-26",
+      "permalink": "https://www.instagram.com/reel/DhguGJcBAV7/",
+      "posted_at": "2026-12-28T17:49:42-06:00",
+      "src_commit": "80e81bee4a1c3ac016d8d8b5932b257c4ffc7386",
+      "fb_page_video_id": "1914970316300552"
     },
     {
       "file": "ig-1224-nohands.mp4",
@@ -7985,7 +7989,7 @@
     {
       "file": "ig-yt-rollerbag.mp4",
       "title": "A week in a bag: is the paint roller still wet?",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-26",
       "caption": "Hey Dad,\n\nYou don't have to wash the roller every time you stop painting.\n\nThis roller sat about a week, wrapped up in a plain store bag. Still wet. Still rolls. Unwrap it and keep going.\n\nWorks for latex (water-based) paint. Oil-based is a different story: go by the label on the can.\n\nSave this for your next paint day.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7997,7 +8001,11 @@
       "sam_verdict": "POST 2026-12-26",
       "topic_class": "utility",
       "source_raw": "yt:S2R9qbWYyeU",
-      "_note": "Re-cut of own YT Short S2R9qbWYyeU with his voice; Sam POST r3 12/26; kidsheets clean. Overlaps ig-yt-painttips (11/03, overnight bag) - caption owns the latex line."
+      "_note": "Re-cut of own YT Short S2R9qbWYyeU with his voice; Sam POST r3 12/26; kidsheets clean. Overlaps ig-yt-painttips (11/03, overnight bag) - caption owns the latex line.",
+      "permalink": "https://www.instagram.com/reel/DhgtypLBirz/",
+      "posted_at": "2026-12-28T17:47:02-06:00",
+      "src_commit": "80e81bee4a1c3ac016d8d8b5932b257c4ffc7386",
+      "fb_page_video_id": "1698923624940466"
     },
     {
       "file": "ig-1227-powerwood.mp4",
