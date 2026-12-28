@@ -2064,7 +2064,8 @@
       "permalink": "https://www.instagram.com/reel/Ddo8XV8AXYX/",
       "posted_at": "2026-09-23T13:22:39-05:00",
       "fb_page_video_id": "1127604526888363",
-      "src_commit": "0250481b1fe38ae237d9eb80a401931550d97d6d"
+      "src_commit": "0250481b1fe38ae237d9eb80a401931550d97d6d",
+      "no_repost": true
     },
     {
       "file": "ig-yt-wedge.mp4",
@@ -8014,6 +8015,43 @@
       "recut_of": "ig-1007-power.mp4",
       "kind": "old",
       "not_before": "2026-12-30"
+    },
+    {
+      "file": "ig-yt-brickwall.mp4",
+      "title": "Bricks all over the floor? One bin per color, on the wall",
+      "status": "pending",
+      "earliest": "2026-12-31",
+      "caption": "Hey Dad,\n\nYou know the feeling. Barefoot, in the dark, one brick.\n\nHere's the wall I hung over the table:\n\n1. Find the studs and mark them.\n2. Hit studs with as many screws as you can, especially along the top. No stud where you need one? Use a drywall anchor and check the weight it's rated for. Full bins get heavy.\n3. Start the board with a screw or two.\n4. Check it's level, then drive the rest.\n5. Put the bin rails on the board.\n6. Hang the bins. One color per bin.\n\nNow blue goes home to blue, and cleanup is a sorting game.\n\nSave this for the next big box of bricks.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "Thu 12/31 9a",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-28",
+      "topic_class": "utility",
+      "source_raw": "yt:gQB2yQPnKbk",
+      "not_before": "2026-12-31"
+    },
+    {
+      "file": "ig-1228-longpvc.mp4",
+      "title": "Long stuff with no address? PVC holders that turn",
+      "status": "pending",
+      "earliest": "2027-01-01",
+      "caption": "Hey Dad,\n\nThe long stuff always ends up leaning in a corner. Conduit, dowels, trim.\n\nMine lives in short pieces of PVC pipe on the cleat wall. One screw holds each piece to its block, so the pipe turns. Straight up, on an angle, or flat. Whatever angle works.\n\nStanding it up or on an angle? Close off the bottom of the lowest piece so nothing slides out. I used tape. A pipe cap is tougher for heavy metal. Laying it flat? Use two holders in a line, and put them where nobody walks into the ends.\n\nComment CLEAT and I'll send you the free Cleat Wall page.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "Fri 1/1 9a",
+      "pix": "I",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-28",
+      "topic_class": "utility",
+      "source_raw": "yt:y9Z-vIpuY38",
+      "hypothesis": "If the loaded rack opens under a question and the fishing-pole second lesson is dropped (17.7s to 11.9s), then avg watch beats the parent's 6.3s and % watched beats 35.6%, because the viewer sees the answer before the talk",
+      "recut_of": "ig-yt-pvc.mp4",
+      "kind": "old",
+      "not_before": "2027-01-01"
     }
   ]
 }
