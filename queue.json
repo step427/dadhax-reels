@@ -7681,7 +7681,7 @@
     {
       "file": "ig-1224-thirds.mp4",
       "title": "Split a board in thirds with no math",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-27",
       "caption": "Hey Dad,\n\nYou can split a 16-3/8 board into three equal pieces without doing the math.\n\nTip your tape across the board until a number that divides by 3 lands on the far edge. I used 18. Hook the tape on the near edge, then mark at 6 and 12. Measure straight in from the edge to your first mark. Read every mark off the same edge of the tape.\n\nI mark with a little V: one line along the tape, one across it. Where they meet is the point.\n\nThen go a little short, because the blade eats some of the board too. For three pieces, set the fence short of your first mark by two-thirds of your blade's width. With a 1/8 blade that's a hair over 1/16. Mine came to 5-3/8.\n\nLeave the fence there for every cut and run the last piece through too. If it's a touch fat, that pass shaves it to match.\n\nDad disclaimer: No guard on that saw. Yours came with one. Leave it on, and use a push stick on anything under 6 inches.\n\nGot a different width? Comment SPLIT and I'll send you the free Equal Split page. It counts the blade for you.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7696,7 +7696,11 @@
       "hypothesis": "A keyword ask turns a proven how-to into DMs",
       "recut_of": "ig-1019-thirds.mp4",
       "kind": "old",
-      "not_before": "2026-12-27"
+      "not_before": "2026-12-27",
+      "permalink": "https://www.instagram.com/reel/DheT_tsIz4D/",
+      "posted_at": "2026-12-27T19:23:31-06:00",
+      "src_commit": "ed2296ccdbbfe23440961bd820dd98affed238a9",
+      "fb_page_video_id": "1952573392770644"
     },
     {
       "file": "ig-top10-kitchen.mp4",
