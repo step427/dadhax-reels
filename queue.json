@@ -7733,7 +7733,7 @@
     {
       "file": "ig-1224-level.mp4",
       "title": "Counter not dead level? Which way to lean",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-29",
       "caption": "Hey Dad,\n\nYour countertop is level left to right, but it tips a little front to back. Which way should it lean?\n\nToward the wall. Mine tilts backwards a little bit, and that's okay. I'd rather things roll backwards than forwards, because the wall will catch it. A little bit means a little bit.\n\nCheck it both ways before you call it done. If the back needs help, put another cleat on the back side, screwed into studs.\n\nWater rolls back too. Seal the wood on every side and caulk the wall seam. Putting a sink in it? Skip the lean and get it level both ways.\n\n*Fact check: the clip reads front to back off the little end vial. Turn the level so it points at the wall for a truer read.\n\nSave this for the day you set your own countertop.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -7748,7 +7748,11 @@
       "hypothesis": "A question hook holds more than a command",
       "recut_of": "ig-1011-level.mp4",
       "kind": "old",
-      "not_before": "2026-12-29"
+      "not_before": "2026-12-29",
+      "permalink": "https://www.instagram.com/reel/DhhhmW2iDiR/",
+      "posted_at": "2026-12-29T01:19:50-06:00",
+      "src_commit": "109de895b3fee4d7c2ed76a8fcb87bdd077cf9f0",
+      "fb_page_video_id": "1883068736246261"
     },
     {
       "file": "ig-garage9.mp4",
