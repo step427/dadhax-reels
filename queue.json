@@ -8086,6 +8086,23 @@
       "recut_of": "ig-yt-pvc.mp4",
       "kind": "old",
       "not_before": "2027-01-01"
+    },
+    {
+      "file": "ig-1229-tablet.mp4",
+      "title": "New kid's tablet? Let AI set it up while you approve",
+      "status": "pending",
+      "earliest": "2026-12-29",
+      "caption": "Hey Dad,\n\nYou unwrapped a new tablet for a kid, and now it wants parental controls, accounts, and every school app. \"That's a job in itself.\"\n\nSo I had Claude help set ours up, from my laptop, with the tablet plugged in by a cable. It found the school apps and lined them up. When an approval screen came up, I signed in and it kept going.\n\nIf you try it, split the work like this:\n\n1. Claude does the clicking: finding the apps and lining up the installs.\n2. You do the approvals: passwords, PINs, and terms stay in your hands.\n3. Before you hand it over, open the tablet yourself and check what's on it.\n\nWhy bother? \"So that we can show up for our families a bit better.\"\n\nNew to this? Comment STARTAI and I'll send you the free page to start with.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely: Tue 12/29 6p OPEN",
+      "pix": "X",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-29",
+      "topic_class": "meta",
+      "source_raw": "PXL_20261225_161036244.mp4",
+      "hypothesis": "If the finished tablet shows by 0:05 and the approval catch lands at the halfway second, then a 30s meta cut holds above the 36% meta median, because the job is one parents have this week."
     }
   ]
 }
