@@ -1,0 +1,33 @@
+{
+ "page": "stop-block.html",
+ "sha": "6af42cb355d3",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8 phone screens of scroll.",
+  "DENSE: 1136 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1136,
+  "pageHeightPx": 6519,
+  "screens": 8,
+  "longestBlockWords": 0,
+  "links": 9
+ },
+ "fills": {
+  "cut": "phone at the dinner table",
+  "cost": "twenty minutes and a short temper",
+  "when": "6:15pm, kitchen",
+  "t1": "1",
+  "blockdesc": "the phone lives on the mudroom charger from 6 to 8",
+  "installday": "Monday",
+  "s1": "1",
+  "s2": "1",
+  "s3": "1",
+  "s4": "1",
+  "callName": "Sam"
+ },
+ "audited": "2026-12-27T13:47:32+00:00"
+}

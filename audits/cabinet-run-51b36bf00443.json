@@ -1,0 +1,30 @@
+{
+ "page": "cabinet-run.html",
+ "sha": "51b36bf00443",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 8.1 phone screens of scroll.",
+  "DENSE: 1170 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1170,
+  "pageHeightPx": 6557,
+  "screens": 8.1,
+  "longestBlockWords": 11,
+  "links": 9
+ },
+ "fills": {
+  "wall": "93.75",
+  "ceil": "108",
+  "filler": "1.875",
+  "wleft": "34.1875",
+  "wwidth": "25.3125",
+  "whead": "83.5",
+  "wsill": "59",
+  "callName": "Sam"
+ },
+ "audited": "2026-12-27T13:47:26+00:00"
+}

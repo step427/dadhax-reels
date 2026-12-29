@@ -1,0 +1,31 @@
+{
+ "page": "address.html",
+ "sha": "26cb1f6d6e71",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LONG: 6.8 phone screens of scroll.",
+  "DENSE: 1085 words. A free sheet nobody finishes is the same as no sheet."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 35,
+  "words": 1085,
+  "pageHeightPx": 5545,
+  "screens": 6.8,
+  "longestBlockWords": 0,
+  "links": 14
+ },
+ "fills": {
+  "p1": "Christmas totes",
+  "s1": "tote",
+  "f1": "year",
+  "p2": "Leaning plywood",
+  "s2": "sheet",
+  "f2": "month",
+  "p3": "Yard tools",
+  "s3": "hook",
+  "f3": "week"
+ },
+ "audited": "2026-12-27T13:47:20+00:00"
+}
