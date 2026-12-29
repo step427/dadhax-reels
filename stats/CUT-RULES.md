@@ -21,7 +21,7 @@ _Written by `publisher/craft_report.py` on **2026-12-29** from **402** posted re
 | utility | 35-50s | 38 | 38% | 15.3s | 698 | 47% |
 | utility | 50-70s | 20 | 37% | 19.2s | 1282 | 55% |
 | talk | under 20s | 49 | 44% | 6.8s | 149 | 6% |
-| talk | 20-35s | 45 | 29% | 7.3s | 145 | 4% |
+| talk | 20-35s | 45 | 29% | 7.4s | 145 | 4% |
 | talk | 35-50s | 24 | 24% | 8.9s | 140 | 0% |
 | talk | 50-70s | 15 | 16% | 9.9s | 111 | 0% |
 
