@@ -95,7 +95,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | fresh @ 12:00 | 19 | 1.0 | 1.8 | 9 |
 | fresh @ 13:00 | 7 | 3.0 | 2.4 | 6 |
 | fresh @ 14:00 | 8 | 0.5 | 1.6 | 8 |
-| fresh @ 15:00 | 9 | 0.0 | 1.8 | 6 |
+| fresh @ 15:00 | 9 | 0.0 | 1.9 | 7 |
 | fresh @ 16:00 | 5 | 3.0 | 2.4 | 5 |
 | fresh @ 17:00 | 24 | 1.0 | 2.6 | 16 |
 | fresh @ 18:00 | 21 | 2.0 | 3.4 | 26 |
