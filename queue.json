@@ -7998,7 +7998,7 @@
     {
       "file": "ig-1230-recap.mp4",
       "title": "2026's best fixes, month by month",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-30",
       "caption": "Hey Dad,\n\n2026's best fixes: a few of the hacks you watched most, month by month.\n\nAug: wood filler you can't buy. Your own sawdust and wood glue.\nSep: no circle jig. A router and a stick.\nSep: the French cleat wall. One 45 cut. The November re-cut hit 55,163 views, the most views of any reel I have numbers for.\nOct: bent miter fence? Cut it in two. Last resort, after shims or a new fence.\nNov: ratchet strap. Tension before the first crank.\nDec: your saw blade isn't dull. It's dirty.\nDec: snow day.\n\nDad disclaimer: unplug the saw before you cut its fence or brush its blade. Glasses on.\n\nFollow so next year's fixes find you before your next project.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "OFF-ARC cover",
@@ -8011,7 +8011,11 @@
       "topic_class": "utility",
       "source_raw": "compilation: scratch_1226recap/recap.py (garage src + st.mov + PXL_20261223_225444468)",
       "not_before": "2026-12-30",
-      "_note": "DATED: year-end recap, must post 12/30 or 12/31; if still pending on 1/01, set no_repost and pull it (no expiry field exists). Shares cleat/miter/blade/filler hacks with ig-garage9 (not_before 1/05): Sam suggests moving garage9 to 1/20+, left to the queue owner (another worker's row). CLEAT keyword ask skipped on purpose: it belongs to ig-garage9. Numbers: scratch_1226recap/SOURCES.md. Sam POST r3 12/26; kidsheets clean."
+      "_note": "DATED: year-end recap, must post 12/30 or 12/31; if still pending on 1/01, set no_repost and pull it (no expiry field exists). Shares cleat/miter/blade/filler hacks with ig-garage9 (not_before 1/05): Sam suggests moving garage9 to 1/20+, left to the queue owner (another worker's row). CLEAT keyword ask skipped on purpose: it belongs to ig-garage9. Numbers: scratch_1226recap/SOURCES.md. Sam POST r3 12/26; kidsheets clean.",
+      "permalink": "https://www.instagram.com/reel/DhkCTYDSSxS/",
+      "posted_at": "2026-12-30T00:44:02-06:00",
+      "src_commit": "2b343d8fb0897188109689b3942de2d11fa53c37",
+      "fb_page_video_id": "1726005349038158"
     },
     {
       "file": "ig-yt-rollerbag.mp4",
