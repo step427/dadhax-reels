@@ -1,6 +1,6 @@
 # Craft report - engagement by how the reel was CUT
 
-Joined **402** posted reels (queue.json x history.jsonl on permalink).
+Joined **405** posted reels (queue.json x history.jsonl on permalink).
 
 ## Retention - the edit-quality metric
 
@@ -8,163 +8,163 @@ _Share of the reel actually watched. This is the hook test._
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| utility | 245 | 46% | 47% | 100% |
-| meta | 15 | 36% | 38% | 100% |
+| utility | 247 | 46% | 47% | 100% |
+| meta | 16 | 36% | 38% | 100% |
 | talk | 142 | 30% | 33% | 100% |
 
 | duration | n | median | mean | best |
 |---|---|---|---|---|
-| under 20s | 189 | 49% | 52% | 100% |
-| 20-35s | 97 | 33% | 36% | 76% |
+| under 20s | 190 | 49% | 52% | 100% |
+| 20-35s | 99 | 33% | 36% | 76% |
 | 35-50s | 65 | 28% | 31% | 80% |
 | 50-70s | 36 | 27% | 30% | 88% |
 | over 70s | 15 | 13% | 16% | 33% |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| back-catalog | 186 | 46% | 47% | 100% |
-| fresh | 216 | 35% | 37% | 100% |
+| back-catalog | 187 | 46% | 47% | 100% |
+| fresh | 218 | 35% | 37% | 100% |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 41% | 42% | 100% |
+| default cover | 229 | 41% | 42% | 100% |
 | custom cover | 176 | 39% | 41% | 100% |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 40% | 42% | 100% |
+| solo | 399 | 40% | 42% | 100% |
 | collab | 6 | 36% | 40% | 67% |
 
 ## By views
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| utility | 245 | 828.0 | 1504.6 | 55396.0 |
-| meta | 15 | 193.0 | 282.7 | 1513.0 |
+| utility | 247 | 828.0 | 1498.7 | 55412.0 |
+| meta | 16 | 194.0 | 342.2 | 1513.0 |
 | talk | 142 | 145.0 | 180.0 | 1781.0 |
 
 | duration | n | median | mean | best |
 |---|---|---|---|---|
-| under 20s | 189 | 258.0 | 1393.0 | 55396.0 |
-| 50-70s | 36 | 218.5 | 608.8 | 2756.0 |
-| 35-50s | 65 | 198.0 | 603.3 | 3174.0 |
-| 20-35s | 97 | 186.0 | 703.9 | 12582.0 |
-| over 70s | 15 | 153.0 | 383.0 | 2700.0 |
+| under 20s | 190 | 260.5 | 1393.1 | 55412.0 |
+| 50-70s | 36 | 218.5 | 609.1 | 2762.0 |
+| 35-50s | 65 | 199.0 | 603.5 | 3177.0 |
+| 20-35s | 99 | 186.0 | 703.4 | 12582.0 |
+| over 70s | 15 | 153.0 | 383.1 | 2702.0 |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| back-catalog | 186 | 725.0 | 1592.1 | 55396.0 |
-| fresh | 216 | 168.5 | 473.6 | 4782.0 |
+| back-catalog | 187 | 757.0 | 1591.2 | 55412.0 |
+| fresh | 218 | 168.5 | 475.6 | 4782.0 |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 247.0 | 777.6 | 12582.0 |
-| custom cover | 176 | 206.0 | 1265.3 | 55396.0 |
+| default cover | 229 | 247.0 | 779.4 | 12582.0 |
+| custom cover | 176 | 206.0 | 1265.6 | 55412.0 |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 222.5 | 999.5 | 55396.0 |
+| solo | 399 | 225.0 | 999.0 | 55412.0 |
 | collab | 6 | 196.0 | 436.7 | 1592.0 |
 
 ## By reach
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| utility | 245 | 636.0 | 1132.9 | 36270.0 |
-| meta | 15 | 140.0 | 214.0 | 1069.0 |
+| utility | 247 | 636.0 | 1129.0 | 36270.0 |
+| meta | 16 | 151.5 | 266.5 | 1069.0 |
 | talk | 142 | 122.0 | 148.8 | 1297.0 |
 
 | duration | n | median | mean | best |
 |---|---|---|---|---|
-| under 20s | 189 | 216.0 | 1016.6 | 36270.0 |
-| 50-70s | 36 | 210.5 | 505.0 | 2141.0 |
-| 35-50s | 65 | 168.0 | 496.6 | 2726.0 |
-| 20-35s | 97 | 162.0 | 559.2 | 9186.0 |
-| over 70s | 15 | 135.0 | 337.8 | 2334.0 |
+| under 20s | 190 | 218.5 | 1017.3 | 36270.0 |
+| 50-70s | 36 | 210.5 | 505.1 | 2141.0 |
+| 35-50s | 65 | 168.0 | 496.9 | 2738.0 |
+| 20-35s | 99 | 162.0 | 559.8 | 9186.0 |
+| over 70s | 15 | 135.0 | 338.0 | 2337.0 |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| back-catalog | 186 | 566.5 | 1184.9 | 36270.0 |
-| fresh | 216 | 143.0 | 377.4 | 3618.0 |
+| back-catalog | 187 | 604.0 | 1184.7 | 36270.0 |
+| fresh | 218 | 143.0 | 379.5 | 3618.0 |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 205.5 | 613.0 | 9186.0 |
-| custom cover | 176 | 168.5 | 928.2 | 36270.0 |
+| default cover | 229 | 206.0 | 615.2 | 9186.0 |
+| custom cover | 176 | 168.5 | 928.4 | 36270.0 |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 189.0 | 757.1 | 36270.0 |
+| solo | 399 | 190.0 | 757.3 | 36270.0 |
 | collab | 6 | 156.5 | 349.7 | 1299.0 |
 
 ## By saves
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| meta | 15 | 0.0 | 0.5 | 6.0 |
+| meta | 16 | 0.0 | 0.6 | 6.0 |
 | talk | 142 | 0.0 | 0.2 | 3.0 |
-| utility | 245 | 0.0 | 2.1 | 104.0 |
+| utility | 247 | 0.0 | 2.1 | 104.0 |
 
 | duration | n | median | mean | best |
 |---|---|---|---|---|
 | over 70s | 15 | 0.0 | 1.1 | 11.0 |
 | 35-50s | 65 | 0.0 | 1.2 | 23.0 |
 | 50-70s | 36 | 0.0 | 0.7 | 9.0 |
-| 20-35s | 97 | 0.0 | 0.6 | 32.0 |
-| under 20s | 189 | 0.0 | 1.9 | 104.0 |
+| 20-35s | 99 | 0.0 | 0.6 | 32.0 |
+| under 20s | 190 | 0.0 | 2.0 | 104.0 |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| fresh | 216 | 0.0 | 0.6 | 16.0 |
-| back-catalog | 186 | 0.0 | 2.3 | 104.0 |
+| fresh | 218 | 0.0 | 0.6 | 16.0 |
+| back-catalog | 187 | 0.0 | 2.3 | 104.0 |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 0.0 | 0.8 | 23.0 |
+| default cover | 229 | 0.0 | 0.8 | 23.0 |
 | custom cover | 176 | 0.0 | 2.0 | 104.0 |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 0.0 | 1.4 | 104.0 |
+| solo | 399 | 0.0 | 1.4 | 104.0 |
 | collab | 6 | 0.0 | 0.0 | 0.0 |
 
 ## By shares
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| meta | 15 | 0.0 | 0.1 | 1.0 |
+| meta | 16 | 0.0 | 0.1 | 1.0 |
 | talk | 142 | 0.0 | 0.1 | 2.0 |
-| utility | 245 | 0.0 | 0.5 | 25.0 |
+| utility | 247 | 0.0 | 0.5 | 25.0 |
 
 | duration | n | median | mean | best |
 |---|---|---|---|---|
 | over 70s | 15 | 0.0 | 0.2 | 2.0 |
 | 35-50s | 65 | 0.0 | 0.3 | 10.0 |
 | 50-70s | 36 | 0.0 | 0.1 | 3.0 |
-| 20-35s | 97 | 0.0 | 0.2 | 7.0 |
-| under 20s | 189 | 0.0 | 0.4 | 25.0 |
+| 20-35s | 99 | 0.0 | 0.2 | 7.0 |
+| under 20s | 190 | 0.0 | 0.4 | 25.0 |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| fresh | 216 | 0.0 | 0.1 | 2.0 |
-| back-catalog | 186 | 0.0 | 0.6 | 25.0 |
+| fresh | 218 | 0.0 | 0.1 | 2.0 |
+| back-catalog | 187 | 0.0 | 0.6 | 25.0 |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 0.0 | 0.3 | 10.0 |
+| default cover | 229 | 0.0 | 0.2 | 10.0 |
 | custom cover | 176 | 0.0 | 0.4 | 25.0 |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 0.0 | 0.3 | 25.0 |
+| solo | 399 | 0.0 | 0.3 | 25.0 |
 | collab | 6 | 0.0 | 0.0 | 0.0 |
 
 ## By likes
 
 | topic | n | median | mean | best |
 |---|---|---|---|---|
-| utility | 245 | 2.0 | 5.3 | 173.0 |
-| meta | 15 | 1.0 | 1.5 | 4.0 |
+| utility | 247 | 2.0 | 5.3 | 173.0 |
+| meta | 16 | 1.0 | 1.8 | 6.0 |
 | talk | 142 | 1.0 | 1.2 | 18.0 |
 
 | duration | n | median | mean | best |
@@ -172,22 +172,22 @@ _Share of the reel actually watched. This is the hook test._
 | 50-70s | 36 | 2.5 | 4.0 | 23.0 |
 | over 70s | 15 | 2.0 | 2.6 | 10.0 |
 | 35-50s | 65 | 1.0 | 4.8 | 45.0 |
-| 20-35s | 97 | 1.0 | 2.2 | 31.0 |
-| under 20s | 189 | 1.0 | 4.2 | 173.0 |
+| 20-35s | 99 | 1.0 | 2.2 | 31.0 |
+| under 20s | 190 | 1.0 | 4.2 | 173.0 |
 
 | fresh/catalog | n | median | mean | best |
 |---|---|---|---|---|
-| back-catalog | 186 | 2.0 | 5.4 | 173.0 |
-| fresh | 216 | 1.0 | 2.2 | 26.0 |
+| back-catalog | 187 | 2.0 | 5.4 | 173.0 |
+| fresh | 218 | 1.0 | 2.2 | 26.0 |
 
 | cover | n | median | mean | best |
 |---|---|---|---|---|
-| default cover | 226 | 1.0 | 3.2 | 45.0 |
+| default cover | 229 | 1.0 | 3.2 | 45.0 |
 | custom cover | 176 | 1.0 | 4.4 | 173.0 |
 
 | collab | n | median | mean | best |
 |---|---|---|---|---|
-| solo | 396 | 1.0 | 3.7 | 173.0 |
+| solo | 399 | 1.0 | 3.7 | 173.0 |
 | collab | 6 | 1.0 | 4.2 | 15.0 |
 
 ## Audience (followers)
