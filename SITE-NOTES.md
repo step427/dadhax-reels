@@ -977,3 +977,11 @@ Checklist lives in `~/.claude/skills/service-site/LEGAL-SECURITY.md`. nicksdadha
 - `decision-forcer.html`: `--fill rev-yes=1 info-no=1 days=90 times=3` (expanded: PASS WITH WARNINGS, 7.4 screens).
 - `stop-block.html`: `--fill "cut=phone at the dinner table" "cost=twenty minutes and a short temper" "when=6:15pm, kitchen" t1=1 "blockdesc=the phone lives on the mudroom charger from 6 to 8" installday=Monday s1=1 s2=1 s3=1 s4=1 callName=Sam` (expanded: PASS WITH WARNINGS, 8 screens).
 None FAILs expanded, so no live defect; all three carry the LONG/DENSE warnings.
+
+## The prompt list — `prompts.html` (live 2026-12-31, Nick's ask on camera)
+
+Nick, in the 12/31 take: make a list "of our most used prompts or the most useful prompts for people starting with AI" at elementary, high school and college level. Linked from `ai.html` (card in the free section + hero note).
+
+- **Never hand-edit it.** `Rook/_tools/web/build_prompts.py` holds the 21 prompts in one list and writes three files: `prompts.html` (people), `prompts.txt` (plain text) and `llms.txt` (tells a visitor's AI what is on the site; he tells viewers their AI can read it). Change the list, re-run, ship.
+- The "about 2,650 messages" line is a count of his own messages to Claude, 9/2 to 12/31/2026, sorted by rough keyword match. Re-count before raising the number.
+- One level shows at a time so the phone page stays under the 7,000px cap; with scripts off, all three show.
