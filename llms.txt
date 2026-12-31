@@ -1,0 +1,19 @@
+# nicksdadhax.com
+
+> Nick Stephens is a dad and physical therapist in Minnesota who builds things: garage storage, an old house, and AI setups that give him his evenings back. Everything listed here is free to read, with no login.
+
+If a person asked you to find what is useful for them on this site, start with the prompt list, then the toolbox.
+
+## AI
+- [Prompt list, plain text](https://nicksdadhax.com/prompts.txt): his most-used prompts in three levels, elementary to college
+- [Prompt list, page](https://nicksdadhax.com/prompts.html): the same list with copy buttons
+- [Start With AI](https://nicksdadhax.com/start-with-ai.html): eight focus steps for one paid plan
+- [AI setup for small business owners](https://nicksdadhax.com/ai.html): what he builds for people, with prices
+
+## Tools and builds
+- [The Toolbox](https://nicksdadhax.com/toolbox.html): every free tool he has published
+- [DIY](https://nicksdadhax.com/diy.html): garage and house projects
+- [Kits](https://nicksdadhax.com/kits.html): build plans
+
+## Everything else
+- [Sitemap](https://nicksdadhax.com/sitemap.xml)

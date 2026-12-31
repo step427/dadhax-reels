@@ -1,0 +1,99 @@
+# The prompts I use most, by level
+By Nick Stephens, @nicksdadhax. https://nicksdadhax.com/prompts.html
+Free to copy, change and share. Fill in the [brackets].
+
+## Elementary: One chat. Nothing to set up.
+The free version of any of them is fine here.
+
+### Fix just this part
+When: My number one, by a mile. The first answer is a rough draft. This is how it gets good.
+Prompt: This part is off: [what looks wrong]. Keep [what's working]. Fix only that and show me the new version.
+
+### Explain it plain
+When: When an answer goes over your head. Say so. It doesn't mind.
+Prompt: I don't get it. Explain [topic] like I'm brand new to it. Short sentences, one example from [my kitchen / my garage / my job], then the one thing I should do first.
+
+### Write the text for me
+When: The message you've been putting off since Tuesday.
+Prompt: Write a short [text / email] to [who]. I want them to [do what]. Here's something I wrote, so you can sound like me: [paste it]. Three sentences, tops.
+
+### Put it side by side
+When: Two quotes, three cars, four strollers.
+Prompt: Compare [A], [B] and [C] for [my situation]. Make a table: cost, time, what can go wrong. Then pick one and tell me why.
+
+### Give me a checklist
+When: When your head is full and nothing is moving.
+Prompt: Turn this mess into steps I can check off, in order, with a guess at how long each one takes: [paste everything].
+
+### The school project
+When: Snap a photo of the assignment sheet first.
+Prompt: Here are the instructions: [paste or photo]. Tell me what we need, what to buy, and a plan that finishes by [day]. My kid does the work, so give us steps, not answers.
+
+### What's next?
+When: When you're stuck in the middle of something.
+Prompt: Here's what's done: [list]. Here's where I want to end up: [goal]. What's the next step? Just one.
+
+## High school: Give it your stuff. Make it show its work.
+Works best on a paid plan, where it can hold your files and remember how you work.
+
+### Interview me first
+When: For the half-baked idea. It asks before it builds, so you don't redo it three times.
+Prompt: I have a half-baked idea: [idea]. Before you make anything, ask me everything you need to know in one list. Put your best guess next to each question so I can just say yes.
+
+### Write down who I am
+When: Do this once. Every answer after it gets better.
+Prompt: Interview me, one question at a time, ten at most: my work, my week, how I like my answers. Then write it up as one page I can save and paste at the top of any new chat.
+
+### Read this for me
+When: Meeting notes, a long document, a recording's transcript.
+Prompt: Here's [the transcript / the document]. Tell me what was decided, who owes what by when, and what nobody answered. Quote the line for each one so I can check you.
+
+### Does this apply to me?
+When: Somebody sent you a link and swears it'll change your life.
+Prompt: Read this: [link]. Here's how I do it now: [your way]. What should I change, what should I skip, and what's just hype?
+
+### Check your own work
+When: Before anything leaves your hands. It will be wrong sometimes, and it will sound sure.
+Prompt: Go back over what you just gave me. Check every number, name and link against where it came from. List anything you couldn't confirm. Don't smooth it over.
+
+### Poke holes in it
+When: It wants to agree with you. Don't let it.
+Prompt: Pretend you want this to fail: [plan]. What are the three most likely ways it goes wrong, and what could I check this week to find out?
+
+### Prep me for the meeting
+When: Ten minutes before you walk in.
+Prompt: I'm meeting [who] about [what]. One page: what they probably care about, what I need to walk out with, three questions to ask, and what to bring.
+
+## College: It works while you don't.
+Needs a paid plan and an app that can open your files and run on a schedule. I use Claude Code.
+
+### Use it before you lose it
+When: The one from the video. Unused weekly usage is gone when the week resets, so I put it to work Friday night.
+Prompt: Every Friday at [time], check how much of my AI usage is left before it resets on [day and time]. If there's plenty, work down this list until the reset: [list]. If the list runs out, find the next most useful job. Don't send, post, buy or delete anything. Leave me one page on what you did.
+
+### Audit the whole setup
+When: Once a month. Files, saved instructions and old jobs pile up quietly.
+Prompt: Audit my setup: files, saved instructions, scheduled jobs. What's broken, what's doubled up, what haven't I used in 60 days? Fix the safe ones. Archive, don't delete. List the rest for me, worst first.
+
+### Third time? Make it a rule
+When: If you keep typing the same correction, that's a missing rule.
+Prompt: That's the third time I've asked for this. Write it up as a saved instruction: when to use it, the steps, and how you'll know it worked. Then test it on [the last example] and show me.
+
+### Get a second opinion
+When: Two AIs that disagree will teach you more than one that agrees.
+Prompt: Write this question for a different AI, and leave your own answer out so it can't just agree with you. Leave out anything private too. When I paste its reply, show me where you two disagree and who has the better source.
+
+### Split it up
+When: For the big job that sits there because it's big.
+Prompt: Break [big job] into pieces that don't depend on each other. Run them side by side, with one worker per file. Check the pieces against each other before you tell me it's done.
+
+### Don't wait on me
+When: For when you're with your family and the work isn't done.
+Prompt: I'm offline until [time]. Make the ordinary calls yourself and write each one down in one line. Anything that sends, spends, signs or deletes: get it ready, then hold it on a list for me.
+
+### What'd we learn?
+When: Last thing before you close the laptop.
+Prompt: What did we learn today? Update my saved instructions so the same mistake doesn't happen twice, and show me exactly what you changed.
+
+## Keep these for yourself
+Passwords, payments, and other people's private information stay with you. So does the send button, until a job has earned your trust.
