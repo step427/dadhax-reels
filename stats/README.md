@@ -95,7 +95,7 @@ The only posts whose hour the publisher actually chose — so the only ones that
 | fresh @ 12:00 | 19 | 1.0 | 1.8 | 9 |
 | fresh @ 13:00 | 7 | 3.0 | 2.4 | 6 |
 | fresh @ 14:00 | 8 | 0.5 | 1.6 | 8 |
-| fresh @ 15:00 | 9 | 0.0 | 1.9 | 7 |
+| fresh @ 15:00 | 9 | 0.0 | 2.0 | 8 |
 | fresh @ 16:00 | 5 | 3.0 | 2.4 | 5 |
 | fresh @ 17:00 | 24 | 1.0 | 2.6 | 16 |
 | fresh @ 18:00 | 21 | 2.0 | 3.4 | 26 |
@@ -127,7 +127,7 @@ Mostly Nick posting by hand at whatever hour he was free, going back to 2024. Us
 | 12:00 | 62 | 1.0 | 3.7 | 72 |
 | 13:00 | 60 | 1.0 | 4.6 | 80 |
 | 14:00 | 71 | 1.0 | 5.0 | 173 |
-| 15:00 | 64 | 0.0 | 1.2 | 12 |
+| 15:00 | 64 | 0.0 | 1.3 | 12 |
 | 16:00 | 44 | 0.5 | 1.6 | 20 |
 | 17:00 | 88 | 1.0 | 1.8 | 16 |
 | 18:00 | 66 | 0.0 | 2.3 | 26 |
