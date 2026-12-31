@@ -8205,6 +8205,28 @@
       "source_raw": "PXL_20261231_211729781.mp4",
       "hypothesis": "If the hook names the blank box and three real prompts show on a card, a 17s meta cut beats the look-what-I-built pattern (0 of 21 past 1,000 views).",
       "cover_ms": 250
+    },
+    {
+      "file": "ig-diy-phone.mp4",
+      "title": "REPOST: Stop your phone sliding out of your pocket",
+      "status": "posted",
+      "caption": "Hey Dad,\n\nIf your phone hits the floor every time you sit down, it isn't you. It's the pocket.\n\nOne small change to how it goes in and it stays put — in the truck, on the couch, on the mower.\n\nSmall annoyance, thirty seconds to fix, and you stop paying for screens.\n\nThanks, Dad. I love you, Dad.\n\nFree tools — full list in my profile.",
+      "kind": "old",
+      "topic_class": "utility",
+      "repost_of": "ig-diy-phone.mp4",
+      "video_url": "https://raw.githubusercontent.com/step427/dadhax-reels/193c214cb02f368baa2d0ff469b13b686b0e10e2/ig-diy-phone.mp4",
+      "cover_ms": null,
+      "arc_slot": "repost (empty-queue fallback)",
+      "pix": "P",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "REPOST 2026-08-15",
+      "_note": "Auto-repost: queue was empty. Parent had 4 likes, 1539 views; its lesson had rested 138 days. Lane: Nick 2026-11-28 ('if the queue is empty, you start posting old shit ... or re-cuts'); variety + season rules 2026-12-22.",
+      "permalink": "https://www.instagram.com/reel/Dhob1GjAspP/",
+      "posted_at": "2026-12-31T17:43:59-06:00",
+      "fb_page_video_id": "1858429038708674"
     }
   ]
 }
