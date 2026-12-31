@@ -8065,7 +8065,7 @@
     {
       "file": "ig-yt-brickwall.mp4",
       "title": "Bricks all over the floor? One bin per color, on the wall",
-      "status": "pending",
+      "status": "posted",
       "earliest": "2026-12-31",
       "caption": "Hey Dad,\n\nYou know the feeling. Barefoot, in the dark, one brick.\n\nHere's the wall I hung over the table:\n\n1. Find the studs and mark them.\n2. Hit studs with as many screws as you can, especially along the top. No stud where you need one? Use a drywall anchor and check the weight it's rated for. Full bins get heavy.\n3. Start the board with a screw or two.\n4. Check it's level, then drive the rest.\n5. Put the bin rails on the board.\n6. Hang the bins. One color per bin.\n\nNow blue goes home to blue, and cleanup is a sorting game.\n\nSave this for the next big box of bricks.\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
       "arc_slot": "Thu 12/31 9a",
@@ -8077,7 +8077,11 @@
       "sam_verdict": "POST 2026-12-28",
       "topic_class": "utility",
       "source_raw": "yt:gQB2yQPnKbk",
-      "not_before": "2026-12-31"
+      "not_before": "2026-12-31",
+      "permalink": "https://www.instagram.com/reel/DhmmrnqhCfi/",
+      "posted_at": "2026-12-31T00:40:24-06:00",
+      "src_commit": "64bd1987fb35df1c37665ec617d0f28702e28e18",
+      "fb_page_video_id": "30846075361659252"
     },
     {
       "file": "ig-1228-longpvc.mp4",
