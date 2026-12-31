@@ -54,6 +54,17 @@
   a.card.devil .sheetno, a.card.devil em { color:#E8502C; }
   a.card.devil .d i { color:#D8B9AE; font-style:italic; }
 
+  details.job { border:1px solid var(--hair); background:var(--panel-up); margin-bottom:12px; }
+  details.job summary { cursor:pointer; padding:15px 16px; min-height:48px; font-size:19px; font-weight:700;
+    display:flex; justify-content:space-between; align-items:center; gap:14px; list-style:none; }
+  details.job summary::-webkit-details-marker { display:none; }
+  details.job summary::before { content:"+"; font-family:var(--mono); color:var(--signal); width:14px; flex:none; }
+  details.job[open] summary::before { content:"\2212"; }
+  details.job summary span:first-of-type { flex:1; }
+  details.job .n { font-family:var(--mono); font-size:13px; font-weight:400; color:#B5AE9F; white-space:nowrap; }
+  details.job summary:focus-visible { outline:2px solid var(--signal); outline-offset:2px; }
+  details.job a.card { margin:0 10px 10px; }
+
   .collector { margin:16px 0 0; padding:15px 16px; background:var(--panel-up);
     border:1px solid var(--hair); font-size:16px; line-height:1.6; }
   .collector b { color:var(--signal); }
@@ -95,89 +106,20 @@
     on. Give it the ten minutes it asks for. Every tool ends with a next step you can
     take tonight — none of them end with "buy something."</p>
 
-  <a class="card" href="7-layers-of-why.html">
-    <span class="sheetno">01</span>
+  <!-- Grouped 2026-12-31 (length cap). A new tool goes at the TOP as the open card; move the card it
+       replaces into its group below and bump that group's count. Cards themselves are unchanged. -->
+  <a class="card" href="address.html">
+    <span class="sheetno">23</span>
     <span>
-      <b>The 7 Layers of Why</b>
-      <span class="d">A 12-minute self-interview. You know what you want — this finds
-        out why, because a want you can't explain is the first thing you quit.</span>
-      <em>Open the tool →</em>
+      <b>Give It an Address</b>
+      <span class="d">Garage floor full again? Name three piles and get one spot for each, the
+        pile to move this Saturday, and a list to tape up by the door.</span>
+      <em>Open the tool &rarr;</em>
     </span>
   </a>
 
-  <a class="card" href="neuroplasticity.html">
-    <span class="sheetno">02</span>
-    <span>
-      <b>The 10 Principles of Neuroplasticity</b>
-      <span class="d">How your nervous system actually rewires — recovery, habits,
-        beliefs. From a decade of physical therapy practice.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="start-with-ai.html">
-    <span class="sheetno">03</span>
-    <span>
-      <b>Start With AI — 8 Focus Steps</b>
-      <span class="d">One path, not a menu. What to do with a single $20/month
-        subscription, in order — and what to ignore for thirty days.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="fact-testable-fantasy.html">
-    <span class="sheetno">04</span>
-    <span>
-      <b>Fact / Testable / Fantasy</b>
-      <span class="d">The honesty filter for your own ideas. Two questions sort any
-        idea into do-it-today, file-it, or parked-with-a-price-tag.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="side-gig-llc.html">
-    <span class="sheetno">05</span>
-    <span>
-      <b>Why Your Side Gig Wants an LLC</b>
-      <span class="d">The someday-to-this-week move: a real container for the thing
-        you keep almost starting — plus a north star built on what you already have.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="outwit-the-devil.html">
-    <span class="sheetno">06</span>
-    <span>
-      <b>Outwit the Devil</b>
-      <span class="d">He's at the table, the clock is running, and yes/no questions
-        get one-word answers. A five-minute interrogation that teaches you to ask
-        better questions.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="stop-block.html">
-    <span class="sheetno">07</span>
-    <span>
-      <b>The Stop Block</b>
-      <span class="d">Willpower is holding the tape measure all day. A stop block is
-        a decision made once and physically installed, so drift can't move it. Name
-        the repeat cut, build the block, run the one-crank test.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
-  <a class="card" href="decision-forcer.html">
-    <span class="sheetno">08</span>
-    <span>
-      <b>The Decision Forcer</b>
-      <span class="d">Every other decision tool asks which option. This one asks whether
-        the decision deserves any more of your life, and sets the date it has to die.
-        Two questions, one verdict, a deadline that leaves the page.</span>
-      <em>Open the tool →</em>
-    </span>
-  </a>
-
+  <details class="job">
+    <summary><span>Build it or fix it</span><span class="n">7 tools</span></summary>
   <a class="card" href="cabinet-run.html">
     <span class="sheetno">09</span>
     <span>
@@ -244,13 +186,104 @@
     </span>
   </a>
 
-  <a class="card" href="wound-map.html">
-    <span class="sheetno">15</span>
+  <a class="card" href="fix-first.html">
+    <span class="sheetno">20</span>
     <span>
-      <b>The Wound Map</b>
-      <span class="d">Tap the voice you keep hearing and how you protect it. Get what you've been
-        chasing, what it could turn into, and one thing to do this week. Not a diagnosis.</span>
+      <b>Fix It First</b>
+      <span class="d">About to replace a blade, a knife or a drawer slide? Tap it and get the fix
+        to try first, the line where it's really time to buy, and what you keep.</span>
       <em>Open the tool &rarr;</em>
+    </span>
+  </a>
+  </details>
+
+  <details class="job">
+    <summary><span>Put AI to work</span><span class="n">3 tools</span></summary>
+  <a class="card" href="start-with-ai.html">
+    <span class="sheetno">03</span>
+    <span>
+      <b>Start With AI — 8 Focus Steps</b>
+      <span class="d">One path, not a menu. What to do with a single $20/month
+        subscription, in order — and what to ignore for thirty days.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="ask-again.html">
+    <span class="sheetno">19</span>
+    <span>
+      <b>Ask Again</b>
+      <span class="d">Your AI said it can't. Tap what's on your side and get a four-question check
+        and a second ask to paste back in, with a hard stop before passwords and money.</span>
+      <em>Open the tool &rarr;</em>
+    </span>
+  </a>
+
+  <a class="card" href="handoff-note.html">
+    <span class="sheetno">22</span>
+    <span>
+      <b>The Hand-Off Note</b>
+      <span class="d">AI hit its limit mid-task, or a new chat forgot everything? Fill in five
+        lines and get a note for your project folder plus a prompt any AI can pick it up from.</span>
+      <em>Open the tool &rarr;</em>
+    </span>
+  </a>
+  </details>
+
+  <details class="job">
+    <summary><span>Make the call</span><span class="n">3 tools</span></summary>
+  <a class="card" href="fact-testable-fantasy.html">
+    <span class="sheetno">04</span>
+    <span>
+      <b>Fact / Testable / Fantasy</b>
+      <span class="d">The honesty filter for your own ideas. Two questions sort any
+        idea into do-it-today, file-it, or parked-with-a-price-tag.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="side-gig-llc.html">
+    <span class="sheetno">05</span>
+    <span>
+      <b>Why Your Side Gig Wants an LLC</b>
+      <span class="d">The someday-to-this-week move: a real container for the thing
+        you keep almost starting — plus a north star built on what you already have.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="decision-forcer.html">
+    <span class="sheetno">08</span>
+    <span>
+      <b>The Decision Forcer</b>
+      <span class="d">Every other decision tool asks which option. This one asks whether
+        the decision deserves any more of your life, and sets the date it has to die.
+        Two questions, one verdict, a deadline that leaves the page.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+  </details>
+
+  <details class="job">
+    <summary><span>Make a habit stick</span><span class="n">3 tools</span></summary>
+  <a class="card" href="neuroplasticity.html">
+    <span class="sheetno">02</span>
+    <span>
+      <b>The 10 Principles of Neuroplasticity</b>
+      <span class="d">How your nervous system actually rewires — recovery, habits,
+        beliefs. From a decade of physical therapy practice.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="stop-block.html">
+    <span class="sheetno">07</span>
+    <span>
+      <b>The Stop Block</b>
+      <span class="d">Willpower is holding the tape measure all day. A stop block is
+        a decision made once and physically installed, so drift can't move it. Name
+        the repeat cut, build the block, run the one-crank test.</span>
+      <em>Open the tool →</em>
     </span>
   </a>
 
@@ -263,7 +296,54 @@
       <em>Open the tool &rarr;</em>
     </span>
   </a>
+  </details>
 
+  <details class="job">
+    <summary><span>The story in your head</span><span class="n">4 tools</span></summary>
+  <a class="card" href="7-layers-of-why.html">
+    <span class="sheetno">01</span>
+    <span>
+      <b>The 7 Layers of Why</b>
+      <span class="d">A 12-minute self-interview. You know what you want — this finds
+        out why, because a want you can't explain is the first thing you quit.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="outwit-the-devil.html">
+    <span class="sheetno">06</span>
+    <span>
+      <b>Outwit the Devil</b>
+      <span class="d">He's at the table, the clock is running, and yes/no questions
+        get one-word answers. A five-minute interrogation that teaches you to ask
+        better questions.</span>
+      <em>Open the tool →</em>
+    </span>
+  </a>
+
+  <a class="card" href="wound-map.html">
+    <span class="sheetno">15</span>
+    <span>
+      <b>The Wound Map</b>
+      <span class="d">Tap the voice you keep hearing and how you protect it. Get what you've been
+        chasing, what it could turn into, and one thing to do this week. Not a diagnosis.</span>
+      <em>Open the tool &rarr;</em>
+    </span>
+  </a>
+
+  <a class="card" href="pick-your-view.html">
+    <span class="sheetno">21</span>
+    <span>
+      <b>Pick Your View</b>
+      <span class="d">Stuck in a story that keeps proving itself? Tap it and get the view you pick
+        instead, three things to spot this week and one move for today.</span>
+      <em>Open the tool &rarr;</em>
+    </span>
+  </a>
+  </details>
+
+  <details class="job">
+    <summary><span>With your kid and your people</span><span class="n">2 tools</span></summary>
   <a class="card" href="gridiron/">
     <span class="sheetno">17</span>
     <span>
@@ -284,56 +364,7 @@
       <em>Open the tool &rarr;</em>
     </span>
   </a>
-
-  <a class="card" href="ask-again.html">
-    <span class="sheetno">19</span>
-    <span>
-      <b>Ask Again</b>
-      <span class="d">Your AI said it can't. Tap what's on your side and get a four-question check
-        and a second ask to paste back in, with a hard stop before passwords and money.</span>
-      <em>Open the tool &rarr;</em>
-    </span>
-  </a>
-
-  <a class="card" href="fix-first.html">
-    <span class="sheetno">20</span>
-    <span>
-      <b>Fix It First</b>
-      <span class="d">About to replace a blade, a knife or a drawer slide? Tap it and get the fix
-        to try first, the line where it's really time to buy, and what you keep.</span>
-      <em>Open the tool &rarr;</em>
-    </span>
-  </a>
-
-  <a class="card" href="pick-your-view.html">
-    <span class="sheetno">21</span>
-    <span>
-      <b>Pick Your View</b>
-      <span class="d">Stuck in a story that keeps proving itself? Tap it and get the view you pick
-        instead, three things to spot this week and one move for today.</span>
-      <em>Open the tool &rarr;</em>
-    </span>
-  </a>
-
-  <a class="card" href="handoff-note.html">
-    <span class="sheetno">22</span>
-    <span>
-      <b>The Hand-Off Note</b>
-      <span class="d">AI hit its limit mid-task, or a new chat forgot everything? Fill in five
-        lines and get a note for your project folder plus a prompt any AI can pick it up from.</span>
-      <em>Open the tool &rarr;</em>
-    </span>
-  </a>
-
-  <a class="card" href="address.html">
-    <span class="sheetno">23</span>
-    <span>
-      <b>Give It an Address</b>
-      <span class="d">Garage floor full again? Name three piles and get one spot for each, the
-        pile to move this Saturday, and a list to tape up by the door.</span>
-      <em>Open the tool &rarr;</em>
-    </span>
-  </a>
+  </details>
 
   <a class="card soon" href="#">
     <span class="sheetno">24</span>

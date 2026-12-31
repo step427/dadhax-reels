@@ -977,3 +977,10 @@ Checklist lives in `~/.claude/skills/service-site/LEGAL-SECURITY.md`. nicksdadha
 - `decision-forcer.html`: `--fill rev-yes=1 info-no=1 days=90 times=3` (expanded: PASS WITH WARNINGS, 7.4 screens).
 - `stop-block.html`: `--fill "cut=phone at the dinner table" "cost=twenty minutes and a short temper" "when=6:15pm, kitchen" t1=1 "blockdesc=the phone lives on the mudroom charger from 6 to 8" installday=Monday s1=1 s2=1 s3=1 s4=1 callName=Sam` (expanded: PASS WITH WARNINGS, 8 screens).
 None FAILs expanded, so no live defect; all three carry the LONG/DENSE warnings.
+
+## Toolbox grouped by job (branch `toolbox-groups`, 2026-12-31, BUILD-QUEUE #238)
+
+The page hit the 7000px audit cap at 23 cards. Now: newest tool open on top, the other 22 in six `<details class="job">` groups, "In the shop" card last. 2050px. No card was edited or removed; every `<a class="card">` is byte-identical, so `launch_audit.py` still counts them.
+- **Shipping a tool:** new card goes at the TOP as the open card. Move the card it replaces into its group and bump that group's count in the `<summary>`.
+- Groups: Build it or fix it · Put AI to work · Make the call · Make a habit stick · The story in your head · With your kid and your people.
+- Not merged on purpose. Merge before the Tool 24 build on Sun 1/3, or after it by re-running the same move.
