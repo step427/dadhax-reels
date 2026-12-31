@@ -8167,6 +8167,44 @@
       "permalink": "https://www.instagram.com/reel/DhoIdzAN8iK/",
       "posted_at": "2026-12-31T14:55:07-06:00",
       "fb_page_video_id": "1521694089884449"
+    },
+    {
+      "file": "ig-1231-tokens.mp4",
+      "title": "AI usage resets weekly. Just let it die?",
+      "status": "pending",
+      "earliest": "2027-01-02",
+      "not_before": "2027-01-02",
+      "caption": "Hey Dad,\n\nMy AI plan resets every Saturday morning. Whatever I haven't used by then doesn't carry over. \"It's like money just going to waste.\"\n\nSo I set up a routine: look at what's left every Friday, then work through the night in this order.\n\n1. Check my own systems for things to fix.\n2. If you run out, go find more work.\n3. Worst case, improve the notes and files I already have.\n\nYou don't need my setup to use the idea. If you pay for an AI plan, look up the day yours resets and save one annoying job for the night before.\n\nA copy-and-paste version of the prompt is on the page, under College: nicksdadhax.com/prompts\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely: Sat 1/2 OPEN",
+      "pix": "X",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-31",
+      "topic_class": "meta",
+      "source_raw": "PXL_20261231_211729781.mp4",
+      "hypothesis": "If the hook names usage he already paid for and the answer lands by 0:07, a 20s AI talk cut holds above the 36% meta median, as ig-1216-lim did. Weekday on the card is his own standing reset day (deliberate override).",
+      "cover_ms": 250
+    },
+    {
+      "file": "ig-1231-prompts.mp4",
+      "title": "Blank AI box? What do you even type?",
+      "status": "pending",
+      "earliest": "2027-01-04",
+      "not_before": "2027-01-04",
+      "caption": "Hey Dad,\n\nYou open the AI, the box is empty, and you have no idea what to type.\n\nI asked my AI, on camera, to build a list for that. It went through about 2,650 of my own messages and sorted the best prompts into three levels:\n\n1. Elementary: one chat, nothing to set up.\n2. High school: give it your stuff and make it show its work.\n3. College: it works while you don't.\n\nTurns out the one I send most isn't the one I told you about in December. It's \"this part's off, fix it.\"\n\nCopy one: nicksdadhax.com/prompts\n\nThanks, Dad. I love you, Dad.\n\nFree tools: nicksdadhax.com",
+      "arc_slot": "OFF-ARC timely: Mon 1/4 OPEN",
+      "pix": "X",
+      "value_forms": [
+        "idea",
+        "implementation"
+      ],
+      "sam_verdict": "POST 2026-12-31",
+      "topic_class": "meta",
+      "source_raw": "PXL_20261231_211729781.mp4",
+      "hypothesis": "If the hook names the blank box and three real prompts show on a card, a 17s meta cut beats the look-what-I-built pattern (0 of 21 past 1,000 views).",
+      "cover_ms": 250
     }
   ]
 }
