@@ -1,0 +1,20 @@
+{
+ "page": "prints.html",
+ "sha": "6c013f0fb6fe",
+ "verdict": "PASS WITH WARNINGS",
+ "fail": [],
+ "warn": [
+  "LINE LENGTH: 33 chars/line on mobile (aim 35-45)."
+ ],
+ "stats": {
+  "viewport": "375x812",
+  "charsPerLine": 33,
+  "words": 558,
+  "pageHeightPx": 3849,
+  "screens": 4.7,
+  "longestBlockWords": 35,
+  "links": 39
+ },
+ "fills": {},
+ "audited": "2027-01-01T16:00:22+00:00"
+}

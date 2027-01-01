@@ -14,6 +14,7 @@ If a person asked you to find what is useful for them on this site, start with t
 - [The Toolbox](https://nicksdadhax.com/toolbox.html): every free tool he has published
 - [DIY](https://nicksdadhax.com/diy.html): garage and house projects
 - [Kits](https://nicksdadhax.com/kits.html): build plans
+- [3D prints for your tools](https://nicksdadhax.com/prints.html): 30 free files for DeWalt, Milwaukee, Ryobi and Makita, linked to their makers
 
 ## Everything else
 - [Sitemap](https://nicksdadhax.com/sitemap.xml)

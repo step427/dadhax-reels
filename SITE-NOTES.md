@@ -985,3 +985,12 @@ Nick, in the 12/31 take: make a list "of our most used prompts or the most usefu
 - **Never hand-edit it.** `Rook/_tools/web/build_prompts.py` holds the 21 prompts in one list and writes three files: `prompts.html` (people), `prompts.txt` (plain text) and `llms.txt` (tells a visitor's AI what is on the site; he tells viewers their AI can read it). Change the list, re-run, ship.
 - The "about 2,650 messages" line is a count of his own messages to Claude, 9/2 to 12/31/2026, sorted by rough keyword match. Re-count before raising the number.
 - One level shows at a time so the phone page stays under the 7,000px cap; with scripts off, all three show.
+
+## The 3D-print list — `prints.html` (live 2027-01-01, Nick's ask)
+
+Nick: "a compiled list of files for free access for our audience", any 3D print for DeWalt, Milwaukee, Ryobi or Makita. Linked from `diy.html`, `kits.html` and `llms.txt`. Bonus page, not a numbered tool.
+
+- **Never hand-edit it.** `Rook/_tools/web/build_prints.py` holds the 30 files in one list. Change the list, re-run, ship.
+- **Link, never re-host.** The files belong to their makers and most licenses bar selling. Brand names in plain text, no logos.
+- Left out on purpose: battery power adapters, blade guards, circular-saw bolt-ons. The note on the page says he hasn't printed these; change that line only when he has.
+- One brand shows at a time so the phone page stays short; with scripts off, all four show.
